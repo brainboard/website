@@ -1,0 +1,13 @@
+User-agent: *
+
+Disallow: /other-pages/
+Disallow: /components
+Disallow: /production
+Disallow: /cloud-architectures?75c07184_page=2
+Disallow: /cloud-architectures?75c07184_page=3
+Disallow: /cloud-architectures?75c07184_page=4
+Disallow: /cloud-architectures?75c07184_page=5
+Disallow: /cloud-architectures?75c07184_page=6
+Disallow: */rss.xml
+
+Sitemap: https://www.brainboard.co/sitemap.xml

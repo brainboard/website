@@ -1,0 +1,9 @@
+{
+  "name": "www-brainboard-co",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/prepare.mjs",
+    "preview": "node scripts/prepare.mjs && npx serve dist"
+  }
+}

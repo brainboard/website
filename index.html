@@ -1,0 +1,745 @@
+<!DOCTYPE html><!-- Last Published: Mon Nov 16 2026 14:51:13 GMT+0000 (Coordinated Universal Time) --><html data-wf-domain="www.brainboard.co" data-wf-page="65e57f346870ff36c5545389" data-wf-site="65804fa74751b18ff1417299" lang="en"><head><meta charset="utf-8"/><link href="https://cdn.prod.website-files.com" rel="preconnect" crossorigin="anonymous"/><title>Cloud Infrastructure Management Platform | Brainboard</title><meta content="Simplify your cloud infrastructure management with Brainboard. Automate workflows, ensure high availability, and streamline disaster recovery across regions." name="description"/><meta content="Cloud Infrastructure Management Platform | Brainboard" property="og:title"/><meta content="Simplify your cloud infrastructure management with Brainboard. Automate workflows, ensure high availability, and streamline disaster recovery across regions." property="og:description"/><meta content="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/6588b40b928091ed17607e2f_Brainboard%20-%20Open%20Graph.png" property="og:image"/><meta content="Cloud Infrastructure Management Platform | Brainboard" name="twitter:title"/><meta content="Simplify your cloud infrastructure management with Brainboard. Automate workflows, ensure high availability, and streamline disaster recovery across regions." name="twitter:description"/><meta content="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/6588b40b928091ed17607e2f_Brainboard%20-%20Open%20Graph.png" name="twitter:image"/><meta property="og:type" content="website"/><meta content="summary_large_image" name="twitter:card"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="nsABsg1bNbFTXACcoPCv3adRGwKpkhBrFCh3jd5A6eY" name="google-site-verification"/><link href="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/css/brainboard-new.webflow.shared.c80fc5add.min.css" rel="stylesheet" type="text/css" integrity="sha384-yA/Frd5RO1YgKp3/Y93Yf5mmYM9a19CImXjBNPMCyE9W8VjoGoTgE5uNFa10x4Lm" crossorigin="anonymous"/><style>@media (min-width:992px) {html.w-mod-js:not(.w-mod-ix) [data-w-id="3ec104e8-b0f7-324f-ec8a-43410f1477cf"] {display:none;}html.w-mod-js:not(.w-mod-ix) [data-w-id="43345aab-85ff-051a-0f6b-85e795823b51"] {display:none;}html.w-mod-js:not(.w-mod-ix) [data-w-id="8a611359-8a61-4053-0514-f7612b6b902f"] {-webkit-transform:translate3d(0, 0rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 0rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 0rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 0rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:1;}html.w-mod-js:not(.w-mod-ix) [data-w-id="2528ae1f-f57d-13e1-b087-bd703823c026"] {opacity:0;}html.w-mod-js:not(.w-mod-ix) [data-w-id="8ee9fb27-ccfd-6eaf-2caa-c9ab63bb020d"] {opacity:0;width:55%;}html.w-mod-js:not(.w-mod-ix) [data-w-id="e8cc3511-d007-989a-eac9-c47b77799020"] {opacity:0;}html.w-mod-js:not(.w-mod-ix) [data-w-id="428091e4-4edf-5514-17d1-2ab2fc684f4c"] {opacity:0;}html.w-mod-js:not(.w-mod-ix) [data-w-id="844d90b6-ffdc-d8d5-9983-6b1fb712b13c"] {opacity:0;}}@media (max-width:991px) and (min-width:768px) {html.w-mod-js:not(.w-mod-ix) [data-w-id="844d90b6-ffdc-d8d5-9983-6b1fb712b13c"] {opacity:0;}html.w-mod-js:not(.w-mod-ix) [data-w-id="8a611359-8a61-4053-0514-f7612b6b902f"] {-webkit-transform:translate3d(0, 0rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 0rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 0rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 0rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:1;}html.w-mod-js:not(.w-mod-ix) [data-w-id="8ee9fb27-ccfd-6eaf-2caa-c9ab63bb020d"] {-webkit-transform:translate3d(0, 0rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 0rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 0rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 0rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0;width:55%;}html.w-mod-js:not(.w-mod-ix) [data-w-id="2528ae1f-f57d-13e1-b087-bd703823c026"] {opacity:0;}html.w-mod-js:not(.w-mod-ix) [data-w-id="e8cc3511-d007-989a-eac9-c47b77799020"] {opacity:0;}html.w-mod-js:not(.w-mod-ix) [data-w-id="428091e4-4edf-5514-17d1-2ab2fc684f4c"] {opacity:0;}}@media (max-width:767px) and (min-width:480px) {html.w-mod-js:not(.w-mod-ix) [data-w-id="8a611359-8a61-4053-0514-f7612b6b902f"] {-webkit-transform:translate3d(0, 0rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 0rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 0rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 0rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:1;}html.w-mod-js:not(.w-mod-ix) [data-w-id="8ee9fb27-ccfd-6eaf-2caa-c9ab63bb020d"] {-webkit-transform:translate3d(0, 0rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 0rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 0rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 0rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0;width:55%;}html.w-mod-js:not(.w-mod-ix) [data-w-id="2528ae1f-f57d-13e1-b087-bd703823c026"] {opacity:0;}html.w-mod-js:not(.w-mod-ix) [data-w-id="e8cc3511-d007-989a-eac9-c47b77799020"] {opacity:0;}html.w-mod-js:not(.w-mod-ix) [data-w-id="428091e4-4edf-5514-17d1-2ab2fc684f4c"] {opacity:0;}}@media (max-width:479px) {html.w-mod-js:not(.w-mod-ix) [data-w-id="8a611359-8a61-4053-0514-f7612b6b902f"] {-webkit-transform:translate3d(0, 0rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 0rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 0rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 0rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:1;}html.w-mod-js:not(.w-mod-ix) [data-w-id="8ee9fb27-ccfd-6eaf-2caa-c9ab63bb020d"] {-webkit-transform:translate3d(0, 0rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 0rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 0rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 0rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0;width:55%;}html.w-mod-js:not(.w-mod-ix) [data-w-id="2528ae1f-f57d-13e1-b087-bd703823c026"] {opacity:0;}html.w-mod-js:not(.w-mod-ix) [data-w-id="e8cc3511-d007-989a-eac9-c47b77799020"] {opacity:0;}html.w-mod-js:not(.w-mod-ix) [data-w-id="428091e4-4edf-5514-17d1-2ab2fc684f4c"] {opacity:0;}}</style><script src="https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js" type="b75b51532564f30d18b738e5-text/javascript"></script><script type="b75b51532564f30d18b738e5-text/javascript">WebFont.load({  google: {    families: ["Instrument Sans:300,400,500,600,700","Space Mono:400,700"]  }});</script><script type="b75b51532564f30d18b738e5-text/javascript">!function(o,c){var n=c.documentElement,t=" w-mod-";n.className+=t+"js",("ontouchstart"in o||o.DocumentTouch&&c instanceof DocumentTouch)&&(n.className+=t+"touch")}(window,document);</script><link href="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/6588b145928091ed175f2c17_favicon.png" rel="shortcut icon" type="image/x-icon"/><link href="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/6588b14944c99d680dbe36c7_webclip.png" rel="apple-touch-icon"/><link href="index.html" rel="canonical"/><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Brainboard",
+  "url": "/",
+  "description": "Brainboard is an AI driven platform to visually design, generate terraform code and manage cloud infrastructure, collaboratively.",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "Web",
+  "inLanguage": "en",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock",
+    "url": "https://app.brainboard.co/"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "5",
+    "reviewCount": "15"
+  },
+  "featureList": [
+    "Smart cloud designer",
+    "Terraform & OpenTofu modules",
+    "GitOps workflow",
+    "Drift detection and remediation",
+    "Synchronized architectures",
+    "Visual CI/CD engine",
+    "AI-powered infrastructure generation",
+    "Multi-cloud support (AWS, Azure, GCP, OCI, Scaleway)",
+    "RBAC and access control",
+    "Template management"
+  ],
+  "provider": {
+    "@type": "Organization",
+    "name": "Brainboard",
+    "url": "/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65818f68926de9e066f17d9e_brainboard-logo.svg"
+    },
+    "sameAs": [
+      "https://www.linkedin.com/company/brainboard",
+      "https://twitter.com/brainboard_co",
+      "https://github.com/brainboard",
+      "https://www.youtube.com/channel/UCB0DLhFEgta83U62mQzxGPg",
+      "https://brainboard-community.slack.com",
+      "https://blog.brainboard.co/"
+    ]
+  }
+}
+</script><!-- Privacy-friendly analytics by Plausible -->
+<script async src="https://plausible.io/js/pa-4jKrGZ6mDSl-t7x51byfg.js" type="b75b51532564f30d18b738e5-text/javascript"></script>
+<script type="b75b51532564f30d18b738e5-text/javascript">
+  window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};
+  plausible.init()
+</script>
+
+<!-- PostHog -->
+<script defer type="b75b51532564f30d18b738e5-text/javascript">
+    !function(t,e){var o,n,p,r;e.__SV||(window.posthog && window.posthog.__loaded)||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="init Fe Us zs Oe js Ns capture Ze calculateEventProperties Hs register register_once register_for_session unregister unregister_for_session Js getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSurveysLoaded onSessionId getSurveys getActiveMatchingSurveys renderSurvey displaySurvey canRenderSurvey canRenderSurveyAsync identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty Gs qs createPersonProfile Vs As Ks opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing get_explicit_consent_status is_capturing clear_opt_in_out_capturing Bs debug L Ws getPageViewId captureTraceFeedback captureTraceMetric".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+    posthog.init('phc_S8SETW3nXG68EmGfIvTSB5bdFljsRbNrq3DKqDac8zY', {
+        api_host: 'https://us.i.posthog.com',
+        defaults: '2025-05-24',
+        person_profiles: 'identified_only', // or 'always' to create profiles for anonymous users as well
+    })
+</script>
+
+<script type="b75b51532564f30d18b738e5-text/javascript" id="hs-script-loader" defer src="https://js.hs-scripts.com/6957131.js"></script>
+<script type="b75b51532564f30d18b738e5-text/javascript" defer src="https://cdn.jsdelivr.net/npm/showdown@2.1.0/dist/showdown.min.js"></script>
+<script src="https://tag.clearbitscripts.com/v1/pk_4c1c9141b70392165d358c936ac5ccda/tags.js" referrerpolicy="strict-origin-when-cross-origin" defer type="b75b51532564f30d18b738e5-text/javascript"></script>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-7WDB5NPBJJ" type="b75b51532564f30d18b738e5-text/javascript"></script>
+<script type="b75b51532564f30d18b738e5-text/javascript">
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-7WDB5NPBJJ');
+</script>
+
+<style>
+ ::selection {color: #FFFFFF; background: #714EFF;}
+  .nav-item-menu.w-dropdown-list.w--open{display: flex!important}
+.ham {
+ width: 48px;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: transform 400ms;
+  -moz-user-select: none;
+  -webkit-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+.hamRotate.active {
+  transform: rotate(45deg);
+}
+.hamRotate180.active {
+  transform: rotate(180deg);
+}
+.line {
+  fill:none;
+  transition: stroke-dasharray 400ms, stroke-dashoffset 400ms;
+  stroke:#fff;
+  stroke-width:5.5;
+  stroke-linecap:round;
+}
+.ham1 .top {
+  stroke-dasharray: 40 139;
+}
+.ham1 .bottom {
+  stroke-dasharray: 40 180;
+}
+.ham1.active .top {
+  stroke-dashoffset: -98px;
+}
+.ham1.active .bottom {
+  stroke-dashoffset: -138px;
+}
+.bb-header-navbar-menu-container.active{
+  height: calc(100dvh - 72px);
+  transition: height 0.4s ease-out, opacity 0.4s ease-out;
+  overflow-y: scroll;
+  padding: 24px 20px;
+  opacity: 1;
+}
+body.mobileMenuOpen{
+  overflow: hidden!important
+}
+body{
+	width: 100vw;
+  overflow-x: hidden;
+}
+</style>
+<style>
+
+.hero_container_animated{
+  animation-duration: 1.2s;
+  animation-fill-mode: both;
+  animation-name: fadeInBottom
+}
+.subheader_animated{
+  animation-duration: 0.8s;
+  animation-fill-mode: both;
+  animation-name: fadeInBottomMore;
+  animation-delay: 0.6s
+}
+
+.button_animated{
+  animation-duration: 0.8s;
+  animation-fill-mode: both;
+  animation-name: fadeInBottom;
+  animation-delay: 0.8s
+}
+
+.animate_fade_in.container_animated{
+  animation-duration: 1s;
+  animation-fill-mode: both;
+  animation-name: fadeIn;
+  animation-delay: 0.9s
+}
+
+.animated_terraform{
+  animation-duration: 1s;
+  animation-fill-mode: both;
+  animation-name: fadeInBottomMore;
+  animation-delay: 1s;
+  animation-direction: backwards
+}
+.azure_animated{
+  animation-duration: 1.5s;
+  animation-fill-mode: both;
+  animation-name: fadeInBottomCenterLeft;
+  animation-delay: 1.5s;
+}
+
+.aws_animated{
+  animation-duration: 1.5s;
+  animation-fill-mode: both;
+  animation-name: fadeInBottomCenterRight;
+  animation-delay: 1s;
+}
+
+.gcp_animated{
+  animation-duration: 1.5s;
+  animation-fill-mode: both;
+  animation-name: fadeInBottomCenterLeftSmall;
+  animation-delay: 1.2s;
+}
+.oci_animated{
+  animation-duration: 1.5s;
+  animation-fill-mode: both;
+  animation-name: fadeInBottomCenterRightSmall;
+  animation-delay: 1.4s;
+}
+
+.path_animated{
+  animation-duration: 1.5s;
+  animation-name: rollIn;
+  animation-delay: 1s;
+  animation-fill-mode: both;
+}
+
+.animated_steven, .animated_john{
+  animation-duration: 1s;
+  animation-name: fadeIn;
+  animation-delay: 0.8s;
+  animation-fill-mode: both;
+}
+.mockup_animated{
+  animation-duration: 1s;
+  animation-name: fadeInMockUp;
+  animation-delay: 0.8s;
+  animation-fill-mode: both;
+}
+
+.gradient_animated{
+transform-origin: bottom ;
+  animation-duration: 1.3s;
+  animation-name: lightIn;
+  animation-delay: 1s;
+  animation-fill-mode: both;
+
+}
+@keyframes rollIn {
+   0% {opacity: 0; transform: translate(60%, 60%) rotate(80deg);}
+   100% { opacity: 1; transform: translate(20%, -20%) rotate(0);}
+}
+
+@keyframes lightIn {
+   0% {opacity: 0; transform: translateY(20%) scale(0);}
+   100% { opacity: 1; transform: translate(0%) scale(1); }
+}
+
+
+@keyframes fadeInBottomCenterLeft {
+    0% {opacity: 0;transform: translate(20%, 60%) rotate(-15deg);}
+    60% { opacity: 1; transform: translate(-10%, -18%) rotate(-15deg);}
+    100% { opacity: 1; transform: translate(-10%, -10%) rotate(-15deg);}
+}
+
+@keyframes fadeInBottomCenterLeftSmall {
+    0% {opacity: 0;transform: translate(-15%, 40%) rotate(-10deg);}
+    60% { opacity: 1; transform: translate(-10%, -18%) rotate(-10deg);}
+    100% { opacity: 1; transform: translate(-10%, -10%) rotate(-10deg);}
+}
+@keyframes fadeInBottomCenterRightSmall {
+    0% {opacity: 0;transform: translate(-15%, 40%) rotate(-10deg);}
+    60% { opacity: 1; transform: translate(10%, -18%) rotate(-10deg);}
+    100% { opacity: 1; transform: translate(10%, -10%) rotate(-10deg);}
+}
+
+@keyframes fadeInBottomCenterRight {
+    0% {
+        opacity: 0;
+        transform: translate(-20%, 60%) rotate(15deg);
+    }
+    60% { opacity: 1; transform: translate(10%, -18%) rotate(15deg);}
+    100% { opacity: 1; transform: translate(10%, -10%) rotate(15deg);}
+}
+
+
+@keyframes fadeInBottom {
+    from {
+        opacity: 0;
+        transform: translateY(40%);
+    }
+    to { opacity: 1; transform: translateY(0%);}
+}
+
+@keyframes fadeInBottomMore {
+    from {
+        opacity: 0;
+        transform: translateY(60%);
+    }
+    to { opacity: 1; transform: translateY(0%);}
+}
+
+@keyframes fadeInMockUp {
+ 0% { opacity: 0; transform: translateY(5%);}
+ 50% { opacity: 0.8; transform: translateY(-5%);}
+ 100% { opacity: 1; transform: translateY(0%);}
+}
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to { opacity: 1; }
+}
+
+.cursor-fixed {
+    pointer-events: none;
+
+  }
+
+  .carousel-block {
+    display: flex;
+    animation: scroll 20s linear infinite;
+  }
+
+  @media screen and (max-width: 912px) {
+    #buttons {
+      opacity: 0;
+      transition: opacity 0.3s ease;
+      /* Added transition effect */
+      /* ... other button styles ... */
+    }
+  }
+  
+  .visual-box video, .visual-box img {
+	position: absolute;
+  height: 513px;
+  border-radius: 12px;
+  overflow: hidden;
+	}
+  
+  .visual-box img {
+  
+  max-width: unset;
+
+	}
+  
+  .visual-box.left video, .visual-box.left img {
+  
+	inset: auto 60px auto auto;
+	}
+  
+  .visual-box.right video, .visual-box.right img {
+  
+	inset: auto auto auto 60px;
+
+	}
+  
+  @media only screen and (max-width: 920px) {
+  
+  .visual-box img {
+    width: 100%;
+    border-radius: 8px;
+  	overflow: hidden;
+    position: static;
+    height: auto;
+  }
+}
+
+/* Desktop Feedback Slider */
+
+@media (min-width: 920px) {
+		.feedback-slider {
+  		min-width: 100%;
+		}
+  
+		.feedback-slider-list {
+			display: grid;
+			grid-auto-flow: column;
+			justify-content: space-between;
+			animation: slide infinite linear 120s; 
+			grid-column-gap: 16px;
+			grid-row-gap: 16px;
+			grid-template-rows: auto auto;
+			grid-template-columns: 1fr 1fr 1fr;
+			grid-auto-columns: 1fr;
+    	padding-right: 16px;
+		}
+
+		@keyframes slide {
+			0% {
+				transform: translateX(0);
+			}
+			100% {
+				transform: translateX(calc(-460px * 9));
+			}
+		}
+}
+
+/* Mobile Feedback Slider */
+
+@media (max-width: 920px) {
+	.feedback-slider{
+		overflow-x: scroll;
+	}
+	.feedback-slider-item.full-width{
+		width: 300px;
+		height: 380px;
+	}
+  .feedback-slider {
+    -ms-overflow-style: none;  /* Internet Explorer 10+ */
+    scrollbar-width: none;  /* Firefox */
+	}
+	.feedback-slider::-webkit-scrollbar {
+		display: none;
+	}
+}
+
+</style><script src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299%2F689e5ba67671442434f3ca35%2F69cd7c1a7a0ce9d265836ef4%2Fseo_og_twitter_tags-1.0.0.js" type="b75b51532564f30d18b738e5-text/javascript"></script><script src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299%2F689e5ba67671442434f3ca35%2F69cd7c487fe2b95fae5e5265%2Fseo_robots_meta-1.0.0.js" type="b75b51532564f30d18b738e5-text/javascript"></script><script src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299%2F689e5ba67671442434f3ca35%2F69cd7c490ee03907f33e4529%2Fseo_preconnect_hints-1.0.0.js" type="b75b51532564f30d18b738e5-text/javascript"></script><script src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299%2F689e5ba67671442434f3ca35%2F69cd80d03a4dc289360a44f4%2Fschema_organization-1.0.0.js" type="b75b51532564f30d18b738e5-text/javascript"></script><script src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299%2F689e5ba67671442434f3ca35%2F69cd840cdd9c264203186749%2Fschemahowtoawsreverseengineer-1.0.0.js" type="b75b51532564f30d18b738e5-text/javascript"></script><script src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299%2F689e5ba67671442434f3ca35%2F69cd8438f55660705ee21b77%2Fschemahowtosecurecloudinfra-1.0.0.js" type="b75b51532564f30d18b738e5-text/javascript"></script><script src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299%2F689e5ba67671442434f3ca35%2F69cd84381586a364e7f9e33d%2Fschemahowtolifecycleterraform-1.0.0.js" type="b75b51532564f30d18b738e5-text/javascript"></script><script src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299%2F689e5ba67671442434f3ca35%2F69cd8439eb0c9b2db1dd384f%2Fschemahowtoforeachterraform-1.0.0.js" type="b75b51532564f30d18b738e5-text/javascript"></script><script src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299%2F689e5ba67671442434f3ca35%2F69cd84399a94ec9aeb010d0d%2Fschemahowtodynamicblocktf-1.0.0.js" type="b75b51532564f30d18b738e5-text/javascript"></script><script src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299%2F689e5ba67671442434f3ca35%2F69cd8439a9a0019f3c0ef79c%2Fschemahowtocountterraform-1.0.0.js" type="b75b51532564f30d18b738e5-text/javascript"></script></head><body class="body"><div class="navigation"><div class="bb-header desktop bb"><div class="bb-header-block bb-heder-left-block"><a href="index.html" aria-current="page" class="bb-header-home-link w-inline-block w--current"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/6582d634a178823ef077779a_brainboard-menu-logo.svg" loading="eager" alt="Brainboard cloud designer logo" class="bb-header-logo"/></a></div><div class="bb-header-block bb-header-center-block"><div data-hover="true" data-delay="0" class="bb-nav-item dropdown-nav-item w-dropdown"><div class="nav-item-trigger w-dropdown-toggle"><div class="nav-item-trigger-text">Industries</div><div class="icon-2 w-icon-dropdown-toggle"></div></div><nav class="nav-item-menu w-dropdown-list"><a href="industries/healthcare.html" class="nav-item-menu-item w-inline-block"><div class="nav-item-menu-item-icon-container"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/68962d5464ff38033e8096f2_Frame%201995%20(3).webp" loading="lazy" alt="Brainboard cloud infrastructure feature comparison interface" class="nav-item-menu-item-icon-right use-case-icon"/></div><div class="nav-item-menu-item-label-container"><div class="nav-item-menu-item-text">Healthcare</div><div class="nav-item-menu-item-subtext">Control environments and simplify operations</div></div></a><a href="industries/financial-institutions.html" class="nav-item-menu-item w-inline-block"><div class="nav-item-menu-item-icon-container"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/68962d5a4bb8cfb474554903_Frame%201993%20(3).webp" loading="lazy" alt="Brainboard cloud infrastructure feature comparison interface" class="nav-item-menu-item-icon-right use-case-icon"/></div><div class="nav-item-menu-item-label-container"><div class="nav-item-menu-item-text">Financial</div><div class="nav-item-menu-item-subtext">Fragmentation leads to increased costs, inefficiency and risk</div></div></a><a href="industries/retail.html" class="nav-item-menu-item w-inline-block"><div class="nav-item-menu-item-icon-container"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/68962d571698ec16f7b4bbfe_Frame%201994%20(3).webp" loading="lazy" alt="Brainboard cloud infrastructure feature comparison interface" class="nav-item-menu-item-icon-right use-case-icon"/></div><div class="nav-item-menu-item-label-container"><div class="nav-item-menu-item-text">Retail</div><div class="nav-item-menu-item-subtext">Unify financial operations to reduce risk and costs</div></div></a><a href="industries/telecommunication.html" class="nav-item-menu-item w-inline-block"><div class="nav-item-menu-item-icon-container"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/68d42081c403fe894c675c7b_solar_global-outline.webp" loading="lazy" alt="Global cloud infrastructure management icon" class="nav-item-menu-item-icon-right use-case-icon"/></div><div class="nav-item-menu-item-label-container"><div class="nav-item-menu-item-text">Telecommunication</div><div class="nav-item-menu-item-subtext">Simplify network complexity and accelerate service delivery</div></div></a><a href="industries/government.html" class="nav-item-menu-item w-inline-block"><div class="nav-item-menu-item-icon-container"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/68d41ff67225db02456c2a85_mingcute_government-line.webp" loading="lazy" alt="Government sector cloud compliance icon" class="nav-item-menu-item-icon-right use-case-icon"/></div><div class="nav-item-menu-item-label-container"><div class="nav-item-menu-item-text">Government</div><div class="nav-item-menu-item-subtext">Secure, compliant, and efficient cloud adoption for the public sector</div></div></a></nav></div><div data-hover="true" data-delay="0" class="bb-nav-item dropdown-nav-item w-dropdown"><div class="nav-item-trigger w-dropdown-toggle"><div class="nav-item-trigger-text">Use cases</div><div class="icon-2 w-icon-dropdown-toggle"></div></div><nav class="nav-item-menu w-dropdown-list"><a href="use-cases/move-to-iac.html" class="nav-item-menu-item w-inline-block"><div class="nav-item-menu-item-icon-container"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/6883967e11100fa56cf9af65_Frame%201985%20(2).webp" loading="lazy" alt="Brainboard cloud infrastructure feature comparison interface" class="nav-item-menu-item-icon-right use-case-icon"/></div><div class="nav-item-menu-item-label-container"><div class="nav-item-menu-item-text">Move to Infrastructure as Code</div><div class="nav-item-menu-item-subtext">The easiest way to move to IaC: Brainboard one click migration.<br/></div></div></a><a href="use-cases/standardize-iac.html" class="nav-item-menu-item w-inline-block"><div class="nav-item-menu-item-icon-container"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/68839e3d29618d5c2ff78b41_Frame%201986%20(1).webp" loading="lazy" alt="Brainboard cloud infrastructure feature comparison interface" class="nav-item-menu-item-icon-right use-case-icon"/></div><div class="nav-item-menu-item-label-container"><div class="nav-item-menu-item-text">Standardize IaC</div><div class="nav-item-menu-item-subtext">Give your users a reason to follow your guidelines.<br/></div></div></a><a href="use-cases/self-serve-model.html" class="nav-item-menu-item w-inline-block"><div class="nav-item-menu-item-icon-container"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/6883a02e62cc0a711f9dad7a_Frame%201988%20(2).webp" loading="lazy" alt="Brainboard cloud infrastructure feature comparison interface" class="nav-item-menu-item-icon-right use-case-icon"/></div><div class="nav-item-menu-item-label-container"><div class="nav-item-menu-item-text">Self-serve model<br/></div><div class="nav-item-menu-item-subtext">Build your internal service catalog to easily provision on-demand infrastructure.<br/></div></div></a><a href="use-cases/lower-the-learning-curve.html" class="nav-item-menu-item w-inline-block"><div class="nav-item-menu-item-icon-container"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/6883a08f38e0e5200b83e5fd_Frame%201989%20(1).webp" loading="lazy" alt="Brainboard cloud infrastructure feature comparison interface" class="nav-item-menu-item-icon-right use-case-icon"/></div><div class="nav-item-menu-item-label-container"><div class="nav-item-menu-item-text">Lower the learning curve<br/></div><div class="nav-item-menu-item-subtext">You don’t need to learn everything at once. Learn by doing.<br/></div></div></a><a href="use-cases/disaster-recovery.html" class="nav-item-menu-item w-inline-block"><div class="nav-item-menu-item-icon-container"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/6883a154ec40fbfca999e46d_Frame%201990%20(1).webp" loading="lazy" alt="Brainboard cloud infrastructure feature comparison interface" class="nav-item-menu-item-icon-right use-case-icon"/></div><div class="nav-item-menu-item-label-container"><div class="nav-item-menu-item-text">Your Disaster Recovery strategy<br/></div><div class="nav-item-menu-item-subtext">Systems fail, all the time. Plan ahead and protect against the unknown today!<br/></div></div></a></nav></div><div data-hover="true" data-delay="0" class="bb-nav-item dropdown-nav-item w-dropdown"><div class="nav-item-trigger w-dropdown-toggle"><div class="nav-item-trigger-text">Features</div><div class="icon-2 w-icon-dropdown-toggle"></div></div><nav class="nav-item-menu w-dropdown-list"><a href="features/smart-cloud-designer.html" class="nav-item-menu-item w-inline-block"><div class="nav-item-menu-item-icon-container"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65dba46509d579631b7a73cd_design.svg" loading="lazy" alt="" class="nav-item-menu-item-icon-right"/></div><div class="nav-item-menu-item-label-container"><div class="nav-item-menu-item-text">Smart cloud designer</div><div class="nav-item-menu-item-subtext">The power of design combined with the flexibility of code</div></div></a><a href="features/terraform-opentofu-modules.html" class="nav-item-menu-item w-inline-block"><div class="nav-item-menu-item-icon-container"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65d74700ab093718f13b133d_TFOT.svg" loading="lazy" alt="Terraform and OpenTofu" class="nav-item-menu-item-icon-right"/></div><div class="nav-item-menu-item-label-container"><div class="nav-item-menu-item-text">Terraform &amp; OpenTofu modules</div><div class="nav-item-menu-item-subtext">Central &amp; single source of truth of your private, public and/or community modules.</div></div></a><a href="features/gitops-workflow.html" class="nav-item-menu-item w-inline-block"><div class="nav-item-menu-item-icon-container"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65d747005f6e0901e0dcadf2_git.svg" loading="lazy" alt="" class="nav-item-menu-item-icon-right"/></div><div class="nav-item-menu-item-label-container"><div class="nav-item-menu-item-text">GitOps workflow</div><div class="nav-item-menu-item-subtext">Smoothly connect your cloud infrastructure with your git repository.</div></div></a><a href="features/drift-detection-and-remediation.html" class="nav-item-menu-item w-inline-block"><div class="nav-item-menu-item-icon-container"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/66fa8a43ee00c64fbc382d23_Vector.svg" loading="lazy" alt="Brainboard cloud infrastructure platform image" class="nav-item-menu-item-icon-right"/></div><div class="nav-item-menu-item-label-container"><div class="nav-item-menu-item-text">Drift detection and remediation</div><div class="nav-item-menu-item-subtext">Monitor and maintain control of any drift between your source of truth and your cloud provider.</div></div></a><a href="features/synchronized-architectures.html" class="nav-item-menu-item w-inline-block"><div class="nav-item-menu-item-icon-container"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/671b854741cf6937ca277d7b_Frame.svg" loading="lazy" alt="" class="nav-item-menu-item-icon-right"/></div><div class="nav-item-menu-item-label-container"><div class="nav-item-menu-item-text">Synchronized architectures<br/></div><div class="nav-item-menu-item-subtext">Eliminate drift between your environments (dev, QA, staging, prod…).</div></div></a></nav></div><div data-hover="true" data-delay="0" class="bb-nav-item dropdown-nav-item w-dropdown"><div class="nav-item-trigger w-dropdown-toggle"><div class="nav-item-trigger-text">Resources</div><div class="icon-2 w-icon-dropdown-toggle"></div></div><nav class="nav-item-menu with-feature w-dropdown-list"><a href="cloud-architectures.html" target="_blank" class="w-inline-block"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/673cdbcc585dd6e890a7bf19_Frame%201636.webp" loading="lazy" sizes="100vw" srcset="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/673cdbcc585dd6e890a7bf19_Frame%201636-p-500.webp 500w, https://cdn.prod.website-files.com/65804fa74751b18ff1417299/673cdbcc585dd6e890a7bf19_Frame%201636.webp 636w" alt="Brainboard cloud infrastructure designer view" class="image-130"/></a><div class="nav-item-menu no-border padding-2-rem"><a href="https://security.brainboard.co/" target="_blank" class="nav-item-menu-item w-inline-block"><div class="nav-item-menu-item-label-container"><div class="nav-item-menu-item-text">Security portal</div></div><div class="nav-item-menu-item-right-icon-container"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65e5cd2d9ef6cf7286acb143_arrow-up-right.svg" loading="lazy" alt="" class="nav-item-menu-item-icon-right"/></div></a><a href="https://brainboard.co/case-studies" class="nav-item-menu-item w-inline-block"><div class="nav-item-menu-item-label-container"><div class="nav-item-menu-item-text">Case studies</div></div><div class="nav-item-menu-item-right-icon-container"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65e5cd2d9ef6cf7286acb143_arrow-up-right.svg" loading="lazy" alt="" class="nav-item-menu-item-icon-right"/></div></a><a href="blog.html" target="_blank" class="nav-item-menu-item w-inline-block"><div class="nav-item-menu-item-label-container"><div class="nav-item-menu-item-text">Blog</div></div><div class="nav-item-menu-item-right-icon-container"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65e5cd2d9ef6cf7286acb143_arrow-up-right.svg" loading="lazy" alt="" class="nav-item-menu-item-icon-right"/></div></a><a href="https://youtube.com/playlist?list=PLIuWze7quVLDSxJKDj3pRSqvmHAzQ_9vd&amp;si=473sMSMvv5cb9rNH" target="_blank" class="nav-item-menu-item w-inline-block"><div class="nav-item-menu-item-label-container"><div class="nav-item-menu-item-text">Webinar</div></div><div class="nav-item-menu-item-right-icon-container"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65e5cd2d9ef6cf7286acb143_arrow-up-right.svg" loading="lazy" alt="" class="nav-item-menu-item-icon-right"/></div></a><a href="https://docs.brainboard.co/changelog" target="_blank" class="nav-item-menu-item w-inline-block"><div class="nav-item-menu-item-label-container"><div class="nav-item-menu-item-text">Changelog</div></div><div class="nav-item-menu-item-right-icon-container"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65e5cd2d9ef6cf7286acb143_arrow-up-right.svg" loading="lazy" alt="" class="nav-item-menu-item-icon-right"/></div></a><a href="resources/integrations.html" class="nav-item-menu-item w-inline-block"><div class="nav-item-menu-item-label-container"><div class="nav-item-menu-item-text">Integrations</div></div><div class="nav-item-menu-item-right-icon-container"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65e5cd2d9ef6cf7286acb143_arrow-up-right.svg" loading="lazy" alt="" class="nav-item-menu-item-icon-right"/></div></a><a href="https://docs.brainboard.co/" target="_blank" class="nav-item-menu-item w-inline-block"><div class="nav-item-menu-item-label-container"><div class="nav-item-menu-item-text">Docs</div></div><div class="nav-item-menu-item-right-icon-container"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65e5cd2d9ef6cf7286acb143_arrow-up-right.svg" loading="lazy" alt="" class="nav-item-menu-item-icon-right"/></div></a></div></nav></div><a href="pricing.html" class="nav-item-trigger w-inline-block"><div class="nav-item-trigger-text">Pricing</div></a></div><div class="bb-header-block bb-header-right-block"><a href="contact-us.html" class="nav-item-trigger w-inline-block"><div class="nav-item-trigger-text">Contact us</div></a><div class="nav-cta-container"><a href="https://app.brainboard.co/" class="button-s-sm gradient-cta-dark w-inline-block"><div class="text-block-8">Login</div></a><a href="https://app.brainboard.co" class="button-p-sm gradient-cta w-inline-block"><div class="text-block-8">Start for free</div></a></div></div></div><div class="bb-header mobile"><div class="bb-header-navbar-mobile"><div class="bb-header-block bb-heder-left-block"><a href="index.html" aria-current="page" class="bb-header-home-link w-inline-block w--current"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/6582d634a178823ef077779a_brainboard-menu-logo.svg" loading="lazy" alt="Brainboard cloud designer logo" class="bb-header-logo"/></a></div><div class="bb-header-block bb-header-right-block"><div class="login-container-copy"><a href="https://app.brainboard.co" class="button-p-sm gradient-cta w-inline-block"><div class="text-block-8">Start for free</div></a></div><div class="nav-menu-button-mobile"><div class="html-embed-4 w-embed"><svg id="hamIcon" class="ham hamRotate ham1" viewBox="0 0 100 100" width="80">
+  <path
+        class="line top"
+        d="m 30,33 h 40 c 0,0 9.044436,-0.654587 9.044436,-8.508902 0,-7.854315 -8.024349,-11.958003 -14.89975,-10.85914 -6.875401,1.098863 -13.637059,4.171617 -13.637059,16.368042 v 40" />
+  <path
+        class="line middle"
+        d="m 30,50 h 40" />
+  <path
+        class="line bottom"
+        d="m 30,67 h 40 c 12.796276,0 15.357889,-11.717785 15.357889,-26.851538 0,-15.133752 -4.786586,-27.274118 -16.667516,-27.274118 -11.88093,0 -18.499247,6.994427 -18.435284,17.125656 l 0.252538,40" />
+</svg></div></div></div></div><div id="menuMobile" class="bb-header-navbar-menu-container"><div class="navbar-menu-block"><div class="nav-mobile-menu-block-link-wrapper">Industries</div><ul role="list" class="navbar-menu-list w-list-unstyled"><li><a href="industries/healthcare.html" class="nav-item-menu-item mobile w-inline-block"><div class="nav-item-menu-item-icon-container"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/68962d5464ff38033e8096f2_Frame%201995%20(3).webp" loading="lazy" alt="Brainboard cloud infrastructure feature comparison interface" class="nav-item-menu-item-icon-right"/></div><div class="nav-item-menu-item-label-container"><div class="nav-item-menu-item-text mobile">Healthcare</div><div class="nav-item-menu-item-subtext mobile">Control environments and simplify operations</div></div></a></li><li><a href="industries/financial-institutions.html" class="nav-item-menu-item mobile w-inline-block"><div class="nav-item-menu-item-icon-container"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/68962d5a4bb8cfb474554903_Frame%201993%20(3).webp" loading="lazy" alt="Brainboard cloud infrastructure feature comparison interface" class="nav-item-menu-item-icon-right"/></div><div class="nav-item-menu-item-label-container"><div class="nav-item-menu-item-text mobile">Financial</div><div class="nav-item-menu-item-subtext mobile">Fragmentation leads to increased costs, inefficiency and risk</div></div></a></li><li><a href="industries/retail.html" class="nav-item-menu-item mobile w-inline-block"><div class="nav-item-menu-item-icon-container"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/68962d571698ec16f7b4bbfe_Frame%201994%20(3).webp" loading="lazy" alt="Brainboard cloud infrastructure feature comparison interface" class="nav-item-menu-item-icon-right"/></div><div class="nav-item-menu-item-label-container"><div class="nav-item-menu-item-text mobile">Retail</div><div class="nav-item-menu-item-subtext mobile">Unify financial operations to reduce risk and costs</div></div></a></li><li><a href="industries/telecommunication.html" class="nav-item-menu-item mobile w-inline-block"><div class="nav-item-menu-item-icon-container"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/68d42081c403fe894c675c7b_solar_global-outline.webp" loading="lazy" alt="Global cloud infrastructure management icon" class="nav-item-menu-item-icon-right"/></div><div class="nav-item-menu-item-label-container"><div class="nav-item-menu-item-text mobile">Telecommunication</div><div class="nav-item-menu-item-subtext mobile">Simplify network complexity and accelerate service delivery</div></div></a></li><li><a href="industries/government.html" class="nav-item-menu-item mobile w-inline-block"><div class="nav-item-menu-item-icon-container"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/68d41ff67225db02456c2a85_mingcute_government-line.webp" loading="lazy" alt="Government sector cloud compliance icon" class="nav-item-menu-item-icon-right"/></div><div class="nav-item-menu-item-label-container"><div class="nav-item-menu-item-text mobile">Government</div><div class="nav-item-menu-item-subtext mobile">Secure, compliant, and efficient cloud adoption for the public sector</div></div></a></li></ul></div><div class="navbar-menu-block"><div class="nav-mobile-menu-block-link-wrapper">Use cases</div><ul role="list" class="navbar-menu-list w-list-unstyled"><li><a href="use-cases/move-to-iac.html" target="_blank" class="nav-item-menu-item mobile w-inline-block"><div class="nav-item-menu-item-icon-container"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/6883967e11100fa56cf9af65_Frame%201985%20(2).webp" loading="lazy" alt="Brainboard cloud infrastructure feature comparison interface" class="nav-item-menu-item-icon-right"/></div><div class="nav-item-menu-item-label-container"><div class="nav-item-menu-item-text mobile">Move to IaC</div><div class="nav-item-menu-item-subtext mobile">The easiest way to move to IaC: Brainboard one click migration.</div></div></a></li><li><a href="use-cases/standardize-iac.html" target="_blank" class="nav-item-menu-item mobile w-inline-block"><div class="nav-item-menu-item-icon-container"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/68839e3d29618d5c2ff78b41_Frame%201986%20(1).webp" loading="lazy" alt="Brainboard cloud infrastructure feature comparison interface" class="nav-item-menu-item-icon-right"/></div><div class="nav-item-menu-item-label-container"><div class="nav-item-menu-item-text mobile">Standardize IaC</div><div class="nav-item-menu-item-subtext mobile">Give your users a reason to follow your guidelines.</div></div></a></li><li><a href="use-cases/self-serve-model.html" target="_blank" class="nav-item-menu-item mobile w-inline-block"><div class="nav-item-menu-item-icon-container"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/6883a02e62cc0a711f9dad7a_Frame%201988%20(2).webp" loading="lazy" alt="Brainboard cloud infrastructure feature comparison interface" class="nav-item-menu-item-icon-right"/></div><div class="nav-item-menu-item-label-container"><div class="nav-item-menu-item-text mobile">Self-serve model</div><div class="nav-item-menu-item-subtext mobile">Build your internal service catalog to easily provision on-demand infrastructure.</div></div></a></li><li><a href="use-cases/lower-the-learning-curve.html" target="_blank" class="nav-item-menu-item mobile w-inline-block"><div class="nav-item-menu-item-icon-container"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/6883a08f38e0e5200b83e5fd_Frame%201989%20(1).webp" loading="lazy" alt="Brainboard cloud infrastructure feature comparison interface" class="nav-item-menu-item-icon-right"/></div><div class="nav-item-menu-item-label-container"><div class="nav-item-menu-item-text mobile">Lower the learning curve</div><div class="nav-item-menu-item-subtext mobile">You don’t need to learn everything at once. Learn by doing.</div></div></a></li><li><a href="use-cases/disaster-recovery.html" target="_blank" class="nav-item-menu-item mobile w-inline-block"><div class="nav-item-menu-item-icon-container"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/6883a154ec40fbfca999e46d_Frame%201990%20(1).webp" loading="lazy" alt="Brainboard cloud infrastructure feature comparison interface" class="nav-item-menu-item-icon-right"/></div><div class="nav-item-menu-item-label-container"><div class="nav-item-menu-item-text mobile">Your Disaster Recovery strategy</div><div class="nav-item-menu-item-subtext mobile">Systems fail, all the time. Plan ahead and protect against the unknown today!</div></div></a></li></ul></div><div class="navbar-menu-block"><div class="nav-mobile-menu-block-link-wrapper">Features</div><ul role="list" class="navbar-menu-list w-list-unstyled"><li><a href="features/smart-cloud-designer.html" class="nav-item-menu-item mobile w-inline-block"><div class="nav-item-menu-item-icon-container"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65dba46509d579631b7a73cd_design.svg" loading="lazy" alt="" class="nav-item-menu-item-icon-right"/></div><div class="nav-item-menu-item-label-container"><div class="nav-item-menu-item-text mobile">Smart cloud designer</div><div class="nav-item-menu-item-subtext mobile">The power of design combined with the flexibility of code</div></div></a></li><li><a href="features/terraform-opentofu-modules.html" class="nav-item-menu-item mobile w-inline-block"><div class="nav-item-menu-item-icon-container"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65d74700ab093718f13b133d_TFOT.svg" loading="lazy" alt="Terraform and OpenTofu" class="nav-item-menu-item-icon-right"/></div><div class="nav-item-menu-item-label-container"><div class="nav-item-menu-item-text mobile">Terraform &amp; OpenTofu modules</div><div class="nav-item-menu-item-subtext mobile">Central &amp; single source of truth of your private, public and/or community modules.</div></div></a></li><li><a href="features/gitops-workflow.html" class="nav-item-menu-item mobile w-inline-block"><div class="nav-item-menu-item-icon-container"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65d747005f6e0901e0dcadf2_git.svg" loading="lazy" alt="" class="nav-item-menu-item-icon-right"/></div><div class="nav-item-menu-item-label-container"><div class="nav-item-menu-item-text mobile">GitOps workflow</div><div class="nav-item-menu-item-subtext mobile">Smoothly connect your cloud infrastructure with your git repository.</div></div></a></li><li><a href="features/drift-detection-and-remediation.html" class="nav-item-menu-item mobile w-inline-block"><div class="nav-item-menu-item-icon-container"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/66fa8a43ee00c64fbc382d23_Vector.svg" loading="lazy" alt="Brainboard cloud infrastructure platform image" class="nav-item-menu-item-icon-right"/></div><div class="nav-item-menu-item-label-container"><div class="nav-item-menu-item-text mobile">Drift detection and remediation</div><div class="nav-item-menu-item-subtext mobile">Monitor and maintain control of any drift between your source of truth and your cloud provider.</div></div></a></li><li><a href="features/synchronized-architectures.html" class="nav-item-menu-item mobile w-inline-block"><div class="nav-item-menu-item-icon-container"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/671b854741cf6937ca277d7b_Frame.svg" loading="lazy" alt="" class="nav-item-menu-item-icon-right"/></div><div class="nav-item-menu-item-label-container"><div class="nav-item-menu-item-text mobile">Synchronized architectures<br/></div><div class="nav-item-menu-item-subtext mobile">Eliminate drift between your environments (dev, QA, staging, prod…)</div></div></a></li></ul></div><div class="navbar-menu-block"><div class="nav-mobile-menu-block-link-wrapper">Resources</div><ul role="list" class="navbar-menu-list w-list-unstyled"><li><a href="cloud-architectures.html" class="nav-item-trigger mobile w-inline-block"><div class="nav-item-with-icon-container"><div class="nav-item-trigger-text mobile">Cloud architectures</div><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65e5cd2d9ef6cf7286acb143_arrow-up-right.svg" loading="lazy" alt="" class="nav-item-icon"/></div></a></li><li><a href="case-studies.html" class="nav-item-trigger mobile w-inline-block"><div class="nav-item-with-icon-container"><div class="nav-item-trigger-text mobile">Case studies</div><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65e5cd2d9ef6cf7286acb143_arrow-up-right.svg" loading="lazy" alt="" class="nav-item-icon"/></div></a></li><li><a href="https://security.brainboard.co/" target="_blank" class="nav-item-trigger mobile w-inline-block"><div class="nav-item-with-icon-container"><div class="nav-item-trigger-text mobile">Security portal</div><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65e5cd2d9ef6cf7286acb143_arrow-up-right.svg" loading="lazy" alt="" class="nav-item-icon"/></div></a></li><li><a href="blog.html" target="_blank" class="nav-item-trigger mobile w-inline-block"><div class="nav-item-with-icon-container"><div class="nav-item-trigger-text mobile">Blog</div><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65e5cd2d9ef6cf7286acb143_arrow-up-right.svg" loading="lazy" alt="" class="nav-item-icon"/></div></a></li><li><a href="https://youtube.com/playlist?list=PLIuWze7quVLDSxJKDj3pRSqvmHAzQ_9vd&amp;si=473sMSMvv5cb9rNH" target="_blank" class="nav-item-trigger mobile w-inline-block"><div class="nav-item-with-icon-container"><div class="nav-item-trigger-text mobile">Webinar</div><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65e5cd2d9ef6cf7286acb143_arrow-up-right.svg" loading="lazy" alt="" class="nav-item-icon"/></div></a></li><li><a href="https://roadmap.brainboard.co/updates" target="_blank" class="nav-item-trigger mobile w-inline-block"><div class="nav-item-with-icon-container"><div class="nav-item-trigger-text mobile">Changelog</div><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65e5cd2d9ef6cf7286acb143_arrow-up-right.svg" loading="lazy" alt="" class="nav-item-icon"/></div></a></li></ul></div><div class="nav-menu-single-items-container"><a href="https://docs.brainboard.co/" class="nav-mobile-menu-block-link-wrapper w-inline-block"><div class="nav-mobile-menu-block-link-wrapper">Docs</div></a><a href="pricing.html" class="nav-mobile-menu-block-link-wrapper w-inline-block"><div class="nav-mobile-menu-block-link-wrapper">Pricing</div></a><a href="contact-us.html" class="nav-mobile-menu-block-link-wrapper w-inline-block"><div class="nav-mobile-menu-block-link-wrapper">Contact us</div></a></div></div></div></div><section class="section-large-header landing full"><div class="w-layout-blockcontainer large-container landing w-container"><div class="landing-content-box"><div class="content-box-main homepage"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65ad91878139536af361c295_landing-text-border.avif" loading="lazy" width="413" data-w-id="91428a00-da09-b49e-2579-f5303b3fcb84" alt="AWS Landing Zone" class="image-31 animate__animated animate_fade_in container_animated"/><div id="header-container" class="animate__animated animated_fade_in_up"><div class="div-block-305"><h1 class="header-9 large main hero_container_animated">The cloud <span class="text-span-16">is your canvas.</span></h1><div><div class="text-block-13 landing subheader_animated">Design, deploy and manage your cloud infrastructure from end-to-end.</div></div></div><div data-w-id="130dcfdb-30a0-fe04-d54b-39f5c87567bd" class="landing-button-box button_animated"><div class="desktop-button"><a href="https://app.brainboard.co/" target="_blank" class="button-p-xl gradient-cta w-inline-block"><div class="text-block-8 ctabig">Start for free</div><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65809526db460aeff7175641_arrow-narrow-right.svg" alt="Arrow Narrow Right - Icon" class="share-icon"/></a></div><div class="mobile-button"><a href="https://app.brainboard.co/" target="_blank" class="button-p-lg gradient-cta w-inline-block"><div class="text-block-8">Start for free</div><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65809526db460aeff7175641_arrow-narrow-right.svg" loading="lazy" alt="Arrow Narrow Right - Icon" class="share-icon"/></a></div></div><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65860fa864964826e1643af0_cloudProvider-azure.svg" loading="eager" width="111" data-w-id="9160d382-166c-52ee-3594-17e3ca3b4db6" alt="Cloud Provider Azure Logo" class="image-25 azure_animated cloud_item"/><div></div></div><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65ad81890a013cae7376797c_containerSmall.svg" loading="eager" data-w-id="9160d382-166c-52ee-3594-17e3ca3b4db4" alt="" class="image-30 path_animated cloud_item"/><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65861194634c83fd99ad5333_cloudProvider-oci.svg" loading="eager" width="63" data-w-id="9160d382-166c-52ee-3594-17e3ca3b4db5" alt="Cloud Provider OCI - Logo" class="image-28 oci_animated cloud_item"/><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65860e537174edf336318e9c_john-cursor.svg" loading="eager" width="122" data-w-id="9160d382-166c-52ee-3594-17e3ca3b4db7" alt="John Cursor - Image" class="image-22 animated_john"/><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65860e5424a404876f5defd9_steven-cursor.svg" loading="eager" width="149" data-w-id="9160d382-166c-52ee-3594-17e3ca3b4db8" alt="Steven Cursor - Icon" class="image-21 animate__animated animated_steven"/><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65861286230a455ac3ce8165_element-terraformCode.svg" loading="lazy" width="133" data-w-id="9160d382-166c-52ee-3594-17e3ca3b4db9" alt="Element Terraform Code Logo" class="image-29 animated_terraform"/><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65860fa8e22b9fb1ee5ed94b_cloudProvider-aws.svg" loading="eager" width="119" data-w-id="9160d382-166c-52ee-3594-17e3ca3b4dbc" alt="Cloud Provider AWS - Logo" class="image-24 cloud_aws aws_animated"/><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65861129585414d23046d012_cloudProvider-gcp.svg" loading="eager" width="66" data-w-id="9160d382-166c-52ee-3594-17e3ca3b4dbd" alt="Cloud Provider GCP - Logo" class="image-26 landing gcp_animated cloud_item"/></div></div></div><div class="background-gradient gradient_animated"></div></section><section class="video-section"><div class="w-layout-blockcontainer large-container landing video w-container"><div id="mockup" class="video-content-box mockup_animated"><div class="video-content"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65ac4829cf24d57cca06cba6_hero.svg" loading="lazy" alt="terraform designer" class="image-98"/></div></div></div></section><section class="small-logo-section show-small"><div class="w-layout-blockcontainer large-container logo-slider w-container"><p data-w-id="e8cc3511-d007-989a-eac9-c47b77799020" class="paragraph-4 visible">The most robust platform for your cloud infrastructure.</p><div class="large-text-content"></div><div data-w-id="428091e4-4edf-5514-17d1-2ab2fc684f4c" class="logo-content"><div class="text-block-79">Trusted by</div><div class="carousel-content"><div class="wide-logo-box relative"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/6582dc51b34d190a7aaf3e2d_stdupont-logo.avif" loading="lazy" width="135.5" alt="Stdupont Logo"/><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/6582dc51f3f64bbff536d88d_figma-logo.avif" alt="Figma Logo" width="71.5"/><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/6582dc513bff5d7dfe59e5f2_the-gw-logo.avif" alt="The GW Logo" width="54.5"/><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/6582dc515f786667d76066c2_posthog-logo.avif" alt="PostHod Logo" width="158.5"/><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65b3663f04205cf83cf30b48_tcs-logo.avif" srcset="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65b3663f04205cf83cf30b48_tcs-logo-p-500.png 500w, https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65b3663f04205cf83cf30b48_tcs-logo-p-800.png 800w, https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65b3663f04205cf83cf30b48_tcs-logo.avif 3567w" width="158.5" sizes="(max-width: 479px) 100vw, 159px" alt="TCS (Tata Consultancy Services) logo"/><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/6582dc51f60809f8f1c1a984_notion-logo.avif" alt="Notion Logo" width="82"/><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/6582dc51453e168320e445c9_forbes-logo.avif" alt="Forbes Logo" width="113.5"/><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/6582dc51b69c5d11268fc1d1_microsoft-partner-logo-gray.avif" alt="Microsoft Partner - Logo" width="103.5"/><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/6582dc53c1eba9fcf08ae5a0_engie-logo.avif" loading="eager" width="84.5" alt="Engie Logo"/><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/6582dc51dd1ca8feff4d88f9_tyssenkrupp-logo.avif" loading="eager" width="70.5" alt="Tyssenkrupp Logo"/></div><div class="wide-logo-box relative"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/6582dc51b34d190a7aaf3e2d_stdupont-logo.avif" loading="lazy" width="135.5" alt="Stdupont Logo"/><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/6582dc51f3f64bbff536d88d_figma-logo.avif" alt="Figma Logo" width="71.5"/><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/6582dc513bff5d7dfe59e5f2_the-gw-logo.avif" alt="The GW Logo" width="54.5"/><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/6582dc515f786667d76066c2_posthog-logo.avif" alt="PostHod Logo" width="158.5"/><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65b3663f04205cf83cf30b48_tcs-logo.avif" srcset="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65b3663f04205cf83cf30b48_tcs-logo-p-500.png 500w, https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65b3663f04205cf83cf30b48_tcs-logo-p-800.png 800w, https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65b3663f04205cf83cf30b48_tcs-logo.avif 3567w" width="158.5" sizes="(max-width: 479px) 100vw, 159px" alt="TCS (Tata Consultancy Services) logo"/><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/6582dc51f60809f8f1c1a984_notion-logo.avif" alt="Notion Logo" width="82"/><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/6582dc51453e168320e445c9_forbes-logo.avif" alt="Forbes Logo" width="113.5"/><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/6582dc51b69c5d11268fc1d1_microsoft-partner-logo-gray.avif" alt="Microsoft Partner - Logo" width="103.5"/><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/6582dc53c1eba9fcf08ae5a0_engie-logo.avif" loading="eager" width="84.5" alt="Engie Logo"/><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/6582dc51dd1ca8feff4d88f9_tyssenkrupp-logo.avif" loading="eager" width="70.5" alt="Tyssenkrupp Logo"/></div></div><div class="shadow left"></div><div class="shadow right"></div></div></div></section><section class="section-header below-menu home-custom"><div class="w-layout-blockcontainer large-container center fix-hide w-container"><div class="header-content-box regular"><h2 class="header-2 model"><span class="text-span-13">Build your </span>self-serve model</h2><div class="text-block-11 model">Your cloud infrastructure platform that respects your standards.</div></div></div></section><section data-w-id="2a3bf7e5-804d-0137-7e7e-eae9be4fc80f" class="custom-tabs-section gradient customized"><div class="custom-tabs-content home custom"><div class="w-layout-blockcontainer large-container sticky model w-container"><div class="tabs-content-header tab-header home-title"><h2 class="header-2 model">Empower your teams with self-serve infrastructure</h2><div class="text-block-11 model">Your cloud infrastructure platform that respects your standards</div></div><div class="custom-tab-items with-margin"><div id="w-node-a6a14c90-cd91-d9ea-e852-121ef9f7adf3-c5545389" class="custom-tabs"><div data-w-id="a6a14c90-cd91-d9ea-e852-121ef9f7adf4" class="feature-tab active"><div class="feature-tab-content"><div data-w-id="a6a14c90-cd91-d9ea-e852-121ef9f7adf6" class="progress-line-box"><div data-w-id="a6a14c90-cd91-d9ea-e852-121ef9f7adf7" class="active-scroll-box"></div></div><div class="tab-content-main"><div class="tab-content-sec"><div data-w-id="a6a14c90-cd91-d9ea-e852-121ef9f7adfa" class="tab-content-first"><div class="text-block-21">Anyone can understand &amp; contribute</div><div class="text-block-22">A multi-cloud collaborative designer generates Terraform code instantly as you design - with security, costs, and scaling built in from day one.</div></div><a data-w-id="a6a14c90-cd91-d9ea-e852-121ef9f7adff" href="index.html#" class="text-block-22 link hidden">See more</a></div></div></div><div class="visual-box absolute tablet-first one videoone"></div></div><div data-w-id="a6a14c90-cd91-d9ea-e852-121ef9f7ae03" class="feature-tab reverse"><div data-w-id="a6a14c90-cd91-d9ea-e852-121ef9f7ae04" class="feature-tab-content nonactive last"><div data-w-id="a6a14c90-cd91-d9ea-e852-121ef9f7ae05" class="progress-line-box"><div data-w-id="a6a14c90-cd91-d9ea-e852-121ef9f7ae06" class="active-scroll-box"></div></div><div class="tab-content-main nonactive"><div data-w-id="a6a14c90-cd91-d9ea-e852-121ef9f7ae08" class="tab-content-sec nonactive"><div class="tab-content-first"><div class="text-block-21">Standardize</div><div class="text-block-22">Import existing Terraform modules, define naming conventions, shared variables, and tags to build the foundation of your cloud maturity.</div></div><a data-w-id="a6a14c90-cd91-d9ea-e852-121ef9f7ae0e" href="index.html#" class="text-block-22 link nonactive hidden">See more</a></div></div></div><div class="visual-box absolute tablet-first two videotwo"></div></div><div data-w-id="a6a14c90-cd91-d9ea-e852-121ef9f7ae12" class="feature-tab nonactive"><div data-w-id="a6a14c90-cd91-d9ea-e852-121ef9f7ae13" class="feature-tab-content nonactive first"><div data-w-id="a6a14c90-cd91-d9ea-e852-121ef9f7ae14" class="progress-line-box"><div data-w-id="a6a14c90-cd91-d9ea-e852-121ef9f7ae15" class="active-scroll-box"></div></div><div class="tab-content-main nonactive"><div class="tab-content-sec nonactive"><div class="tab-content-first"><div class="text-block-21">CI/CD, always shift left, fast</div><div class="text-block-22">Reduce the feedback loop and measure the impact of every change before it&#x27;s introduced. Cloud platform management means nothing if security isn&#x27;t enforced and costs aren&#x27;t tracked in real time.</div></div><a data-w-id="a6a14c90-cd91-d9ea-e852-121ef9f7ae1d" href="index.html#" class="text-block-22 link nonactive hidden">See more</a></div></div></div><div class="visual-box absolute tablet-first three videothree"></div></div><div data-w-id="a6a14c90-cd91-d9ea-e852-121ef9f7ae21" class="feature-tab nonactive"><div data-w-id="a6a14c90-cd91-d9ea-e852-121ef9f7ae22" class="feature-tab-content nonactive"><div data-w-id="a6a14c90-cd91-d9ea-e852-121ef9f7ae23" class="progress-line-box"><div data-w-id="a6a14c90-cd91-d9ea-e852-121ef9f7ae24" class="active-scroll-box"></div></div><div class="tab-content-main nonactive"><div class="tab-content-sec nonactive"><div class="tab-content-first"><div class="text-block-21">Scale, beyond the catalog</div><div class="text-block-22">Template architectures and pipelines, fine-tune RBAC policies, and track every change outside your source of truth - so you&#x27;re always in control.</div></div><a data-w-id="a6a14c90-cd91-d9ea-e852-121ef9f7ae2c" href="index.html#" class="text-block-22 link nonactive hidden">See more</a></div></div></div><div class="visual-box absolute left tablet-first four videofour"></div></div></div><div class="features-visual-box"><div data-w-id="a6a14c90-cd91-d9ea-e852-121ef9f7ae31" class="tab-1"><div id="videoOne" class="visual-box absolute right"></div></div><div data-w-id="a6a14c90-cd91-d9ea-e852-121ef9f7ae32" class="tab-2"><div id="videoTwo" class="visual-box absolute right"></div></div><div data-w-id="a6a14c90-cd91-d9ea-e852-121ef9f7ae33" class="tab-3"><div id="videoThree" class="visual-box absolute left"></div></div><div data-w-id="a6a14c90-cd91-d9ea-e852-121ef9f7ae34" class="tab-4"><div id="videoFour" class="visual-box absolute right"></div></div></div></div></div></div></section><section class="section-header"><div class="w-layout-blockcontainer large-container center w-container"><div class="header-content-box small"><h2 class="header-4 small title-feedback">Loved by teams around the world</h2><div class="text-block-12 home-short">Brainboard is a cloud management platform built for teams that take infrastructure seriously. It eliminates the friction of managing multi-cloud environments by combining visual architecture design with instant Terraform code generation - all in one collaborative workspace. Security, cost controls, and scaling decisions are embedded from the very first design. The benefits of cloud infrastructure management through Brainboard are immediate: faster delivery, fewer errors, and infrastructure that actually reflects your standards. No more gap between what&#x27;s designed, what&#x27;s deployed, and what&#x27;s running in production.</div></div></div></section><section class="feedback-section large-bg"><div class="w-layout-blockcontainer large-container w-container"><div class="feedback-slider"><div class="shadow left"></div><div class="shadow right"></div><div class="feedback-slider-track w-dyn-list"><div role="list" class="feedback-slider-list w-dyn-items"><div role="listitem" class="feedback-slider-item full-width w-dyn-item"><p class="paragraph-large testimonial smaller">Brainboard combines the power of Terraform with the visual interactivity offered by tools like Lucid and Visio, creating an exceptional experience for enterprise architects. This is undoubtedly a must-have addition to their toolbox.</p><div class="feedback-person-box"><div class="image-on-image-box"><img loading="lazy" width="44" src="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65aeed4ca16c1f0dbbef9b58_Untitled.avif" alt="" class="image-6"/><div class="company-logo-box"><img loading="lazy" width="30.5" src="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65ae2a1d265128a9c7a892d9_Untitled%20(1).avif" alt="" class="image-7"/></div></div><div class="person-content"><div class="text-block-20 smaller">Terrance Bryant</div><div class="text-block-20 gray smaller">Co-Founder @ Sidekechs</div></div></div></div><div role="listitem" class="feedback-slider-item full-width w-dyn-item"><p class="paragraph-large testimonial smaller">I stumbled upon Brainboard and really love how it works! Amazing and simple interface!</p><div class="feedback-person-box"><div class="image-on-image-box"><img loading="lazy" width="44" src="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65aeed63cce3f41a85179084_Untitled%20(16).avif" alt="" class="image-6"/><div class="company-logo-box"><img loading="lazy" width="30.5" src="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65ae2a3acb9e532608c72308_Untitled%20(17).avif" alt="" class="image-7"/></div></div><div class="person-content"><div class="text-block-20 smaller">Andrej Jovanovic</div><div class="text-block-20 gray smaller">DevOps Engineer @ Exoticca</div></div></div></div><div role="listitem" class="feedback-slider-item full-width w-dyn-item"><p class="paragraph-large testimonial smaller">Who needs DevOps when all you need is a fancy vision diagramming solution like Brainboard!</p><div class="feedback-person-box"><div class="image-on-image-box"><img loading="lazy" width="44" src="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65ae2a675b7dd891615883c1_1579084197255.avif" alt="" class="image-6"/><div class="company-logo-box"><img loading="lazy" width="30.5" src="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65ae2a6b26a637716f9a8ce7_1631303734681.avif" alt="" class="image-7"/></div></div><div class="person-content"><div class="text-block-20 smaller">Chris Leigh</div><div class="text-block-20 gray smaller">DevSecOps Engineer @ Infosys</div></div></div></div><div role="listitem" class="feedback-slider-item full-width w-dyn-item"><p class="paragraph-large testimonial smaller">Just discovered Brainboard and it&#x27;s an absolute Terraform must-have solution!</p><div class="feedback-person-box"><div class="image-on-image-box"><img loading="lazy" width="44" src="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65aeed7417ac4d0d45f61520_Untitled%20(18).avif" alt="" class="image-6"/><div class="company-logo-box"><img loading="lazy" width="30.5" src="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65ae2a8bc540d90e874ed621_Untitled%20(19).avif" alt="" class="image-7"/></div></div><div class="person-content"><div class="text-block-20 smaller">Julien Trochel</div><div class="text-block-20 gray smaller">Cloud Engineer @ Siradel</div></div></div></div><div role="listitem" class="feedback-slider-item full-width w-dyn-item"><p class="paragraph-large testimonial smaller">I can&#x27;t find the words to describe how incredible, powerful, and practical Brainboard is for me as a DevOps Engineer.</p><div class="feedback-person-box"><div class="image-on-image-box"><img loading="lazy" width="44" src="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65aed1684cc90fd6a0feac69_1703289452050.avif" alt="" class="image-6"/><div class="company-logo-box"><img loading="lazy" width="30.5" src="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65aed172502073bbab3f05cc_baubap_logo.avif" alt="" class="image-7"/></div></div><div class="person-content"><div class="text-block-20 smaller">Abel López</div><div class="text-block-20 gray smaller">DevOps Engineer @ Baubap</div></div></div></div><div role="listitem" class="feedback-slider-item full-width w-dyn-item"><p class="paragraph-large testimonial smaller">Being able to organize, design and deploy architectures for all the applications that are built makes me save a lot of time. Brainboard solves for me the hassle can be to managing the environment and settings for cloud-based applications.</p><div class="feedback-person-box"><div class="image-on-image-box"><img loading="lazy" width="44" src="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65aeed833074837ca63e6dc1_Untitled%20(4).avif" alt="" class="image-6"/><div class="company-logo-box"><img loading="lazy" width="30.5" src="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65ae2ae2ec9efd8dcc8536dd_Untitled%20(5).avif" alt="" class="image-7"/></div></div><div class="person-content"><div class="text-block-20 smaller">Michel Molongo</div><div class="text-block-20 gray smaller">Cloud Infra @ NEXT_28</div></div></div></div><div role="listitem" class="feedback-slider-item full-width w-dyn-item"><p class="paragraph-large testimonial smaller">Brainboard really helps us speed up the provision of new cloud infrastructures for new clients and help our ops team a lot.</p><div class="feedback-person-box"><div class="image-on-image-box"><img loading="lazy" width="44" src="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65aeed907347ac404e391c54_Untitled%20(15).avif" alt="" class="image-6"/><div class="company-logo-box"><img loading="lazy" width="30.5" src="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65ae2b60d0bd777a4e753b43_Untitled%20(14).avif" alt="" class="image-7"/></div></div><div class="person-content"><div class="text-block-20 smaller">Leonardo Monge</div><div class="text-block-20 gray smaller">Engineering Manager @ Gamanza</div></div></div></div><div role="listitem" class="feedback-slider-item full-width w-dyn-item"><p class="paragraph-large testimonial smaller">What a time-saver Brainboard is. All of my resources, modules, templates are right there in the library, ready to pull in error free the first time.</p><div class="feedback-person-box"><div class="image-on-image-box"><img loading="lazy" width="44" src="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65aed1d2091e63e15111e64c_1516356995867.avif" alt="" class="image-6"/><div class="company-logo-box"><img loading="lazy" width="30.5" src="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65aed1d5a3a9ad60d02eece9_cognizant_logo.avif" alt="" class="image-7"/></div></div><div class="person-content"><div class="text-block-20 smaller">Thomas Smith</div><div class="text-block-20 gray smaller">Cloud Infra Manager @ Cognizant</div></div></div></div><div role="listitem" class="feedback-slider-item full-width w-dyn-item"><p class="paragraph-large testimonial smaller">Brainboard might&#x27;ve made the coolest tool of 2022 for me. Seriously, it&#x27;s phenomenal what it can do!</p><div class="feedback-person-box"><div class="image-on-image-box"><img loading="lazy" width="44" src="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65aed1ecff453c5de031fb4a_Untitled%20(22).avif" alt="" class="image-6"/><div class="company-logo-box"><img loading="lazy" width="30.5" src="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65aed20108c5e9fec31a6984_contino_logo.avif" alt="" class="image-7"/></div></div><div class="person-content"><div class="text-block-20 smaller">Jim Curtis</div><div class="text-block-20 gray smaller">Principal Cloud Architect @ Contino</div></div></div></div><div role="listitem" class="feedback-slider-item full-width w-dyn-item"><p class="paragraph-large testimonial smaller">Brainboard is a revolutionary technology. It created a whole ecosystem to design and operate the cloud, taking infrastructure management to the next level.</p><div class="feedback-person-box"><div class="image-on-image-box"><img loading="lazy" width="44" src="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65aeeda2d11d43ba1406402e_Untitled%20(12).avif" alt="" class="image-6"/><div class="company-logo-box"><img loading="lazy" width="30.5" src="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65ae2bcee00057e5d2ddd59a_Untitled%20(13).avif" alt="" class="image-7"/></div></div><div class="person-content"><div class="text-block-20 smaller">Sebastian Pahl</div><div class="text-block-20 gray smaller">Co-founder of Docker</div></div></div></div><div role="listitem" class="feedback-slider-item full-width w-dyn-item"><p class="paragraph-large testimonial smaller">Enterprise workloads need Brainboard</p><div class="feedback-person-box"><div class="image-on-image-box"><img loading="lazy" width="44" src="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65aed25a391cd9bdfc071058_1636373036918.avif" alt="" sizes="(max-width: 479px) 100vw, (max-width: 1279px) 44px, (max-width: 1439px) 3vw, 44px" srcset="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65aed25a391cd9bdfc071058_1636373036918-p-500.avif 500w, https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65aed25a391cd9bdfc071058_1636373036918.avif 800w" class="image-6"/><div class="company-logo-box"><img loading="lazy" width="30.5" src="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65aed25d362b64cb106c0d11_deloitte_logo.avif" alt="" class="image-7"/></div></div><div class="person-content"><div class="text-block-20 smaller">Chris Smith</div><div class="text-block-20 gray smaller"> Engineering Manager @ Deloitte</div></div></div></div><div role="listitem" class="feedback-slider-item full-width w-dyn-item"><p class="paragraph-large testimonial smaller">As a cloud architect, designing the solutions and creating precise blueprints and diagrams is very important. Recently, with greater adoption of IaC tools like terraform, it&#x27;s even more critical to not just draw but write terraform code for your solution. What if you can do both at the same time? Welcome to Brainboard.co</p><div class="feedback-person-box"><div class="image-on-image-box"><img loading="lazy" width="44" src="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65aed29a76a8329100ab034f_1662556161643.avif" alt="" class="image-6"/><div class="company-logo-box"><img loading="lazy" width="30.5" src="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65aed2a80be641e2af3dffe4_amdocs_logo.avif" alt="" class="image-7"/></div></div><div class="person-content"><div class="text-block-20 smaller">Lalit Kale</div><div class="text-block-20 gray smaller">Lead Platform Architect @ Amdocs</div></div></div></div><div role="listitem" class="feedback-slider-item full-width w-dyn-item"><p class="paragraph-large testimonial smaller">Welcome to the era of Terraform-as-Diagram! Brainboard is Terraform migration made easy and visual.</p><div class="feedback-person-box"><div class="image-on-image-box"><img loading="lazy" width="44" src="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/66a75a6ffe3f9fe1bc707313_65aeedae45409c1feef77320_Untitled%2520(9).png.optimised.avif" alt="" class="image-6"/><div class="company-logo-box"><img loading="lazy" width="30.5" src="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65ae2c34feebb66f6d09d910_Untitled%20(8).avif" alt="" class="image-7"/></div></div><div class="person-content"><div class="text-block-20 smaller">Patrick Pichler</div><div class="text-block-20 gray smaller">Data Analytics @ Creative Data</div></div></div></div><div role="listitem" class="feedback-slider-item full-width w-dyn-item"><p class="paragraph-large testimonial smaller">Very easy-to-use tool to design Azure architecture and generate Terraform scripts. I was a newbie in Terraform when I first started using Brainboard, and it was beneficial. It is also effortless to clone architectures, reuse parts/modules and also do reverse engineering.</p><div class="feedback-person-box"><div class="image-on-image-box"><img loading="lazy" width="44" src="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65aeee23d11d43ba14068cb5_Untitled%20(20)%20(1).avif" alt="" sizes="(max-width: 479px) 100vw, (max-width: 1279px) 44px, (max-width: 1439px) 3vw, 44px" srcset="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65aeee23d11d43ba14068cb5_Untitled%20(20)%20(1)-p-500.avif 500w, https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65aeee23d11d43ba14068cb5_Untitled%20(20)%20(1).avif 800w" class="image-6"/><div class="company-logo-box"><img loading="lazy" width="30.5" src="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65ae2ca1f0c9b228451c2fdc_Untitled%20(21).avif" alt="" class="image-7"/></div></div><div class="person-content"><div class="text-block-20 smaller">David GROSPELIER </div><div class="text-block-20 gray smaller">Data Lead @ Middleway</div></div></div></div><div role="listitem" class="feedback-slider-item full-width w-dyn-item"><p class="paragraph-large testimonial smaller">Brainboard&#x27;s autogeneration of Terraform has significantly improved our infrastructure management. The platform effortlessly streamlines our processes, boosting efficiency and saving valuable time.</p><div class="feedback-person-box"><div class="image-on-image-box"><img loading="lazy" width="44" src="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65aeee2cdb54a9ce5f8022f3_1705488784335%20(1).avif" alt="" sizes="(max-width: 479px) 100vw, (max-width: 1279px) 44px, (max-width: 1439px) 3vw, 44px" srcset="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65aeee2cdb54a9ce5f8022f3_1705488784335%20(1)-p-500.avif 500w, https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65aeee2cdb54a9ce5f8022f3_1705488784335%20(1).avif 800w" class="image-6"/><div class="company-logo-box"><img loading="lazy" width="30.5" src="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65aed38ba2703e15075d4a3a_posthog_logo.avif" alt="" class="image-7"/></div></div><div class="person-content"><div class="text-block-20 smaller">Joe Martin</div><div class="text-block-20 gray smaller">Product Marketing @ PostHog</div></div></div></div></div></div><div class="feedback-slider-track new w-dyn-list"><div role="list" class="feedback-slider-list row-direction w-dyn-items"><div role="listitem" class="feedback-slider-items w-dyn-item"><div id="w-node-daecd0ce-ba42-eb13-6a30-c9dc1f30b6e8-e8a6d7c9" class="feedback-slider-item full-width"><p class="paragraph-large testimonial">Brainboard combines the power of Terraform with the visual interactivity offered by tools like Lucid and Visio, creating an exceptional experience for enterprise architects. This is undoubtedly a must-have addition to their toolbox.</p><div class="feedback-person-box"><div class="image-on-image-box"><img loading="lazy" width="44" src="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65aeed4ca16c1f0dbbef9b58_Untitled.avif" alt="" class="image-6"/><div class="company-logo-box"><img loading="lazy" width="30.5" src="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65ae2a1d265128a9c7a892d9_Untitled%20(1).avif" alt="" class="image-7"/></div></div><div class="person-content"><div class="text-block-20">Terrance Bryant</div><div class="text-block-20 gray">Co-Founder @ Sidekechs</div></div></div></div></div><div role="listitem" class="feedback-slider-items w-dyn-item"><div id="w-node-daecd0ce-ba42-eb13-6a30-c9dc1f30b6e8-e8a6d7c9" class="feedback-slider-item full-width"><p class="paragraph-large testimonial">I stumbled upon Brainboard and really love how it works! Amazing and simple interface!</p><div class="feedback-person-box"><div class="image-on-image-box"><img loading="lazy" width="44" src="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65aeed63cce3f41a85179084_Untitled%20(16).avif" alt="" class="image-6"/><div class="company-logo-box"><img loading="lazy" width="30.5" src="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65ae2a3acb9e532608c72308_Untitled%20(17).avif" alt="" class="image-7"/></div></div><div class="person-content"><div class="text-block-20">Andrej Jovanovic</div><div class="text-block-20 gray">DevOps Engineer @ Exoticca</div></div></div></div></div><div role="listitem" class="feedback-slider-items w-dyn-item"><div id="w-node-daecd0ce-ba42-eb13-6a30-c9dc1f30b6e8-e8a6d7c9" class="feedback-slider-item full-width"><p class="paragraph-large testimonial">Who needs DevOps when all you need is a fancy vision diagramming solution like Brainboard!</p><div class="feedback-person-box"><div class="image-on-image-box"><img loading="lazy" width="44" src="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65ae2a675b7dd891615883c1_1579084197255.avif" alt="" class="image-6"/><div class="company-logo-box"><img loading="lazy" width="30.5" src="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65ae2a6b26a637716f9a8ce7_1631303734681.avif" alt="" class="image-7"/></div></div><div class="person-content"><div class="text-block-20">Chris Leigh</div><div class="text-block-20 gray">DevSecOps Engineer @ Infosys</div></div></div></div></div><div role="listitem" class="feedback-slider-items w-dyn-item"><div id="w-node-daecd0ce-ba42-eb13-6a30-c9dc1f30b6e8-e8a6d7c9" class="feedback-slider-item full-width"><p class="paragraph-large testimonial">Just discovered Brainboard and it&#x27;s an absolute Terraform must-have solution!</p><div class="feedback-person-box"><div class="image-on-image-box"><img loading="lazy" width="44" src="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65aeed7417ac4d0d45f61520_Untitled%20(18).avif" alt="" class="image-6"/><div class="company-logo-box"><img loading="lazy" width="30.5" src="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65ae2a8bc540d90e874ed621_Untitled%20(19).avif" alt="" class="image-7"/></div></div><div class="person-content"><div class="text-block-20">Julien Trochel</div><div class="text-block-20 gray">Cloud Engineer @ Siradel</div></div></div></div></div><div role="listitem" class="feedback-slider-items w-dyn-item"><div id="w-node-daecd0ce-ba42-eb13-6a30-c9dc1f30b6e8-e8a6d7c9" class="feedback-slider-item full-width"><p class="paragraph-large testimonial">I can&#x27;t find the words to describe how incredible, powerful, and practical Brainboard is for me as a DevOps Engineer.</p><div class="feedback-person-box"><div class="image-on-image-box"><img loading="lazy" width="44" src="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65aed1684cc90fd6a0feac69_1703289452050.avif" alt="" class="image-6"/><div class="company-logo-box"><img loading="lazy" width="30.5" src="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65aed172502073bbab3f05cc_baubap_logo.avif" alt="" class="image-7"/></div></div><div class="person-content"><div class="text-block-20">Abel López</div><div class="text-block-20 gray">DevOps Engineer @ Baubap</div></div></div></div></div><div role="listitem" class="feedback-slider-items w-dyn-item"><div id="w-node-daecd0ce-ba42-eb13-6a30-c9dc1f30b6e8-e8a6d7c9" class="feedback-slider-item full-width"><p class="paragraph-large testimonial">Being able to organize, design and deploy architectures for all the applications that are built makes me save a lot of time. Brainboard solves for me the hassle can be to managing the environment and settings for cloud-based applications.</p><div class="feedback-person-box"><div class="image-on-image-box"><img loading="lazy" width="44" src="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65aeed833074837ca63e6dc1_Untitled%20(4).avif" alt="" class="image-6"/><div class="company-logo-box"><img loading="lazy" width="30.5" src="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65ae2ae2ec9efd8dcc8536dd_Untitled%20(5).avif" alt="" class="image-7"/></div></div><div class="person-content"><div class="text-block-20">Michel Molongo</div><div class="text-block-20 gray">Cloud Infra @ NEXT_28</div></div></div></div></div><div role="listitem" class="feedback-slider-items w-dyn-item"><div id="w-node-daecd0ce-ba42-eb13-6a30-c9dc1f30b6e8-e8a6d7c9" class="feedback-slider-item full-width"><p class="paragraph-large testimonial">Brainboard really helps us speed up the provision of new cloud infrastructures for new clients and help our ops team a lot.</p><div class="feedback-person-box"><div class="image-on-image-box"><img loading="lazy" width="44" src="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65aeed907347ac404e391c54_Untitled%20(15).avif" alt="" class="image-6"/><div class="company-logo-box"><img loading="lazy" width="30.5" src="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65ae2b60d0bd777a4e753b43_Untitled%20(14).avif" alt="" class="image-7"/></div></div><div class="person-content"><div class="text-block-20">Leonardo Monge</div><div class="text-block-20 gray">Engineering Manager @ Gamanza</div></div></div></div></div><div role="listitem" class="feedback-slider-items w-dyn-item"><div id="w-node-daecd0ce-ba42-eb13-6a30-c9dc1f30b6e8-e8a6d7c9" class="feedback-slider-item full-width"><p class="paragraph-large testimonial">What a time-saver Brainboard is. All of my resources, modules, templates are right there in the library, ready to pull in error free the first time.</p><div class="feedback-person-box"><div class="image-on-image-box"><img loading="lazy" width="44" src="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65aed1d2091e63e15111e64c_1516356995867.avif" alt="" class="image-6"/><div class="company-logo-box"><img loading="lazy" width="30.5" src="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65aed1d5a3a9ad60d02eece9_cognizant_logo.avif" alt="" class="image-7"/></div></div><div class="person-content"><div class="text-block-20">Thomas Smith</div><div class="text-block-20 gray">Cloud Infra Manager @ Cognizant</div></div></div></div></div><div role="listitem" class="feedback-slider-items w-dyn-item"><div id="w-node-daecd0ce-ba42-eb13-6a30-c9dc1f30b6e8-e8a6d7c9" class="feedback-slider-item full-width"><p class="paragraph-large testimonial">Brainboard might&#x27;ve made the coolest tool of 2022 for me. Seriously, it&#x27;s phenomenal what it can do!</p><div class="feedback-person-box"><div class="image-on-image-box"><img loading="lazy" width="44" src="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65aed1ecff453c5de031fb4a_Untitled%20(22).avif" alt="" class="image-6"/><div class="company-logo-box"><img loading="lazy" width="30.5" src="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65aed20108c5e9fec31a6984_contino_logo.avif" alt="" class="image-7"/></div></div><div class="person-content"><div class="text-block-20">Jim Curtis</div><div class="text-block-20 gray">Principal Cloud Architect @ Contino</div></div></div></div></div><div role="listitem" class="feedback-slider-items w-dyn-item"><div id="w-node-daecd0ce-ba42-eb13-6a30-c9dc1f30b6e8-e8a6d7c9" class="feedback-slider-item full-width"><p class="paragraph-large testimonial">Brainboard is a revolutionary technology. It created a whole ecosystem to design and operate the cloud, taking infrastructure management to the next level.</p><div class="feedback-person-box"><div class="image-on-image-box"><img loading="lazy" width="44" src="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65aeeda2d11d43ba1406402e_Untitled%20(12).avif" alt="" class="image-6"/><div class="company-logo-box"><img loading="lazy" width="30.5" src="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65ae2bcee00057e5d2ddd59a_Untitled%20(13).avif" alt="" class="image-7"/></div></div><div class="person-content"><div class="text-block-20">Sebastian Pahl</div><div class="text-block-20 gray">Co-founder of Docker</div></div></div></div></div><div role="listitem" class="feedback-slider-items w-dyn-item"><div id="w-node-daecd0ce-ba42-eb13-6a30-c9dc1f30b6e8-e8a6d7c9" class="feedback-slider-item full-width"><p class="paragraph-large testimonial">Enterprise workloads need Brainboard</p><div class="feedback-person-box"><div class="image-on-image-box"><img loading="lazy" width="44" src="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65aed25a391cd9bdfc071058_1636373036918.avif" alt="" sizes="(max-width: 479px) 100vw, (max-width: 1279px) 44px, (max-width: 1439px) 3vw, 44px" srcset="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65aed25a391cd9bdfc071058_1636373036918-p-500.avif 500w, https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65aed25a391cd9bdfc071058_1636373036918.avif 800w" class="image-6"/><div class="company-logo-box"><img loading="lazy" width="30.5" src="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65aed25d362b64cb106c0d11_deloitte_logo.avif" alt="" class="image-7"/></div></div><div class="person-content"><div class="text-block-20">Chris Smith</div><div class="text-block-20 gray"> Engineering Manager @ Deloitte</div></div></div></div></div><div role="listitem" class="feedback-slider-items w-dyn-item"><div id="w-node-daecd0ce-ba42-eb13-6a30-c9dc1f30b6e8-e8a6d7c9" class="feedback-slider-item full-width"><p class="paragraph-large testimonial">As a cloud architect, designing the solutions and creating precise blueprints and diagrams is very important. Recently, with greater adoption of IaC tools like terraform, it&#x27;s even more critical to not just draw but write terraform code for your solution. What if you can do both at the same time? Welcome to Brainboard.co</p><div class="feedback-person-box"><div class="image-on-image-box"><img loading="lazy" width="44" src="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65aed29a76a8329100ab034f_1662556161643.avif" alt="" class="image-6"/><div class="company-logo-box"><img loading="lazy" width="30.5" src="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65aed2a80be641e2af3dffe4_amdocs_logo.avif" alt="" class="image-7"/></div></div><div class="person-content"><div class="text-block-20">Lalit Kale</div><div class="text-block-20 gray">Lead Platform Architect @ Amdocs</div></div></div></div></div><div role="listitem" class="feedback-slider-items w-dyn-item"><div id="w-node-daecd0ce-ba42-eb13-6a30-c9dc1f30b6e8-e8a6d7c9" class="feedback-slider-item full-width"><p class="paragraph-large testimonial">Welcome to the era of Terraform-as-Diagram! Brainboard is Terraform migration made easy and visual.</p><div class="feedback-person-box"><div class="image-on-image-box"><img loading="lazy" width="44" src="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/66a75a6ffe3f9fe1bc707313_65aeedae45409c1feef77320_Untitled%2520(9).png.optimised.avif" alt="" class="image-6"/><div class="company-logo-box"><img loading="lazy" width="30.5" src="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65ae2c34feebb66f6d09d910_Untitled%20(8).avif" alt="" class="image-7"/></div></div><div class="person-content"><div class="text-block-20">Patrick Pichler</div><div class="text-block-20 gray">Data Analytics @ Creative Data</div></div></div></div></div><div role="listitem" class="feedback-slider-items w-dyn-item"><div id="w-node-daecd0ce-ba42-eb13-6a30-c9dc1f30b6e8-e8a6d7c9" class="feedback-slider-item full-width"><p class="paragraph-large testimonial">Very easy-to-use tool to design Azure architecture and generate Terraform scripts. I was a newbie in Terraform when I first started using Brainboard, and it was beneficial. It is also effortless to clone architectures, reuse parts/modules and also do reverse engineering.</p><div class="feedback-person-box"><div class="image-on-image-box"><img loading="lazy" width="44" src="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65aeee23d11d43ba14068cb5_Untitled%20(20)%20(1).avif" alt="" sizes="(max-width: 479px) 100vw, (max-width: 1279px) 44px, (max-width: 1439px) 3vw, 44px" srcset="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65aeee23d11d43ba14068cb5_Untitled%20(20)%20(1)-p-500.avif 500w, https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65aeee23d11d43ba14068cb5_Untitled%20(20)%20(1).avif 800w" class="image-6"/><div class="company-logo-box"><img loading="lazy" width="30.5" src="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65ae2ca1f0c9b228451c2fdc_Untitled%20(21).avif" alt="" class="image-7"/></div></div><div class="person-content"><div class="text-block-20">David GROSPELIER </div><div class="text-block-20 gray">Data Lead @ Middleway</div></div></div></div></div><div role="listitem" class="feedback-slider-items w-dyn-item"><div id="w-node-daecd0ce-ba42-eb13-6a30-c9dc1f30b6e8-e8a6d7c9" class="feedback-slider-item full-width"><p class="paragraph-large testimonial">Brainboard&#x27;s autogeneration of Terraform has significantly improved our infrastructure management. The platform effortlessly streamlines our processes, boosting efficiency and saving valuable time.</p><div class="feedback-person-box"><div class="image-on-image-box"><img loading="lazy" width="44" src="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65aeee2cdb54a9ce5f8022f3_1705488784335%20(1).avif" alt="" sizes="(max-width: 479px) 100vw, (max-width: 1279px) 44px, (max-width: 1439px) 3vw, 44px" srcset="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65aeee2cdb54a9ce5f8022f3_1705488784335%20(1)-p-500.avif 500w, https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65aeee2cdb54a9ce5f8022f3_1705488784335%20(1).avif 800w" class="image-6"/><div class="company-logo-box"><img loading="lazy" width="30.5" src="https://cdn.prod.website-files.com/65881d84d73e09aac4be005f/65aed38ba2703e15075d4a3a_posthog_logo.avif" alt="" class="image-7"/></div></div><div class="person-content"><div class="text-block-20">Joe Martin</div><div class="text-block-20 gray">Product Marketing @ PostHog</div></div></div></div></div></div></div></div></div></section><section class="feature-box-section padding-bottom custom gradient"><div class="w-layout-blockcontainer large-container center features w-container"><div class="header-content-box regular"><h2 class="header-2 model">Everything you care about is natively integrated in Brainboard</h2><div class="text-block-11">Great cloud infrastructure solutions don&#x27;t live in isolation. Brainboard natively integrates every tool your team relies on:</div></div></div><div class="w-layout-blockcontainer large-container w-container"><div class="feature-box-content large-first"><div class="content-box large gradient-6"><div data-w-id="218b89cd-6715-3f65-8522-e8205ae87383" style="opacity:0" class="main-item-content"><h3 class="header-5 boxes">Multi-cloud by design</h3><p class="paragraph boxes">AWS, Azure, GCP, OCI, and Scaleway - one unified workspace across all subscriptions and environments.</p></div><div class="image-box-content"><div data-w-id="e824ae3b-238e-16b0-392b-159104c2a945" class="features-logo-carousel"><div class="shadow-1 right"></div><div class="shadow-2"></div><div class="features-ani-logos"><div class="multi-cloud-logos"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/658bda3ea5e8260e78552e50_scaleway-features.svg" loading="eager" alt="Scaleway cloud provider integration" class="image-65"/><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/658bda3d4260ea19dd793720_Azure-features.svg" loading="eager" alt="Azure cloud provider integration" class="image-62"/><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/658bda3dbd7c075b6a39b54a_AWS-features.svg" loading="eager" alt="AWS cloud provider integration" class="image-63"/><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/658bda3e0c9624465264bfdd_google-cloud-features.svg" loading="eager" alt="Google Cloud cloud provider integration" class="image-61"/><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/658bda3d205fdc3745e20ec6_oci-features.svg" loading="eager" alt="OCI cloud provider integration" class="image-64"/></div><div class="multi-cloud-logos"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/658bda3ea5e8260e78552e50_scaleway-features.svg" loading="eager" alt="Scaleway cloud provider integration" class="image-65"/><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/658bda3d4260ea19dd793720_Azure-features.svg" loading="eager" alt="Azure cloud provider integration" class="image-62"/><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/658bda3dbd7c075b6a39b54a_AWS-features.svg" loading="eager" alt="AWS cloud provider integration" class="image-63"/><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/658bda3e0c9624465264bfdd_google-cloud-features.svg" loading="eager" alt="Google Cloud cloud provider integration" class="image-61"/><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/658bda3d205fdc3745e20ec6_oci-features.svg" loading="eager" alt="OCI cloud provider integration" class="image-64"/></div></div></div><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/658478968b7c254b39a05f01_cloud-providers-image.avif" loading="lazy" width="615" data-w-id="e64f7715-cd86-dac1-8483-f430f8c6e42c" alt="terraform multi cloud platform" class="image-9"/></div></div><div data-w-id="218b89cd-6715-3f65-8522-e8205ae8738b" class="content-box gray relative cursor custom"><div data-w-id="218b89cd-6715-3f65-8522-e8205ae8738c" style="opacity:0" class="main-item-content"><h3 class="header-5 boxes">TF state drift detection</h3><p class="paragraph boxes">Schedule automated scans hourly, daily, or weekly to catch divergence between your source of truth and what&#x27;s actually running.</p></div><div class="image-box-content relative padding-right custom"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/658c12c06f449ec6c19b033b_background-image-arrows.avif" loading="lazy" width="370" style="opacity:0" alt="terraform Drift detection" data-w-id="f0108399-178e-ec71-1978-7b917c43dce9" class="image-66"/><div data-w-id="36330372-6e92-ee09-1240-4cfbd1d210e6" class="div-block-297"><div class="schedule-button"><div class="div-block-296"><div class="div-block-295"><div class="div-block-292"><div><div class="text-block-35">Schedule</div><div class="text-block-36">Set up a cron job schedule</div></div><div data-w-id="36330372-6e92-ee09-1240-4cfbd1d210f0" class="div-block-171"><div data-w-id="36330372-6e92-ee09-1240-4cfbd1d210f1" class="div-block-172 left"></div><div data-w-id="36330372-6e92-ee09-1240-4cfbd1d210f2" class="div-block-172 right"></div></div></div><div data-w-id="36330372-6e92-ee09-1240-4cfbd1d210f3" class="div-block-293"><div class="text-block-47">Cron expression</div><div class="div-block-294"><div class="text-block-48">30 6  * * 1-5</div></div></div></div></div></div><div data-w-id="36330372-6e92-ee09-1240-4cfbd1d210f9" class="div-block-298"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65a4293fc78b9138853f7f96_Vector.svg" loading="lazy" alt="Check Circle - Icon" class="image-85"/><div class="text-block-49">Set to run at 06:30 AM, Monday through Friday (UTC)</div></div></div><div data-w-id="03f56242-0ac4-e31f-5217-756feb793d45" class="background-arrows"></div></div><div data-w-id="3ec104e8-b0f7-324f-ec8a-43410f1477cf" class="cursor-fixed"><div class="cursor-box"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/658bfcb5ecda37b4e04dc5bb_cursor.svg" loading="lazy" id="w-node-_3ec104e8-b0f7-324f-ec8a-43410f1477d1-c5545389" alt="Custom Cursor"/></div></div></div></div></div></section><section class="feature-box-section padding-bottom"><div class="w-layout-blockcontainer large-container w-container"><div class="feature-box-content full"><div id="w-node-_0bfa6a92-8fa7-4423-5577-7aebb54ebb01-c5545389" class="content-box black ci"><div data-w-id="0bfa6a92-8fa7-4423-5577-7aebb54ebb02" style="opacity:0" class="main-item-content"><h3 class="header-5 boxes">Visual CI/CD engine</h3><p class="paragraph boxes longer">All pipeline components available off the shelf, maintained by Brainboard - no toil, no setup from scratch.</p></div><div class="image-box-content no-padding bg-gradient space-btwn"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65a57a144a830b85fbf2032e_workflow.avif" loading="lazy" width="981" data-w-id="844d90b6-ffdc-d8d5-9983-6b1fb712b13c" alt="Cloud infrastructure scalability" class="image-86"/><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65a57a0e1d73322843f247d1_add%20task.avif" loading="lazy" width="425" style="opacity:0" alt="automate DevOps" data-w-id="9dff5c0e-9da0-d1f9-d308-989379e12428" class="image-87 hidden"/><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65a797db745536c07b2cad97_add%20task.avif" loading="lazy" width="425" alt="DevOps automation plugins" class="image-87 mobile"/></div></div></div></div></section><section class="feature-box-section padding-bottom"><div class="w-layout-blockcontainer large-container w-container"><div class="feature-box-content large-last"><div class="content-box large gradient-6 custom"><div data-w-id="403a2f42-ed6f-5ea3-0ca3-222ecf19a59f" style="opacity:0" class="main-item-content"><h3 class="header-5 boxes">Templating</h3><p class="paragraph boxes longer">Brainboard helps in creating standards and best practices that are automatically applied at the design level, ensuring consistency across projects.</p></div><div class="image-box-content pattern-small large padding-left"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/658c7724fa5c97efc899badd_start-template.avif" loading="lazy" style="opacity:0" data-w-id="3aae255e-3b51-17cf-bcd6-519ec4ca77d7" alt="Cloud Architecture templates" class="image-76"/><div class="grad-shadow"></div><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65a7984306d428b826d41434_templating-image.avif" loading="lazy" width="630" style="opacity:0" alt="Cloud Architecture templates" data-w-id="8cf085cd-9c47-7bd4-da26-f703ff9e1e39" class="image-75"/></div></div><div id="w-node-_403a2f42-ed6f-5ea3-0ca3-222ecf19a5a7-c5545389" data-w-id="403a2f42-ed6f-5ea3-0ca3-222ecf19a5a7" class="content-box gray first relative cursor no-hover mobile-custom"><div data-w-id="403a2f42-ed6f-5ea3-0ca3-222ecf19a5a8" style="opacity:0" class="main-item-content"><h3 class="header-5 boxes">AI</h3><p class="paragraph boxes">Just describe what you need, and Brainboard builds the infrastructure for you.</p></div><div class="image-box-content pattern-small smaller"><div data-w-id="8ee9fb27-ccfd-6eaf-2caa-c9ab63bb020d" class="ai-image w-embed w-script"><div id="image"></div>
+<script type="b75b51532564f30d18b738e5-text/javascript">
+  function addImage() {
+    var img = document.createElement('img');
+    img.src = 'https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65ad5f5670894a14093be557_AIG%20(2).svg';
+    img.alt = 'cloud Infrastructure designer';
+    document.getElementById('image').appendChild(img);
+  }
+</script></div><div data-w-id="8a611359-8a61-4053-0514-f7612b6b902f" style="opacity:0" class="ai-button-box"><div class="text-block-37">Generate AKS cluster with kv and private endpoints</div><div id="ai-button" data-w-id="9c2f213f-55c8-8dc7-565c-3c8677fd9d24" class="ai-button"><div class="ai-button-main w-embed"><button class="ai-button" onclick="if (!window.__cfRLUnblockHandlers) return false; addImage()" type="button" data-cf-modified-b75b51532564f30d18b738e5-=""></button>
+
+<style>
+
+.ai-button {
+
+pointer-events: all;
+cursor: none;
+box-shadow: 0 0 0 0 rgb(121 51 190 / 50%);
+    -webkit-animation: pulse 1.5s infinite;
+    pointer-events: all;
+    cursor: none;
+
+}
+
+@-webkit-keyframes pulse {
+  0% {
+    -moz-transform: scale(0.9);
+    -ms-transform: scale(0.9);
+    -webkit-transform: scale(0.9);
+    transform: scale(0.9);
+  }
+  70% {
+    -moz-transform: scale(1);
+    -ms-transform: scale(1);
+    -webkit-transform: scale(1);
+    transform: scale(1);
+    box-shadow: 0 0 0 50px rgba(90, 153, 212, 0);
+  }
+  100% {
+    -moz-transform: scale(0.9);
+    -ms-transform: scale(0.9);
+    -webkit-transform: scale(0.9);
+    transform: scale(0.9);
+    box-shadow: 0 0 0 0 rgba(90, 153, 212, 0);
+  }
+}
+
+</style></div></div></div><div class="box-shadow"></div><div data-w-id="2528ae1f-f57d-13e1-b087-bd703823c026" class="background-arrows top"></div></div><div data-w-id="43345aab-85ff-051a-0f6b-85e795823b51" class="cursor-fixed"><div class="cursor-box"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/658bfcb5ecda37b4e04dc5bb_cursor.svg" loading="lazy" id="w-node-_43345aab-85ff-051a-0f6b-85e795823b53-c5545389" alt="Custom Cursor"/></div></div></div></div></div></section><section class="feature-box-section padding-bottom"><div class="w-layout-blockcontainer large-container w-container"><div class="feature-box-content balanced"><div id="w-node-_42f87475-0326-ef5e-9de1-714e75d53380-c5545389" class="content-box gray"><div data-w-id="42f87475-0326-ef5e-9de1-714e75d53381" style="opacity:0" class="main-item-content"><h3 class="header-5 boxes">Integrations</h3><p class="paragraph boxes">Infracost, Checkov, Tfsec, Terrascan, OPA, Slack, Microsoft Teams, and Webhooks - centralized and consolidated.</p></div><div class="image-box-content no-padding bg-gradient is-left"><div data-w-id="f581a885-d3d2-f1a8-826a-a66816888898" style="opacity:0" class="int-logo-carousel"><div class="integration-logos"><div class="int-logo-box first"><div class="div-block-178"><a href="https://www.infracost.io/" target="_blank" class="w-inline-block"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/658c6726ece0e1677d65905e_infracost-logo.avif" loading="lazy" width="146" alt="Infracost integration with Brainboard"/></a></div><div class="div-block-178"><a href="https://github.com/hashicorp/terraform" target="_blank" class="w-inline-block"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/658c6726da436393142f7781_terraform-logo.avif" loading="lazy" width="113" alt="Terraform integration with Brainboard"/></a></div><div class="div-block-178"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/658c672662efd3322f14e188_teams-logo.avif" loading="lazy" width="48" alt="Microsoft Teams integration with Brainboard"/></div><div class="div-block-178"><a href="https://github.com/aquasecurity/tfsec" target="_blank" class="w-inline-block"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/658c672644471300d9ea7ece_aqua-tfsec-logo.avif" loading="lazy" width="87.5" alt="aqua tfsec integration with Brainboard"/></a></div></div><div class="int-logo-box first"><div class="div-block-178"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/658c6726ece0e1677d65905e_infracost-logo.avif" loading="lazy" width="146" alt="Infracost integration with Brainboard"/></div><div class="div-block-178"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/658c6726da436393142f7781_terraform-logo.avif" loading="lazy" width="113" alt="Terraform integration with Brainboard"/></div><div class="div-block-178"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/658c672662efd3322f14e188_teams-logo.avif" loading="lazy" width="48" alt="Microsoft Teams integration with Brainboard"/></div><div class="div-block-178"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/658c672644471300d9ea7ece_aqua-tfsec-logo.avif" loading="lazy" width="87.5" alt="aqua tfsec integration with Brainboard"/></div></div></div><div class="integration-logos"><div class="int-logo-box second"><div class="div-block-178"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/658c672631b46a0415d62213_webhooks-logo.avif" loading="lazy" width="129" alt="Webhooks integration with Brainboard"/></div><div class="div-block-178"><a href="https://github.com/tenable/terrascan" target="_blank" class="w-inline-block"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/658c6726ff902effa21b064e_terrascan-logo.avif" loading="lazy" width="120.5" alt="Terrascan integration with Brainboard"/></a></div><div class="div-block-178"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/658c6726d6a454cb5e7e02cf_slack-logo.avif" loading="lazy" width="92" alt="Slack integration with Brainboard"/></div><div class="div-block-178"><a href="https://github.com/open-policy-agent/opa" target="_blank" class="w-inline-block"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/658c672651d5da0bce59b84a_open-policy-logo.avif" loading="lazy" width="124" alt="Open Policy Agent integration with Brainboard"/></a></div></div><div class="int-logo-box second"><div class="div-block-178"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/658c672631b46a0415d62213_webhooks-logo.avif" loading="lazy" width="129" alt="Webhooks integration with Brainboard"/></div><div class="div-block-178"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/658c6726ff902effa21b064e_terrascan-logo.avif" loading="lazy" width="120.5" alt="Terrascan integration with Brainboard"/></div><div class="div-block-178"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/658c6726d6a454cb5e7e02cf_slack-logo.avif" loading="lazy" width="92" alt="Slack integration with Brainboard"/></div><div class="div-block-178"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/658c672651d5da0bce59b84a_open-policy-logo.avif" loading="lazy" width="124" alt="Open Policy Agent integration with Brainboard"/></div></div></div></div></div></div><div id="w-node-_42f87475-0326-ef5e-9de1-714e75d5338a-c5545389" class="content-box black custom"><div data-w-id="42f87475-0326-ef5e-9de1-714e75d5338b" style="opacity:0" class="main-item-content"><h3 class="header-5 boxes">Secure remote backend</h3><p class="paragraph boxes">You have full control over the security of every <br/>bit of your data.</p></div><div class="image-box-content no-padding relative"><img class="image-72" src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/658c61105294877bbd698ace_lines-purple.avif" width="681.5" alt="Lines Purple - Image" style="opacity:0" sizes="(max-width: 767px) 100vw, 682px" data-w-id="6d7e76ba-df6b-eb33-4fdd-d7f16b6dbfec" loading="lazy" srcset="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/658c61105294877bbd698ace_lines-purple-p-500.png 500w, https://cdn.prod.website-files.com/65804fa74751b18ff1417299/658c61105294877bbd698ace_lines-purple-p-800.png 800w, https://cdn.prod.website-files.com/65804fa74751b18ff1417299/658c61105294877bbd698ace_lines-purple.avif 1363w"/><div data-w-id="4aa7a978-9e77-73ed-8689-3432fccc1ac0" style="opacity:0;-webkit-transform:translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" class="security-icon"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/658c63f4ecbc3a7acd487e69_secure-remote-icon.avif" loading="lazy" width="95" alt="terraform remote backend" class="image-77"/></div></div></div></div></div></section><section class="feature-box-section rbac"><div class="w-layout-blockcontainer large-container w-container"><div class="feature-box-content large-first"><div class="content-box large gradient-6 overflow"><div data-w-id="d17be57c-3b72-56e0-ed7b-3f59c54883db" style="opacity:0" class="main-item-content"><h3 class="header-5 boxes">RBAC</h3><p class="paragraph boxes">Granular role-based access control and native Git support across GitHub, GitLab, Bitbucket, and Azure DevOps.</p></div><div class="image-box-content no-padding relative"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/658c720feb231c5e674b3cbc_image%2057.avif" loading="eager" width="1103" style="opacity:0" alt="RBAC for terraform cloud platform" data-w-id="ae0ada81-bfb0-79dd-9a0a-12027acb2087" class="image-73"/><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/658c73066113dae068eeac8f_Frame%201476.avif" loading="lazy" style="opacity:0" data-w-id="8d0a4577-4360-d955-75bc-7f87e113e7f5" alt="RBAC for terraform cloud platform" class="image-74"/><div class="buttons-hovers"><div class="div-block-181"><div class="div-block-179 active"><div class="text-block-38">Get</div></div><div class="div-block-179"><div class="text-block-38">Create</div></div><div class="div-block-179"><div class="text-block-38">Update</div></div><div class="div-block-179"><div class="text-block-38">Delete</div></div></div><div class="div-block-181"><div class="div-block-179"><div class="text-block-38">Delete</div></div><div class="div-block-179 active"><div class="text-block-38">Get</div></div><div class="div-block-179"><div class="text-block-38">Update</div></div></div><div class="div-block-181"><div class="div-block-179"><div class="text-block-38">Delete</div></div><div class="div-block-179"><div class="text-block-38">Update</div></div><div class="div-block-179 active"><div class="text-block-38">Get</div></div></div><div class="div-block-181"><div class="div-block-179 active"><div class="text-block-38">Get</div></div><div class="div-block-179"><div class="text-block-38">Create</div></div><div class="div-block-179"><div class="text-block-38">Update</div></div><div class="div-block-179"><div class="text-block-38">Delete</div></div></div><div class="div-block-181"><div class="div-block-179 active"><div class="text-block-38">Create</div></div><div class="div-block-179"><div class="text-block-38">Delete</div></div><div class="div-block-179 active"><div class="text-block-38">Get</div></div><div class="div-block-179 active"><div class="text-block-38">Update</div></div></div><div class="div-block-181"><div class="div-block-179 active"><div class="text-block-38">Create</div></div><div class="div-block-179 active"><div class="text-block-38">Get</div></div><div class="div-block-179"><div class="text-block-38">Update</div></div><div class="div-block-179 active"><div class="text-block-38">Delete</div></div></div></div></div></div><div class="content-box gray"><div data-w-id="d17be57c-3b72-56e0-ed7b-3f59c54883e3" style="opacity:0" class="main-item-content"><h3 class="header-5 boxes">Versioning and Git workflow</h3><p class="paragraph boxes">Native support for version control systems, giving you more flexibility and control over the Terraform code.</p></div><div class="image-box-content no-padding bg-gradient"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/6584868f430f1854334b19d1_git-workflow-image.avif" loading="lazy" width="549" style="opacity:0" alt="git versioning for terraform designer" data-w-id="d17be57c-3b72-56e0-ed7b-3f59c54883e9"/></div></div></div></div></section><section class="break-section"></section><section class="faq-section"><div class="w-layout-blockcontainer large-container w-container"><div class="grid-2-column"><div id="w-node-_0fc62ac9-534d-5679-a6d0-a2875800d55a-c5545389" class="faq-content-box"><div class="content-items"><h2 class="header-3 faq">Your questions, answered.</h2><p class="paragraph-large faq">Didn’t find the answer to your question?</p><div class="mid-primary-button"><a href="contact-us.html" class="button-p-md gradient-cta w-inline-block"><div class="text-block-8">Ask us anything</div></a></div></div></div><div id="w-node-_0fc62ac9-534d-5679-a6d0-a2875800d562-c5545389" class="faq-questions-box"><div data-w-id="0fc62ac9-534d-5679-a6d0-a2875800d563" class="question-item"><div class="question"><p class="paragraph-large question"><strong>What is cloud infrastructure management, and how can Brainboard help?</strong></p><div id="w-node-_0fc62ac9-534d-5679-a6d0-a2875800d568-c5545389" class="expand-button"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65820c8b5cefcf00afe95c6b_minus-circle.svg" loading="lazy" style="display:none" alt="Minus Circle - Icon" class="close-icon"/><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65820c8b75ba6736b0412245_plus-circle.svg" loading="lazy" style="display:block" alt="Plus Circle - Icon" class="open-icon"/></div></div><p style="display:none" class="paragraph faq">It&#x27;s the process of designing, provisioning, and maintaining cloud resources. Brainboard simplifies this with visual design, automatic Terraform generation, and embedded CI/CD - all in one place.</p></div><div data-w-id="0fc62ac9-534d-5679-a6d0-a2875800d56d" class="question-item"><div class="question"><p class="paragraph-large question"><strong>How does Brainboard integrate with AWS, Azure, and GCP?</strong> </p><div id="w-node-_0fc62ac9-534d-5679-a6d0-a2875800d572-c5545389" class="expand-button"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65820c8b5cefcf00afe95c6b_minus-circle.svg" loading="lazy" style="display:none" alt="Minus Circle - Icon" class="close-icon"/><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65820c8b75ba6736b0412245_plus-circle.svg" loading="lazy" style="display:block" alt="Plus Circle - Icon" class="open-icon"/></div></div><p style="display:none" class="paragraph faq">Brainboard is multi-cloud by design - AWS, Azure, GCP, OCI, and Scaleway all work within a single unified workspace through a single, consistent visual interface.</p></div><div data-w-id="0fc62ac9-534d-5679-a6d0-a2875800d577" class="question-item"><div class="question"><p class="paragraph-large question"><strong>What are the benefits of Brainboard&#x27;s Terraform integration?</strong></p><div id="w-node-_0fc62ac9-534d-5679-a6d0-a2875800d57c-c5545389" class="expand-button"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65820c8b5cefcf00afe95c6b_minus-circle.svg" loading="lazy" style="display:none" alt="Minus Circle - Icon" class="close-icon"/><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65820c8b75ba6736b0412245_plus-circle.svg" loading="lazy" style="display:block" alt="Plus Circle - Icon" class="open-icon"/></div></div><p style="display:none" class="paragraph faq">Brainboard generates valid, production-ready Terraform code automatically as you design, eliminating manual errors and ensuring infrastructure is always version-controlled and reproducible.</p></div><div data-w-id="0fc62ac9-534d-5679-a6d0-a2875800d581" class="question-item"><div class="question"><p class="paragraph-large question"><strong>How does Brainboard ensure security and cost optimization?</strong> </p><div id="w-node-_0fc62ac9-534d-5679-a6d0-a2875800d586-c5545389" class="expand-button"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65820c8b5cefcf00afe95c6b_minus-circle.svg" loading="lazy" style="display:none" alt="Minus Circle - Icon" class="close-icon"/><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65820c8b75ba6736b0412245_plus-circle.svg" loading="lazy" style="display:block" alt="Plus Circle - Icon" class="open-icon"/></div></div><p style="display:none" class="paragraph faq">Security and cost controls are embedded at the design stage. Infracost handles cost estimation; Checkov, Tfsec, Terrascan, and OPA enforce security and policy before anything reaches production.</p></div><div data-w-id="0fc62ac9-534d-5679-a6d0-a2875800d58b" class="question-item"><div class="question"><p class="paragraph-large question"><strong>Can I start using Brainboard for free?</strong></p><div id="w-node-_0fc62ac9-534d-5679-a6d0-a2875800d590-c5545389" class="expand-button"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65820c8b5cefcf00afe95c6b_minus-circle.svg" loading="lazy" style="display:none" alt="Minus Circle - Icon" class="close-icon"/><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65820c8b75ba6736b0412245_plus-circle.svg" loading="lazy" style="display:block" alt="Plus Circle - Icon" class="open-icon"/></div></div><p style="display:none" class="paragraph faq">Yes - the free tier lets you design architectures and generate Terraform code immediately. Advanced team collaboration and enterprise features are available in paid plans at brainboard.co.</p></div><div class="mobile-content"><p class="paragraph-large faq mobile">Didn’t find the answer to your question?</p><div class="mid-primary-button mobile"><a href="contact-us.html" class="button-p-md gradient-cta w-inline-block"><div class="text-block-8">Ask us anything</div></a></div></div></div></div></div></section><section class="cta-section"><div class="w-layout-blockcontainer large-container contact w-container"><div class="cta-box"><h2 class="header-2 cta">Get Started with Brainboard Today</h2><div class="button-box"><div class="primary-button-box"><a href="https://meetings.hubspot.com/chafik-belhaoues/discovery-call" target="_blank" class="button-p-lg gradient-cta w-inline-block"><div class="text-block-8">Book a demo</div><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/6581be821a58cc6a0b3d0b1c_btn-end-icon.svg" loading="lazy" alt="Calendar Icon" class="share-icon"/></a></div><div class="secondary-button-box"><a href="https://app.brainboard.co/" target="_blank" class="button-s-lg gradient-cta-dark w-inline-block"><div class="text-block-8">Start for free</div><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/658095274490ea590b8815cb_arrow-right.svg" loading="lazy" alt="Arrow Right - Icon" class="share-icon"/></a></div></div></div></div></section><section class="footer-section"><div class="w-layout-blockcontainer large-container contact w-container"><div class="grid-4-column"><div id="w-node-_6711e232-88f2-9aa0-24d4-00ee8f8cd2c0-8f8cd2bd" class="non-link-content"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65818f68926de9e066f17d9e_brainboard-logo.svg" loading="lazy" alt="Brainboard cloud designer logo" class="footer_logo"/><p class="detail about-bb">Brainboard is an AI driven platform to visually design and manage cloud infrastructure, collaboratively.<br/><br/>It&#x27;s the only solution that automatically generates IaC code for any cloud provider, with an embedded CI/CD.</p><div class="footer-logos"><div class="logos-vertical"><div class="logo-desc">Available on:</div><div class="logo-box"><a aria-label="AWS partner network" href="https://aws.amazon.com/marketplace/seller-profile?id=ba5a4923-32e4-4a4e-8948-4b0910124f6e" target="_blank" class="w-inline-block"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/658191be784c9b6531718b3e_aws-partner-network-logo.avif" loading="lazy" width="81" alt="AWS partner Brainboard" class="footer_logo-partner"/></a><a aria-label="Microsoft Partner" href="https://marketplace.microsoft.com/en-gb/product/saas/brainboard1643965957819.brainboard?tab=Overview" target="_blank" class="w-inline-block"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/658191be721968782a62e0f2_microsoft-partner-logo.avif" loading="lazy" width="84" alt="Azure partner Brainboard" class="footer_logo-partner"/></a></div></div><div class="logos-vertical"><div class="logo-desc">Backed by:</div><div class="logo-box-triple"><a aria-label="ycombinator" href="https://www.ycombinator.com/companies/brainboard" target="_blank" class="w-inline-block"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65819376dc264ae639f35ab9_y-combinator-logo.avif" loading="lazy" width="42" alt="Y combinator startup" class="footer_logo-backed"/></a><a aria-label="moonfire" href="https://www.moonfire.com/portfolio/" target="_blank" class="w-inline-block"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/6581936e1cd4b53c000b4771_moonfire-investment-logo.avif" loading="lazy" width="42" alt="Moonfire investment" class="footer_logo-backed"/></a><a aria-label="kimaventures" href="https://www.kimaventures.com/" target="_blank" class="w-inline-block"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/6581936db1143b0832f17ea6_kima-venture-logo.avif" loading="lazy" width="42" alt="Kima ventures" class="footer_logo-backed"/></a><a aria-label="evolem" href="https://evolem.com/en/entreprise/brainboard-2/" target="_blank" class="w-inline-block"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65956a5c86f67ebffd73f34b_Marketing%20Rectangle.avif" loading="lazy" width="42" alt="Evolem investment US" class="footer_logo-backed"/></a></div></div></div></div><div id="w-node-_6711e232-88f2-9aa0-24d4-00ee8f8cd2d2-8f8cd2bd" class="first-row"><p class="paragraph list-header">QUICK LINKS</p><div class="row-links"><a href="https://app.brainboard.co/" target="_blank" class="footer-link">Free sign up</a><a href="https://meetings.hubspot.com/chafik-belhaoues/discovery-call" target="_blank" class="footer-link">Book a demo</a><a href="https://security.brainboard.co/" target="_blank" class="footer-link">Security portal</a><a href="https://status.brainboard.co/" target="_blank" class="footer-link">Status page</a><a href="https://brainboard-community.slack.com/join/shared_invite/zt-eo44d2fr-a5h0oNodNhHvK3hOuCQKSQ#/shared-invite/email" target="_blank" class="footer-link">Slack community</a><a href="contact-us.html" class="footer-link">Contact us</a></div></div><div id="w-node-_6711e232-88f2-9aa0-24d4-00ee8f8cd2e6-8f8cd2bd" class="second-row"><p class="paragraph list-header">Resources</p><div class="row-links"><a href="use-cases.html" class="footer-link">Use cases</a><a href="https://docs.brainboard.co/" target="_blank" class="footer-link">Documentation</a><a href="https://api-docs.brainboard.co/" target="_blank" class="footer-link">Brainboard API</a><a href="blog.html" target="_blank" class="footer-link">Blog</a><a href="https://www.youtube.com/channel/UCB0DLhFEgta83U62mQzxGPg" target="_blank" class="footer-link">Webinar</a><a href="https://docs.brainboard.co/changelog" target="_blank" class="footer-link">Changelog</a><a href="https://www.brainboard.co/cdn-cgi/l/email-protection#1a696f6a6a75686e5a78687b737478757b687e34797525696f78707f796e27487f6b6f7f696e3f282a7c75683f282a496f6a6a75686e" class="footer-link">Support</a></div></div><div id="w-node-_6711e232-88f2-9aa0-24d4-00ee8f8cd318-8f8cd2bd" class="third-row"><p class="paragraph list-header">Legal</p><div class="row-links"><a href="legal/terms-of-service.html" class="footer-link">Terms of Service</a><a href="legal/privacy-policy.html" class="footer-link index">Privacy policy</a><a href="legal/cookies-policy.html" class="footer-link index">Cookies</a><a href="legal/general-data-protection-regulation.html" class="footer-link index">EU Regulation (GDPR)</a></div></div></div><div class="flex-space-btwn footer"><p class="paragraph-small copyright">©2026 - Brainboard</p><div class="social-media-links"><a aria-label="Medium" href="https://medium.com/@mike_tyson_cloud" target="_blank" class="footer-social-link w-inline-block"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65819ac8a2ce38dc25c947df_medium-icon.svg" loading="lazy" alt="Medium Icon" class="footer_social-img"/></a><a aria-label="x" href="https://x.com/brainboard_co" target="_blank" class="footer-social-link w-inline-block"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65819ac8555c3a908e14504f_x-icon.svg" loading="lazy" alt="X Icon"/></a><a aria-label="LinkedIn" href="https://www.linkedin.com/company/brainboard-co/" target="_blank" class="footer-social-link w-inline-block"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65819ac87dc6d6b4866f2325_linkedin-icon.svg" loading="lazy" alt="LinkedIn Icon"/></a><a aria-label="Slack" href="https://brainboard-community.slack.com/join/shared_invite/zt-eo44d2fr-a5h0oNodNhHvK3hOuCQKSQ#/shared-invite/email" target="_blank" class="footer-social-link w-inline-block"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65819ac8e138528f8e5cbd39_slack-icon.svg" loading="lazy" alt="Slack Icon"/></a><a aria-label="YouTube" href="https://www.youtube.com/channel/UCB0DLhFEgta83U62mQzxGPg" target="_blank" class="footer-social-link w-inline-block"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65819ac90c039a3a1da49093_youtube-icon.svg" loading="lazy" alt="YouTube Icon"/></a><a aria-label="github" href="https://github.com/marketplace/brainboard" target="_blank" class="footer-social-link w-inline-block"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65819ac90efd9509e9c4a34c_github-icon.svg" loading="lazy" alt="Github Icon"/></a><a aria-label="Facebook" href="https://www.facebook.com/brainboard.co/" target="_blank" class="footer-social-link hidden w-inline-block"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65819ac84560f47f00fa6bbb_facebook-icon.svg" loading="eager" alt="Facebook Icon"/></a><a aria-label="Instagram" href="https://www.instagram.com/brainboard.cloud/" target="_blank" class="footer-social-link hidden w-inline-block"><img src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65819ac90105205e70e50a3a_instagram-icon.svg" loading="eager" alt="Instagram Icon"/></a></div></div></div></section><script data-cfasync="false" src="cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js?site=65804fa74751b18ff1417299" type="b75b51532564f30d18b738e5-text/javascript" integrity="sha256-9/aliU8dGd2tb6OSsuzixeV4y/faTqgFtohetphbbj0=" crossorigin="anonymous"></script><script src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/js/webflow.schunk.36b8fb49256177c8.js" type="b75b51532564f30d18b738e5-text/javascript" integrity="sha384-4abIlA5/v7XaW1HMXKBgnUuhnjBYJ/Z9C1OSg4OhmVw9O3QeHJ/qJqFBERCDPv7G" crossorigin="anonymous"></script><script src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/js/webflow.schunk.b51b0696fe239f1f.js" type="b75b51532564f30d18b738e5-text/javascript" integrity="sha384-TDwUn3hs6SynA9/vxovm4ZJE22y6NLzVyPnHd+3ZWTfe5I1juOdPb1nwbsGs4kGJ" crossorigin="anonymous"></script><script src="https://cdn.prod.website-files.com/65804fa74751b18ff1417299/js/webflow.89ad8dea.d0f6a4edf3fcab64.js" type="b75b51532564f30d18b738e5-text/javascript" integrity="sha384-4+Km3uUGGu0lQIIVBrv5fsuHVl6BHtL/ATevwh5Y7k3gE2EfGWA8qp2CPpVeaVif" crossorigin="anonymous"></script><!-- Swiper.js -->
+<script defer src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js" type="b75b51532564f30d18b738e5-text/javascript"></script>
+
+<script type="b75b51532564f30d18b738e5-text/javascript">
+$('.link-button-content.hover').hover(
+  function() {
+    $( this ).click();
+  }
+);
+</script>
+
+<script type="b75b51532564f30d18b738e5-text/javascript">
+$('.dropdown-list').on('click', function () {
+   $(".w-dropdown").trigger("w-close");
+});
+</script>
+
+<script type="b75b51532564f30d18b738e5-text/javascript">
+  $(document).ready(function() {
+    // Function to check if the device is a tablet or below
+    function isTabletOrBelow() {
+      return window.innerWidth <= 990; // Adjust the width threshold as needed
+    }
+
+    // Checking the device type before attaching the click event
+    if (isTabletOrBelow()) {
+      $('.menu-button, .dropdown-link, .menu-link').click(function() {
+        $('body').toggleClass('overflow-hidden');
+      });
+    }
+    
+    // Check if the device width is less than or equal to 990px (tablet and below)
+    if ($(window).width() <= 990) {
+      // Add click event to the menu button
+      $('.menu-icon').on('click', function() {
+        // Toggle the visibility of the mobile menu
+        $('.nav-menu').toggleClass('visible');
+        $('.menu-icon').removeClass('visible');
+        $('.cross-icon').toggleClass('visible');
+      });
+
+      // Add click event to menu links
+      $('.dropdown-link, .menu-link, .cross-icon').on('click', function() {
+        // Remove the 'visible' class to hide the mobile menu
+        $('.nav-menu').scrollTop(0);
+        $('.nav-menu').removeClass('visible');
+        $('.menu-icon').toggleClass('visible');
+        $('.cross-icon').removeClass('visible');
+      });
+    }
+  });
+</script>
+<script type="b75b51532564f30d18b738e5-text/javascript">
+window.onload = function() {
+  var body = document.body;
+  var svg = document.getElementById('hamIcon');
+  svg.addEventListener('click', function(){
+    this.classList.toggle('active');
+    var div = document.getElementById('menuMobile');
+    div.classList.toggle('active');
+    body.classList.toggle('mobileMenuOpen');
+  });
+}
+</script>
+
+<!-- Use cses slider -->
+<script type="b75b51532564f30d18b738e5-text/javascript"> 
+    document.addEventListener('DOMContentLoaded', function() {
+      	/* More cases slider */
+        var swiperMoreCases = new Swiper("[data-swiper='more-cases']", {            
+            slidesPerView: "auto",
+            grabCursor: true, 
+            speed: 800,
+            navigation: {
+                nextEl: "[data-swiper-arrow='more-cases-next']",
+                prevEl: "[data-swiper-arrow='more-cases-prev']",
+            },            
+            breakpoints: {
+                	0: { spaceBetween: 16 },
+                768: { spaceBetween: 50 },                
+            },
+            a11y: {
+                containerMessage: 'This is a More use cases slider',
+                containerRoleDescriptionMessage: 'More use cases Slider Container',
+                nextSlideMessage: 'Button for the next More use cases slide',
+                prevSlideMessage: 'Button for the previous More use cases slide',
+                paginationBulletMessage: 'Button to jump to More use cases slide {{index}}',
+                slideLabelMessage: 'More use cases Slide {{index}} of {{slidesLength}}',
+                slideRole: 'listitem',
+                itemRoleDescriptionMessage: 'More use cases Slide group',
+            },
+        });
+    });
+</script><script type="b75b51532564f30d18b738e5-text/javascript">
+  let vid = document.getElementById("ai-image");
+
+  function playVid() {
+    vid.load();
+    vid.play();
+  }
+  let featureCloudDesigner =  document.getElementById('smart-cloud-designer-tab')
+  let featureGitOps = document.getElementsByClassName('gitops-tab')[0]
+  let terraformModules = document.getElementsByClassName('terraform-modules-tab')[0]
+ 	$(document).ready(function(){
+  $(".smart-cloud-designer-tab").on("click", function() {
+    location.href = "/features/smart-cloud-designer"
+});
+});
+  
+  
+</script>
+
+<script type="b75b51532564f30d18b738e5-text/javascript">
+  let isMobile = /Android|webOS|iPhone|iPad|iPod|BlackBerry|BB|PlayBook|IEMobile|Windows Phone|Kindle|Silk|Opera Mini/i
+    .test(navigator.userAgent)
+  let aws = document.getElementsByClassName('cloud_aws')[0]
+  let awsTop = aws.offsetTop
+  let azure = document.getElementsByClassName('azure_animated')[0]
+  let azureTop = azure.offsetTop
+  let gcp = document.getElementsByClassName('gcp_animated')[0]
+  let gcpTop = gcp.offsetTop
+  let oci = document.getElementsByClassName('oci_animated')[0]
+  let ociTop = oci.offsetTop
+  let header = document.getElementById('header-container')
+  let headerTop = header.offsetTop
+  let steven = document.getElementsByClassName('animated_steven')[0]
+  let stevenLeft = steven.offsetLeft
+  let stevenTop = steven.offsetTop
+  let john = document.getElementsByClassName('animated_john')[0]
+  let johnLeft = john.offsetLeft
+  let johnTop = john.offsetTop
+  let container = document.getElementsByClassName('container_animated')[0]
+  let containerTop = container.offsetTop
+  let path = document.getElementsByClassName('path_animated')[0]
+  let pathTop = path.offsetTop
+  let mockup = document.getElementById('mockup')
+  document.addEventListener('scroll', function () {
+  	console.log('check')
+    let value = window.scrollY
+    let headerFadeOutRatio = 1 - value * 0.5 / 350
+    let itemsFadeOutRatio = 1 - value * 0.5 / 350
+    aws.style.top = awsTop - value * 0.5 + 'px'
+    aws.style.animationName = "none"
+    aws.style.opacity = value > 200 ? itemsFadeOutRatio : 1
+    azure.style.top = awsTop - value * 1.5 + 'px'
+    azure.style.animationName = "none"
+    azure.style.opacity = value > 100 ? itemsFadeOutRatio : 1
+    gcp.style.top = gcpTop - value * 1.5 + 'px'
+    gcp.style.animationName = "none"
+    gcp.style.opacity = value > 100 ? itemsFadeOutRatio : 1
+    oci.style.top = ociTop - value * 1.5 + 'px'
+    oci.style.animationName = "none"
+    oci.style.opacity = value > 100 ? itemsFadeOutRatio : 1
+    if (!isMobile) {
+      header.style.top = value < 300 ? value * 1 + 'px' : 436 - value * 0.5 + 'px'
+      container.style.top = value < 300 ? value * 1 + 'px' : 436 + containerTop - value * 0.5 + 'px'
+      container.style.top = value < 300 && containerTop + value * 1 + 'px'
+    }
+    header.style.opacity = value > 250 ? headerFadeOutRatio : 1
+    container.style.animationName = "none"
+    container.style.opacity = value > 250 ? headerFadeOutRatio : 1
+    steven.style.left = stevenLeft + value * 0.5 + 'px'
+    steven.style.top = stevenTop + value * 0.7 + 'px'
+    steven.style.animationName = "none"
+    steven.style.opacity = value > 100 ? itemsFadeOutRatio : 1
+    john.style.left = johnLeft - value * 0.5 + 'px'
+    john.style.top = johnTop + value * 0.7 + 'px'
+    john.style.animationName = "none"
+    john.style.opacity = value > 50 ? itemsFadeOutRatio : 1
+    path.style.top = pathTop + value * 0.6 + 'px'
+    path.style.animationName = "none"
+    path.style.opacity = value > 200 ? itemsFadeOutRatio : 1
+  })
+
+  document.addEventListener('DOMContentLoaded', function () {
+    var button = document.getElementById('buttons');
+    var navbar = document.getElementById('navbar');
+
+    // Calculate 5% of the website height
+    var scrollThreshold = 0.04 * document.documentElement.scrollHeight;
+
+    // Function to toggle button visibility based on scroll position
+    function toggleButtonVisibility() {
+      if (window.innerWidth < 912) {
+        if (window.scrollY >= scrollThreshold) {
+          if (button && button.style) {
+            button.style.opacity = '1'; // Show button
+          }
+        } else {
+          if (button && button.style) {
+            button.style.opacity = '0'; // Hide button
+          }
+        }
+      }
+    }
+
+    // Attach scroll event listener
+    window.addEventListener('scroll', toggleButtonVisibility);
+
+    // Call the function initially to set the initial state
+    toggleButtonVisibility();
+
+
+  });
+function loadMedia() {
+      const screenWidth = window.innerWidth;
+
+      const videoOneContainer = {
+        videoElement: document.getElementById('videoOne'),
+        imageElement: document.getElementsByClassName('videoone')[0],
+        id: 'videoOne',
+        video: 'https://s3.amazonaws.com/webflow-prod-assets/65804fa74751b18ff1417299/65aefd1fef7c94e12eda7260_self-serve%20(1).mp4',
+        image: 'https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65b11b46b01bd86194358d58_anyone.png',
+      };
+
+    const videoTwoContainer = {
+        videoElement: document.getElementById('videoTwo'),
+        imageElement: document.getElementsByClassName('videotwo')[0],
+        id: 'videoTwo',
+        video: 'https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65af7d97bd9dd99b54c85c3d_standardize.png',
+        image: 'https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65af7d97bd9dd99b54c85c3d_standardize.png'
+      };
+
+     const videoThreeContainer = {
+        videoElement: document.getElementById('videoThree'),
+        imageElement: document.getElementsByClassName('videothree')[0],
+        id: 'videoThree',
+        video: 'https://s3.amazonaws.com/webflow-prod-assets/65804fa74751b18ff1417299/65a99e3b346b2bb9bb5c4bbe_cicd-motion%20(1).mp4',
+        image: 'https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65b11de71f4616f38bcb8846_ci-cd%20(1).png'
+      }
+
+      const videoFourContainer = {
+        videoElement: document.getElementById('videoFour'),
+        imageElement: document.getElementsByClassName('videofour')[0],
+        id:'videoFour',
+        video:'https://s3.amazonaws.com/webflow-prod-assets/65804fa74751b18ff1417299/65a9ac92d592c6e7dc528f81_templates-motion%20(1).mp4',
+        image: 'https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65b143bc6aeb611c95a20743_catalog.png'
+      }
+      const arrayOfVideos = [videoOneContainer,videoTwoContainer,videoThreeContainer, videoFourContainer]
+
+      arrayOfVideos.forEach((item) =>{
+        if (screenWidth > 920) {
+        // Load Video
+        if(item.id === 'videoTwo') {
+            const imageElement = document.createElement('img');
+            imageElement.src = item.image;
+            imageElement.className = item.id;
+            item.videoElement.appendChild(imageElement);
+        } else {
+            const videoElement = document.createElement('video');
+            videoElement.src = item.video;
+            videoElement.className = item.id;
+            videoElement.autoplay = true
+            videoElement.muted = true
+            videoElement.loop = true
+            item.videoElement.appendChild(videoElement);
+        }
+      } else {
+        // Load Image
+        const imageElement = document.createElement('img');
+        imageElement.src = item.image;
+        imageElement.className = item.id;
+        item.imageElement.appendChild(imageElement);
+      }
+      })
+    }
+
+    // Initial load on page load
+    loadMedia();
+
+
+</script>
+
+<style>
+  .cursor-fixed {
+    pointer-events: none;
+
+  }
+
+  .carousel-block {
+    display: flex;
+    animation: scroll 20s linear infinite;
+  }
+
+  @media screen and (max-width: 912px) {
+    #buttons {
+      opacity: 0;
+      transition: opacity 0.3s ease;
+      /* Added transition effect */
+      /* ... other button styles ... */
+    }
+  }
+
+</style>
+<script src="cdn-cgi/scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js" data-cf-settings="b75b51532564f30d18b738e5-|49" defer></script></body></html>
