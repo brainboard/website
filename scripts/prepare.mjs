@@ -6,7 +6,7 @@ import { execFileSync } from 'child_process';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const DIST = path.join(ROOT, 'dist');
-const SKIP = new Set(['dist', 'roadmap', 'scripts', 'node_modules', '.git', '.vercel', 'vercel.json', 'package.json', '.gitignore', 'README.md']);
+const SKIP = new Set(['dist', 'api', 'roadmap', 'scripts', 'node_modules', '.git', '.vercel', 'vercel.json', 'package.json', 'package-lock.json', '.gitignore', 'README.md']);
 
 fs.rmSync(DIST, { recursive: true, force: true });
 fs.mkdirSync(DIST, { recursive: true });
@@ -52,7 +52,28 @@ for (const file of walk(DIST).filter((f) => f.endsWith('.html'))) {
 // 3. 404 page for Vercel
 if (!fs.existsSync(path.join(DIST, '404.html'))) fs.copyFileSync(path.join(DIST, 'index.html'), path.join(DIST, '404.html'));
 
-// 4. Public roadmap (feature requests + changelog) lives in ./roadmap and is served at /roadmap
+// 4. Contact form: post to /api/contact (serverless, emails contact@brainboard.co) instead of Webflow
+{
+  const file = path.join(DIST, 'contact-us.html');
+  let h = fs.readFileSync(file, 'utf8');
+  h = h.replace(/(<form id="wf-form-Message-Form"[^>]*?) method="get"/, '$1 method="post" action="/api/contact"');
+  // honeypot field for bots (hidden from people and assistive tech)
+  h = h.replace('<input type="submit" data-wait="Please wait..."', '<input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;opacity:0;height:0;width:0"/><input type="submit" data-wait="Please wait..."');
+  h = h.replace('</body>', '<script src="/contact-form.js" defer></script></body>');
+  fs.writeFileSync(file, h);
+  fs.copyFileSync(path.join(ROOT, 'scripts/contact-form.js'), path.join(DIST, 'contact-form.js'));
+}
+
+// 5. Public roadmap (feature requests + changelog) lives in ./roadmap and is served at /roadmap
 execFileSync(process.execPath, [path.join(ROOT, 'roadmap/scripts/build.mjs'), '--out', path.join(DIST, 'roadmap'), '--base', '/roadmap', '--site', 'https://www.brainboard.co'], { stdio: 'inherit' });
+
+// 6. Vercel Web Analytics on every page (script is served by Vercel at /_vercel/insights/script.js once
+//    Analytics is enabled for the project; it 404s harmlessly elsewhere, e.g. local preview).
+const VA = '<script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script><script defer src="/_vercel/insights/script.js"></script>';
+for (const file of walk(DIST).filter((f) => f.endsWith('.html'))) {
+  const h = fs.readFileSync(file, 'utf8');
+  if (h.includes('/_vercel/insights/script.js') || !h.includes('</head>')) continue;
+  fs.writeFileSync(file, h.replace('</head>', VA + '</head>'));
+}
 
 console.log(`dist ready: ${walk(DIST).length} files, ${touched} html files rewritten`);

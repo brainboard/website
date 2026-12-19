@@ -52,6 +52,9 @@ function page({ title, desc, path: p, active, body, extraHead = '', robots = '' 
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/style.css">${extraHead}
+<!-- Privacy-friendly analytics by Plausible (same site script as www.brainboard.co) -->
+<script async src="https://plausible.io/js/pa-4jKrGZ6mDSl-t7x51byfg.js"></script>
+<script>window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};plausible.init()</script>
 </head><body>
 <header class="site-header"><div class="header-in">
 <a class="logo" href="https://www.brainboard.co" aria-label="Brainboard"><img src="/logo.svg" alt="Brainboard cloud designer logo" width="154" height="26"></a>
