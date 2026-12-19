@@ -1,0 +1,3477 @@
+[
+ {
+  "id": "3904a6a7-d48f-41c6-8ccc-59422988018a",
+  "slug": "dark-mode-interface",
+  "title": "😈 Dark mode interface",
+  "content": "<p>The dark mode is a feature that changes the color scheme of an interface to a darker background with light text and elements. This feature reduces eye strain and improves visibility in low-light conditions. \r<br>\r<br>Brainboard will support dark mode sooner or later, where the background color is dark, and the foreground color (text, elements) is light.\r<br>\r<br>This can help you be more comfortable working on the platform in different environments.</p>",
+  "status": "in-progress",
+  "votes": 62,
+  "createdAt": "2022-12-01T20:16:47Z",
+  "author": {
+   "name": "Community member",
+   "staff": false
+  },
+  "tags": [
+   "Customization",
+   "UX/UI"
+  ],
+  "mergedTo": null,
+  "comments": [
+   {
+    "id": "45dadda6-54d2-4e1b-a5d0-bc3d7b4913ab",
+    "parent": null,
+    "body": "<p>MUST HAVE FEATURE!!!!!!</p>",
+    "createdAt": "2024-11-30T03:00:03Z",
+    "author": {
+     "name": "Community member",
+     "staff": false
+    }
+   },
+   {
+    "id": "abfc493b-f678-415c-932a-502f058fbf0e",
+    "parent": "45dadda6-54d2-4e1b-a5d0-bc3d7b4913ab",
+    "body": "<p>@Vlad  agreed</p>",
+    "createdAt": "2025-03-24T19:06:50Z",
+    "author": {
+     "name": "Community member",
+     "staff": false
+    }
+   }
+  ]
+ },
+ {
+  "id": "eb73d080-c400-49b8-a555-5c1a495299dc",
+  "slug": "import-from-cp-aws-public-release",
+  "title": "🔗 ➕ Import from CP AWS (public release)",
+  "content": "<p>Terraform Reverse for Amazon Web Services</p>",
+  "status": "done",
+  "votes": 30,
+  "createdAt": "2022-09-21T07:11:09Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": [
+   {
+    "id": "940e0c1b-9670-4c96-8ab8-e128ac980d87",
+    "parent": null,
+    "body": "<p>Could I have access?</p>",
+    "createdAt": "2022-10-31T19:34:07Z",
+    "author": {
+     "name": "Community member",
+     "staff": false
+    }
+   },
+   {
+    "id": "ed0576a2-06aa-444f-b449-f8b7343b5cac",
+    "parent": null,
+    "body": "<p>looking forward to the solution<br></p>",
+    "createdAt": "2022-11-19T18:26:04Z",
+    "author": {
+     "name": "Community member",
+     "staff": false
+    }
+   },
+   {
+    "id": "26b1a830-85f3-4abe-9658-7e938994655f",
+    "parent": null,
+    "body": "<p>Is there an update on this import option becoming generally available?  Saw where slated for Sept 2022.<br></p>",
+    "createdAt": "2022-12-22T15:50:52Z",
+    "author": {
+     "name": "Community member",
+     "staff": false
+    }
+   },
+   {
+    "id": "83c0aa97-8d02-4213-ab46-20f75497c557",
+    "parent": null,
+    "body": "<p>This would be my top feature right now. AWS is the biggest cloud provider, and anyone coming across this tool will almost certainly have existing infrastructure already built. The ability to import would be a better first impression than having to spend time manually building out their already pre existing infrastructure.</p>",
+    "createdAt": "2023-03-30T19:01:48Z",
+    "author": {
+     "name": "Community member",
+     "staff": false
+    }
+   },
+   {
+    "id": "380022d4-71d5-4e8b-8acf-25c8acc80840",
+    "parent": null,
+    "body": "<p>Looking forward to this. AWS has 70% footprint in cloud space. I am surprised the team went with Azure first.</p>",
+    "createdAt": "2023-07-26T23:34:36Z",
+    "author": {
+     "name": "Community member",
+     "staff": false
+    }
+   }
+  ]
+ },
+ {
+  "id": "5f351453-8177-4713-ac6c-d28f678325ec",
+  "slug": "terraform-provider-vmware",
+  "title": "➕ ☁️ Terraform Provider: VMware",
+  "content": "<p>Terraform Provider: VMware is a plugin for the Terraform infrastructure as code tool that allows users to manage their infrastructure on VMware vSphere, which is a virtualization platform that allows to run virtual machines on top of physical servers. The provider provides a set of Terraform resources that map to VMware vSphere services and objects, such as virtual machines, networks, and storage volumes. With the VMware provider, users can write Terraform configurations that define their infrastructure and then use Terraform to create, update, and delete those resources on VMware vSphere.\r<br>\r<br>The future integration of Brainboard with Terraform Provider: VMware, in addition to its current support for AWS, GCP, OCI, and Azure, will allow users to use Terraform to provision and manage their VMware vSphere infrastructure using a visual interface. This can help users who are more familiar with VMware to use Terraform to define their infrastructure and manage it with Brainboard. The integration will also provide access to VMware vSphere's advanced features such as virtualization, storage and networking. This will give users more flexibility in choosing the best tool for their specific use case and improve the overall experience.</p>",
+  "status": "open",
+  "votes": 30,
+  "createdAt": "2021-11-08T15:04:25Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [
+   "Design",
+   "Integration"
+  ],
+  "mergedTo": null,
+  "comments": [
+   {
+    "id": "483c2d31-ca2a-4d25-b84f-c7d6a3fef2e9",
+    "parent": null,
+    "body": "<p>This is a great idea. VMware is everywhere, on-prem and cloud. Fully support.</p>",
+    "createdAt": "2022-01-06T09:32:25Z",
+    "author": {
+     "name": "Community member",
+     "staff": false
+    }
+   },
+   {
+    "id": "cc2a1fd7-9bfa-488a-a817-af8d93747455",
+    "parent": null,
+    "body": "<p>sure we need this</p>",
+    "createdAt": "2022-07-24T15:15:39Z",
+    "author": {
+     "name": "Community member",
+     "staff": false
+    }
+   },
+   {
+    "id": "f9e0ee8c-43b1-4724-ab9e-a4454ab98225",
+    "parent": null,
+    "body": "<p>Very interesting for an Hybrid or 360 IaC automation. This option will allow to thing big and global for company not yet totaly in the cloud</p>",
+    "createdAt": "2022-10-26T13:49:09Z",
+    "author": {
+     "name": "Community member",
+     "staff": false
+    }
+   },
+   {
+    "id": "4da48f40-caf4-4777-a8e3-cd645dfe591e",
+    "parent": null,
+    "body": "<p>This is very important to me.  I think many customers would want this.</p>",
+    "createdAt": "2023-04-06T16:34:11Z",
+    "author": {
+     "name": "Community member",
+     "staff": false
+    }
+   },
+   {
+    "id": "3cd02d96-c68e-40be-8fc1-974eb6d09dff",
+    "parent": null,
+    "body": "<p>its the missing part for an integration in my firm</p>",
+    "createdAt": "2023-04-30T18:07:07Z",
+    "author": {
+     "name": "Community member",
+     "staff": false
+    }
+   },
+   {
+    "id": "6ef022bb-5384-47f1-b82c-658bdc087345",
+    "parent": null,
+    "body": "<p>i think its a great feature that are located in most of the companies around the world.</p>",
+    "createdAt": "2023-06-30T01:43:13Z",
+    "author": {
+     "name": "Community member",
+     "staff": false
+    }
+   },
+   {
+    "id": "f6a1ea04-7c91-43e9-8ff9-7c48dfa452fc",
+    "parent": null,
+    "body": "<p>This is the only thing the product is lacking at this moment and a killer feature. Do not underestimate the amount of companies using VMWare on premise and in the cloud.</p>",
+    "createdAt": "2023-09-12T08:57:08Z",
+    "author": {
+     "name": "Community member",
+     "staff": false
+    }
+   },
+   {
+    "id": "c8b9b3f9-b769-44d8-9847-0ee2836b8fde",
+    "parent": null,
+    "body": "<p>vmare is lacking. Is it in the brainboard roadmap ? </p>",
+    "createdAt": "2023-10-01T20:15:21Z",
+    "author": {
+     "name": "Community member",
+     "staff": false
+    }
+   },
+   {
+    "id": "642dcd83-5025-42e2-be0d-a1bad2729924",
+    "parent": null,
+    "body": "<p>From my work experience, it's mandatory to have vmware in brainboard</p>",
+    "createdAt": "2025-05-04T16:16:18Z",
+    "author": {
+     "name": "Community member",
+     "staff": false
+    }
+   }
+  ]
+ },
+ {
+  "id": "6750b009-02bb-405d-8016-905e3524a0b9",
+  "slug": "import-from-cp-oci-public-release",
+  "title": "🔗 ☁️ Import from CP OCI (public release)",
+  "content": "<p>Terraform Reverse for Oracle Cloud Infrastructure is a feature that allows users to create Terraform configuration files based on their existing Oracle Cloud Infrastructure (OCI) resources. It connects to the OCI API and retrieves information about the user's resources, such as virtual machines, networks, and storage volumes. The information is then used to generate Terraform configuration files that can be used to manage those resources in a repeatable and automated way.\r<br>\r<br>This feature can be handy for users who have already created resources on OCI using the web console or other tools and want to manage them using Terraform. By generating Terraform configuration files, users can quickly get up and running with Brainboard and use its robust provisioning, orchestration, and state management features. Additionally, it can help users better understand their current infrastructure and identify areas that need improvement.\r<br>\r<br>In summary, Terraform Reverse for Oracle Cloud Infrastructure allows users to create Terraform configuration files from their existing OCI resources, enabling them to manage their infrastructure in a more automated and repeatable way. This can help users to more efficiently manage their resources and take full advantage of the features offered by Terraform and Oracle Cloud Infrastructure.</p>",
+  "status": "open",
+  "votes": 28,
+  "createdAt": "2022-11-08T11:22:46Z",
+  "author": {
+   "name": "Community member",
+   "staff": false
+  },
+  "tags": [
+   "Import",
+   "Integration"
+  ],
+  "mergedTo": null,
+  "comments": [
+   {
+    "id": "3a33e2fc-8234-49ad-b75f-9ff93f5f1fc5",
+    "parent": null,
+    "body": "<p>Any chance this will happen anytime soon?</p>",
+    "createdAt": "2024-02-25T02:27:51Z",
+    "author": {
+     "name": "Community member",
+     "staff": false
+    }
+   }
+  ]
+ },
+ {
+  "id": "82bf8676-29a8-4072-9bec-6608e4fb016c",
+  "slug": "iac-terragrunt-support",
+  "title": "IaC: Terragrunt support",
+  "content": "<p>Terragrunt is a thin wrapper that provides extra tools for keeping your configurations DRY, working with multiple Terraform modules, and managing remote state.\r<br>Terragrunt functionality is similar to Terraform workspaces, but Terragrunt is much more elegant and robust.\r<br>\r<br>https://terragrunt.gruntwork.io/\r<br>\r<br>https://github.com/gruntwork-io/knowledge-base/discussions/92</p>",
+  "status": "open",
+  "votes": 26,
+  "createdAt": "2023-03-30T19:12:20Z",
+  "author": {
+   "name": "Community member",
+   "staff": false
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": [
+   {
+    "id": "1ee6223b-06ca-4d9f-89f8-447e4c4dc003",
+    "parent": null,
+    "body": "<p>We use Terragrunt actively since 2018 so migration to Brainboard without it would not be possible.</p>",
+    "createdAt": "2023-12-04T13:35:48Z",
+    "author": {
+     "name": "Community member",
+     "staff": false
+    }
+   },
+   {
+    "id": "70050625-8776-48fc-bef3-6d7e02d30c34",
+    "parent": null,
+    "body": "<p>yes definitely a must for us to use this tool too</p>",
+    "createdAt": "2024-01-19T13:36:09Z",
+    "author": {
+     "name": "Community member",
+     "staff": false
+    }
+   },
+   {
+    "id": "b41155bf-1974-4ccf-bdd2-02cfdad3905e",
+    "parent": null,
+    "body": "<p>It would a deciding factor for us as we. We would like support for terragrunt</p>",
+    "createdAt": "2024-11-03T17:53:00Z",
+    "author": {
+     "name": "Community member",
+     "staff": false
+    }
+   },
+   {
+    "id": "47fd3fd3-6809-4fce-8f0d-c0c3b332bfb9",
+    "parent": null,
+    "body": "<p>+1, I cannot use brainboard without terragrunt support.</p>",
+    "createdAt": "2025-10-14T14:37:55Z",
+    "author": {
+     "name": "Community member",
+     "staff": false
+    }
+   }
+  ]
+ },
+ {
+  "id": "503ae989-e0e1-4ed2-8597-c95c7db41268",
+  "slug": "import-from-visio-or-lucid-charts",
+  "title": "🖇️ Import from Visio or Lucid Charts",
+  "content": "<p>This feature request is asking for a way to import diagrams created in Visio or Lucid Charts into Brainboard. The goal is to use the diagrams as a starting point for creating Terraform code, and then be able to share the resulting code with infrastructure engineers. Essentially, it is a way to bridge the gap between the visual representation of infrastructure and the code used to provision it. This would help streamline the process of creating Terraform code and make it easier to collaborate with other members of the team.</p>",
+  "status": "open",
+  "votes": 26,
+  "createdAt": "2023-01-18T20:53:00Z",
+  "author": {
+   "name": "Community member",
+   "staff": false
+  },
+  "tags": [
+   "Design",
+   "Export",
+   "Import"
+  ],
+  "mergedTo": null,
+  "comments": [
+   {
+    "id": "4b8e034b-8d12-4a13-9e73-65e2868e0a2d",
+    "parent": null,
+    "body": "<p>And ad Draw.io, and cloudskew</p>",
+    "createdAt": "2023-02-28T12:30:22Z",
+    "author": {
+     "name": "Community member",
+     "staff": false
+    }
+   },
+   {
+    "id": "e4f0a208-3247-48fe-b75f-851ea8c9163e",
+    "parent": null,
+    "body": "<p> This would be a huge achievement. We largely use draw.io to create our diagrams and it fully supports the Cloud Architecture Icons. It would be much easier to import our existing architecture diagrams they way they are on draw.io and take advantage of existing integrations we do as of today. </p>",
+    "createdAt": "2026-08-18T12:27:15Z",
+    "author": {
+     "name": "Community member",
+     "staff": false
+    }
+   }
+  ]
+ },
+ {
+  "id": "2914b152-fbe9-4a19-97f6-e945a2c9f3c7",
+  "slug": "iac-pulumi-support",
+  "title": "➕ IaC: Pulumi support",
+  "content": "<p>Pulumi is an open-source platform for infrastructure as code (IAC) that allows developers to use familiar programming languages and concepts to define and manage their cloud infrastructure. Like Terraform, Pulumi allows users to provision and manage cloud resources using code rather than a web console or command-line tools.\r<br>\r<br>\r<br>Pulumi is similar to Terraform but it uses programming languages such as JavaScript, TypeScript, Python, and Go. This allows developers to use their existing skills and tools and to take advantage of existing libraries and frameworks.\r<br>\r<br>\r<br>The future integration of Brainboard with Pulumi and its current support for Terraform will allow users to use Pulumi as another alternative to provision and manage their cloud infrastructure using a visual interface. This can help users who are more familiar with programming languages to use Pulumi to define their infrastructure and manage it with Brainboard. The integration will also provide access to Pulumi's advanced features such as cross-resource dependencies, and support for different cloud providers. This will give users more flexibility in choosing the best tool for their specific use case and improve the overall experience.</p>",
+  "status": "open",
+  "votes": 25,
+  "createdAt": "2022-03-12T22:32:18Z",
+  "author": {
+   "name": "Chafik",
+   "staff": true
+  },
+  "tags": [
+   "IaC",
+   "Integration"
+  ],
+  "mergedTo": null,
+  "comments": [
+   {
+    "id": "16c813e9-a8db-48e0-b74f-1b39a5f65f71",
+    "parent": null,
+    "body": "<p>Definitely provide this integration. Stand alone python scripts integrate very well with pulumi. Can't wait!</p>",
+    "createdAt": "2023-02-13T01:52:41Z",
+    "author": {
+     "name": "Community member",
+     "staff": false
+    }
+   },
+   {
+    "id": "0baad334-876d-4cb8-9436-2d818d991216",
+    "parent": null,
+    "body": "<p>Most definitely integrate Pukumi</p>",
+    "createdAt": "2023-04-17T22:54:16Z",
+    "author": {
+     "name": "Community member",
+     "staff": false
+    }
+   },
+   {
+    "id": "192f36ba-80c6-45cb-b241-25ec8b071e38",
+    "parent": null,
+    "body": "<p>Much needed integartion<br></p>",
+    "createdAt": "2023-10-08T09:47:26Z",
+    "author": {
+     "name": "Community member",
+     "staff": false
+    }
+   },
+   {
+    "id": "865b6071-31d4-4ee1-8f71-e820ca356366",
+    "parent": null,
+    "body": "<p>Is Pulumi being considered?</p>",
+    "createdAt": "2024-06-28T14:09:06Z",
+    "author": {
+     "name": "Community member",
+     "staff": false
+    }
+   },
+   {
+    "id": "fd0821bc-dc95-4a46-a025-f3367c99d025",
+    "parent": null,
+    "body": "<p>Supporting Pulumi is a wise decision. Complex infrastructure, particularly cross-resource dependencies, is much easier to handle when genuine programming languages are used. </p><p>Teams might have the best of both worlds without having to deal with HCL restrictions by merging Pulumi with Brainboard's visual layer.</p>",
+    "createdAt": "2026-01-06T04:31:04Z",
+    "author": {
+     "name": "Community member",
+     "staff": false
+    }
+   },
+   {
+    "id": "a3232b6d-9d29-453c-b78b-6a3b4bd22e85",
+    "parent": null,
+    "body": " pulumi is solid for IaC when infra starts getting complex  writing infra in real languages (js/python/go) just scales better than others handles dependencies and logic way cleaner, but <strong>Teraform</strong> still wins on ecosystem + stability.<br><br>  brainboard + pulumi could be interesting if they nail the visual + code combo… just need to watch state + team workflow differences. ",
+    "createdAt": "2026-04-21T11:12:45Z",
+    "author": {
+     "name": "Community member",
+     "staff": false
+    }
+   },
+   {
+    "id": "9b14f0c9-c39a-4c3b-ba9d-2343771d9302",
+    "parent": null,
+    "body": " Using well known programming languages like Python, TypeScript, JavaScript, and Go, teams can create and manage cloud infrastructure with Pulumi, a cutting edge Infrastructure as Code (IaC) platform. <br><br>Future Pulumi integration will provide Brainboard users more freedom in addition to Terraform support, allowing for the building of visual infrastructure with sophisticated multi-cloud capabilities and reusable components <a href=\"https://www.pulumi.com/?utm_source=chatgpt.com\">Pulumi Official Website</a>. ",
+    "createdAt": "2026-06-02T11:50:07Z",
+    "author": {
+     "name": "Community member",
+     "staff": false
+    }
+   }
+  ]
+ },
+ {
+  "id": "6aa7090b-dcb3-4f1d-919c-32774c86e37e",
+  "slug": "compare-2-infrastructures",
+  "title": "🅰️ / 🅱️ Compare 2 infrastructures",
+  "content": "<p>One feature of Brainboard is the ability for users to compare two cloud infrastructures side-by-side to see versioning changes, code reviews, cloud optimization, and security checks. This allows users to quickly identify changes made to their cloud infrastructure and compare the current version to previous versions.\r<br>\r<br>This feature provides several benefits for both cloud architects and stakeholders. For cloud architects, it allows them to quickly identify and track changes to their infrastructure, making it easier to manage and maintain their cloud environment. They can also use this feature to perform code reviews, ensuring that changes are made according to best practices and that there are no potential issues with the infrastructure.\r<br>\r<br>For stakeholders, the feature provides transparency and visibility into the cloud environment, which can help them make more informed decisions about their infrastructure. They can also use this feature to identify areas of the infrastructure that may need optimization or security enhancements and make recommendations accordingly.\r<br>\r<br>Overall, having this level of visual understanding in one solution for cloud architects and stakeholders improves the efficiency, security, and reliability of the cloud infrastructure and allows for better-informed decisions about the organization's infrastructure.</p>",
+  "status": "open",
+  "votes": 24,
+  "createdAt": "2021-11-16T15:22:21Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [
+   "Cost Optimization",
+   "Design"
+  ],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "021a428e-0c4a-4d63-b301-a084078e491f",
+  "slug": "terraform-provider-kubernetes",
+  "title": "➕ ☁️ Terraform Provider: Kubernetes",
+  "content": "<p>The Kubernetes provider for Terraform allows users to interact with and manage resources within a Kubernetes cluster using Terraform's infrastructure as a code approach. This allows users to use Terraform's declarative syntax to create, update, and manage Kubernetes resources such as pods, services, and deployments. Kubernetes is an open-source container orchestration system that automates containerized applications' deployment, scaling, and management. It provides a platform-agnostic way to manage containerized workloads and services, making it easier to deploy and scale applications in various environments.\r<br>\r<br>About Terraform Kubernetes -> https://registry.terraform.io/providers/hashicorp/kubernetes/latest/docs \r<br>\r<br>About Kubernetes -> https://github.com/kubernetes/community/tree/master/icons </p>",
+  "status": "done",
+  "votes": 22,
+  "createdAt": "2022-04-11T07:28:36Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [
+   "Design",
+   "Integration"
+  ],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "9b3b34d9-b3a9-425e-9c1a-51f87ac1e403",
+  "slug": "terraform-provider-oracle-oci-cloud",
+  "title": "Terraform Provider: Oracle OCI Cloud",
+  "content": "<p>Icons for OCI </p>",
+  "status": "done",
+  "votes": 21,
+  "createdAt": "2022-01-03T10:09:25Z",
+  "author": {
+   "name": "Community member",
+   "staff": false
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": [
+   {
+    "id": "cc76ee74-1790-4862-be6c-f08e56d6a008",
+    "parent": null,
+    "body": "<p>Extremely important to get OCI</p>",
+    "createdAt": "2022-02-02T18:37:30Z",
+    "author": {
+     "name": "Community member",
+     "staff": false
+    }
+   },
+   {
+    "id": "1360ed06-2aac-4351-8242-66bcc0830697",
+    "parent": null,
+    "body": "<p>This is very needed. Major Priority </p>",
+    "createdAt": "2022-06-28T00:53:00Z",
+    "author": {
+     "name": "Community member",
+     "staff": false
+    }
+   },
+   {
+    "id": "239ca174-76d4-4618-9554-99d059dce30d",
+    "parent": null,
+    "body": "<p>With multicloud environments adoption OCI is needed too apart of the others principal Cloud providers as well.</p>",
+    "createdAt": "2022-09-23T18:57:54Z",
+    "author": {
+     "name": "Community member",
+     "staff": false
+    }
+   },
+   {
+    "id": "e14da896-f639-46f9-8178-7910d0214640",
+    "parent": null,
+    "body": "<p>OCi is out :) https://www.brainboard.co/features/oci-oracle-cloud-infrastructure</p>",
+    "createdAt": "2022-10-27T13:29:06Z",
+    "author": {
+     "name": "Stephane",
+     "staff": true
+    }
+   },
+   {
+    "id": "3f9fe372-7062-4eeb-884d-aa07500f1db1",
+    "parent": "e14da896-f639-46f9-8178-7910d0214640",
+    "body": "<p>@Stephane Boghossian  Yay!! You guys Rock! </p>",
+    "createdAt": "2022-10-27T18:55:58Z",
+    "author": {
+     "name": "Community member",
+     "staff": false
+    }
+   }
+  ]
+ },
+ {
+  "id": "37f4811d-4e5e-44e8-8b06-2efd6e7223de",
+  "slug": "terraform-provider-openstack",
+  "title": "➕ ☁️ Terraform Provider: OpenStack",
+  "content": "<p>The Terraform OpenStack provider is a plugin for the Terraform infrastructure as code tool that allows users to manage their infrastructure on OpenStack, an open-source platform for building and managing cloud environments. It provides a set of Terraform resources that map to OpenStack services and objects, such as servers, networks, and volumes. With the OpenStack provider, users can write Terraform configurations that define their infrastructure and then use Terraform to create, update, and delete those resources on OpenStack.\r<br>\r<br>The provider supports all OpenStack services that have a corresponding Terraform resource. This includes Compute (Nova), Identity (Keystone), Networking (Neutron), Object Storage (Swift), Block Storage (Cinder), Load Balancer (Octavia), DNS (Designate), and others.\r<br>\r<br>This provider allows users to leverage the power of Terraform and its state management, provisioning and orchestration capabilities while using OpenStack as their cloud provider. It also allows to use other Terraform providers to manage other parts of the infrastructure, like DNS, load balancer, etc.</p>",
+  "status": "open",
+  "votes": 20,
+  "createdAt": "2022-10-24T09:29:13Z",
+  "author": {
+   "name": "Community member",
+   "staff": false
+  },
+  "tags": [
+   "Design",
+   "Integration"
+  ],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "97256286-e113-4971-9487-1eb6e703af41",
+  "slug": "secret-management",
+  "title": "🔐 🗄️ Secret management",
+  "content": "<p>Secret management is the process of securely storing, managing, and controlling access to sensitive information, such as passwords, API keys, and cryptographic keys. This information is often referred to as \"secrets\" and is critical to the operation of many applications and services.\r<br>\r<br>Managing and using secrets can help cloud architects increase velocity in several ways:\r<br>\r<br>Automation: By securely storing secrets and providing access to them through automated processes, cloud architects can automate the deployment and scaling of applications and services.\r<br>\r<br>Speed: By automating the process of managing secrets, cloud architects can reduce the time and effort required to manage and rotate secrets, allowing them to focus on other tasks.\r<br>\r<br>Security: By using secrets management, cloud architects can ensure that sensitive information is securely stored and that access to it is tightly controlled. This can reduce the risk of security breaches and data loss.\r<br>\r<br>Consistency: By using a centralized secret management system, cloud architects can ensure that secrets are managed consistently across different environments, reducing the risk of errors and inconsistencies.\r<br>\r<br>Compliance: By using a secret management system, cloud architects can ensure that they are compliant with regulatory requirements such as GDPR and HIPAA.\r<br>\r<br>Overall, managing and using secrets can help cloud architects increase velocity by automating the deployment and scaling of applications and services, reducing time and effort, improving security, and ensuring compliance.</p>",
+  "status": "done",
+  "votes": 19,
+  "createdAt": "2021-11-29T15:11:11Z",
+  "author": {
+   "name": "Chafik",
+   "staff": true
+  },
+  "tags": [
+   "Security"
+  ],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "dc5784a9-0625-4f3c-b8b1-6ca0fb74beda",
+  "slug": "mfa-login",
+  "title": "🥸 MFA Login",
+  "content": "<p>Support for TOTP-based MFA logins\r<br>\r<br>MFA (Multi-Factor Authentication) Login is a security feature that requires a user to provide more than one form of authentication to access an account or system. This is in contrast to a traditional single-factor authentication, which only requires a user to provide a single form of authentication, such as a password.\r<br>\r<br>MFA Login typically uses two or more of the following authentication factors:\r<br>\r<br>Something you know: This can include a password, PIN, or security question.\r<br>\r<br>Something you have: This can include a physical token, such as a security key or a smartphone, or a soft token, such as an app on a smartphone or a text message.\r<br>\r<br>Something you are: This can include a biometric factor, such as a fingerprint, facial recognition, or voice recognition.\r<br>\r<br>By requiring multiple forms of authentication, MFA Login provides an additional layer of security and helps to protect against unauthorized access to an account or system. This can be particularly useful for protecting sensitive information, such as financial data or personal information.\r<br>\r<br>MFA Login is commonly used in various services such as cloud services, email, social media and other platforms where security is a concern. It's important to note that not all MFA methods are created equal and some methods are more secure than others. It's also important to keep the devices and methods used for MFA updated and secure.</p>",
+  "status": "done",
+  "votes": 19,
+  "createdAt": "2022-01-18T03:49:02Z",
+  "author": {
+   "name": "Community member",
+   "staff": false
+  },
+  "tags": [
+   "Manage",
+   "Security"
+  ],
+  "mergedTo": null,
+  "comments": [
+   {
+    "id": "5cdfc1a3-23f3-4922-9c43-bb0826ad02ba",
+    "parent": null,
+    "body": "<p>Very interesting feature.</p>",
+    "createdAt": "2022-01-18T16:32:24Z",
+    "author": {
+     "name": "Chafik",
+     "staff": true
+    }
+   }
+  ]
+ },
+ {
+  "id": "c8cef94f-f30d-464c-9f8a-711aadb0ba06",
+  "slug": "import-tfvars",
+  "title": "🔗 📂 Import tfvars",
+  "content": "<p>A tfvars file (Terraform variables file) is a file used to define variables for a Terraform configuration. These variables are used to parameterize the Terraform configuration, allowing you to reuse the same configuration for different environments or use cases.\r<br>\r<br>The tfvars file is a plain text file that typically uses the .tfvars file extension, and it contains key-value pairs that define the variable name and its corresponding value. For example, if you have a variable called region that you want to set to us-west-2, you would create a tfvars file that contains the following:\r<br>\r<br>region = \"us-west-2\"\r<br>You can also define variables in the Terraform configuration file itself, but using a separate tfvars file allows you to keep the configuration file more organized and to easily change variables without modifying the configuration file.\r<br>\r<br>You can use a tfvars file by passing it as an argument when you run Terraform commands. For example, to run terraform apply and use the variables defined in a myvars.tfvars file, you would run the following command:\r<br>\r<br>terraform apply -var-file=\"myvars.tfvars\"\r<br>It's important to note that Terraform also allows you to use environment variables, CLI flags and other means to pass variables and the use of tfvars file is just one of the many ways to pass variables to Terraform.</p>",
+  "status": "done",
+  "votes": 19,
+  "createdAt": "2022-01-11T14:41:14Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [
+   "Import"
+  ],
+  "mergedTo": null,
+  "comments": [
+   {
+    "id": "a56f5c83-9d79-4b9d-ba51-d5c7c396e0c0",
+    "parent": null,
+    "body": "<p>The feature is available via API: https://api-docs.brainboard.co/#tag/Variables/paths/~1variables~1import~1%7BarchitectureUUID%7D/post<br>It will be added to the app in a second iteration.</p>",
+    "createdAt": "2024-04-22T17:47:17Z",
+    "author": {
+     "name": "Jeremy",
+     "staff": true
+    }
+   }
+  ]
+ },
+ {
+  "id": "182dc9a1-9e79-486f-b171-927ab699119d",
+  "slug": "terraform-provider-azure-active-directory",
+  "title": "➕ ☁️ Terraform provider: Azure active directory",
+  "content": "<p>Terraform provider: Azure Active Directory (AAD) is a plugin for the Terraform infrastructure as a code tool that allows users to manage Azure Active Directory resources within Terraform. This provider enables users to create, update, and delete AAD resources directly from Terraform configuration files, such as applications, service principals, and users.\r<br>\r<br>In the future, Brainboard could potentially natively integrate the Terraform provider, Azure Active Directory, to enable its users to manage Azure Active Directory resources within the Brainboard platform directly. This would allow for a seamless experience for users who are already using Brainboard to manage their Azure resources and would like to manage their AAD resources with the same tool.\r<br>\r<br>Azure Active Directory is Microsoft's identity and access management service. Here are the top three capabilities of Azure Active Directory:\r<br>\r<br>Single Sign-On (SSO) - AAD allows users to sign in to multiple applications and services with a single set of credentials, simplifying the login process and reducing the number of usernames and passwords users must remember.\r<br>\r<br>Multi-Factor Authentication (MFA) - AAD provides a built-in MFA service that can be easily enabled for any application or service integrated with AAD, providing an additional layer of security to protect against unauthorized access.\r<br>\r<br>Identity and Access Management (IAM) - AAD provides a comprehensive set of tools for managing access to resources, including role-based access control, group management, and conditional access policies. This allows organizations to quickly and effectively manage their resources and ensure that only authorized users can access sensitive data.</p>",
+  "status": "done",
+  "votes": 18,
+  "createdAt": "2022-08-02T13:21:54Z",
+  "author": {
+   "name": "Chafik",
+   "staff": true
+  },
+  "tags": [
+   "Design",
+   "Integration"
+  ],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "48502253-91d0-4880-b2bb-40b61d5c521c",
+  "slug": "comment-within-the-design-tab",
+  "title": "💬 Comment within the design tab",
+  "content": "<p>Brainboard offers a feature where users can add comments to the design tab of the cloud architecture, allowing them to collaborate and share feedback on the solution. This feature allows users to add notes or comments to specific parts of the design, making it easy to communicate and coordinate with other team members.\r<br>\r<br>For example, users can add comments to a specific resource in the architecture, such as a load balancer, to discuss its configuration or to suggest changes. Comments can be added to any element of the design, such as a security group or a network segment. Users can also reply to existing comments or to receive notifications when new comments are added.\r<br>\r<br>This feature can help teams to collaborate effectively and to ensure that the solution meets the requirements of all stakeholders. It allows for real-time feedback and discussion, improving the quality and accuracy of the final design.</p>",
+  "status": "open",
+  "votes": 18,
+  "createdAt": "2021-11-08T15:06:26Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [
+   "Design",
+   "Manage"
+  ],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "883f0723-71aa-4518-a2ae-928fed20e8c8",
+  "slug": "import-from-terraform-files-coming-soon",
+  "title": "Import from Terraform files (coming soon 🎄 🎁)",
+  "content": "<p>Our CTO Jeremy is working hard to ship the feature you are all waiting for: Import Terraform code and visualize your infrastructure diagram.\r<br>\r<br>For more information, check this dedicated page on our website:\r<br>https://www.brainboard.co/solution/import-terraform-teaser </p>",
+  "status": "done",
+  "votes": 18,
+  "createdAt": "2021-11-08T14:30:13Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [
+   "Deploy",
+   "Design",
+   "Import",
+   "Manage"
+  ],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "3852cf99-db47-4569-a9d5-16cfb08ec660",
+  "slug": "offline-desktop-version",
+  "title": "🖥️ Offline / Desktop version",
+  "content": "<p>A feature request for the ability to work offline, without an Internet connection, would allow users to access and use the application or software even when there is no internet connection available. This could include the ability to create, edit, and save files, access previously downloaded content, and perform other tasks that do not require an internet connection. This feature would be particularly useful for individuals who frequently work in areas with limited or unreliable internet access, such as on airplanes, trains, or in remote locations.</p>",
+  "status": "open",
+  "votes": 17,
+  "createdAt": "2022-01-31T16:11:18Z",
+  "author": {
+   "name": "Jeremy",
+   "staff": true
+  },
+  "tags": [
+   "Manage",
+   "Pricing"
+  ],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "c530d145-e906-4451-9d79-2f09e8d5739e",
+  "slug": "terraform-provider-digital-ocean",
+  "title": "➕ ☁️ Terraform Provider: Digital Ocean",
+  "content": "<p>Terraform Provider: DigitalOcean is a plugin for the Terraform infrastructure as code tool that allows users to manage and provision resources on the DigitalOcean cloud platform. It allows users to create, modify, and delete resources such as virtual machines, load balancers, and storage volumes using Terraform's simple, declarative configuration language.\r<br>\r<br>Top 4 features of DigitalOcean versus other cloud providers are:\r<br>\r<br>Ease of use: DigitalOcean has a simple and intuitive user interface which makes it easy for developers to quickly spin up and manage cloud resources.\r<br>\r<br>Pricing: DigitalOcean is known for its simple and transparent pricing, with a pay-as-you-go model that charges only for the resources you use.\r<br>\r<br>Community: DigitalOcean has a large community of developers who share tutorials, guides, and best practices for working with their platform.\r<br>\r<br>Features: DigitalOcean offers a wide range of features such as block storage, load balancers, and Kubernetes clusters, making it a versatile option for different use cases.</p>",
+  "status": "open",
+  "votes": 16,
+  "createdAt": "2021-11-08T15:05:24Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [
+   "Design",
+   "Integration"
+  ],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "074bff3e-83a7-4625-a878-537b190b73bd",
+  "slug": "improved-security-cloud-provider-connections-rbac",
+  "title": "🔐 Improved Security (Cloud Provider connections + RBAC)",
+  "content": "<p>Improve the Brainboard and Cloud providers integrations with the latest and validated protocols to centralize your cloud infrastructures securely.</p>",
+  "status": "done",
+  "votes": 16,
+  "createdAt": "2023-03-20T18:28:51Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "0bfa4acc-cbce-4eab-a92e-1fee2f11b441",
+  "slug": "iac-bicep-support",
+  "title": "IaC: Bicep support",
+  "content": "<p>We are using Azure Bicep to model our infrastructure.\r<br>We would like to use Bicep instead of Terraform</p>",
+  "status": "open",
+  "votes": 16,
+  "createdAt": "2023-03-31T08:33:21Z",
+  "author": {
+   "name": "Community member",
+   "staff": false
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": [
+   {
+    "id": "27509332-6537-410b-9b1a-00a68d89a9f2",
+    "parent": null,
+    "body": "<p>Please provide this feature. That majority of our environment is built with Bicep and teams are skilled in that area, so we cannot realistically switch to Terraform</p>",
+    "createdAt": "2024-09-11T11:40:16Z",
+    "author": {
+     "name": "Community member",
+     "staff": false
+    }
+   }
+  ]
+ },
+ {
+  "id": "4566b46c-29b0-4235-9950-84a869d7bf3c",
+  "slug": "export-architecture-to-png",
+  "title": "Export architecture to .png",
+  "content": "",
+  "status": "done",
+  "votes": 16,
+  "createdAt": "2021-11-08T15:11:40Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [
+   "Manage"
+  ],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "96acebc6-7c7f-47db-b6fd-42ea498fe588",
+  "slug": "import-in-existing-architecture",
+  "title": "Import in existing architecture",
+  "content": "",
+  "status": "planned",
+  "votes": 15,
+  "createdAt": "2024-04-19T12:09:46Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "55a0f70b-bb89-427c-a2ab-7a78973f1a57",
+  "slug": "design-assistant",
+  "title": "🤖 Design Assistant",
+  "content": "<p>From the request: Add recommendations based on Best Practices / Well Architected frameworks. This feature will provide recommendations and warnings to users while adding resources. These recommendations will cover best practices in various areas, such as networking, security, and cost optimization. This feature aims to assist users in making informed decisions and ensuring that their infrastructure is set up in the most efficient and secure way. It will guide in real-time while configuring the infrastructure, allowing users to make adjustments and improve their infrastructure. This feature can help users to avoid common mistakes, improve the performance and security of their infrastructure and save costs.</p>",
+  "status": "open",
+  "votes": 15,
+  "createdAt": "2022-10-20T09:11:44Z",
+  "author": {
+   "name": "Community member",
+   "staff": false
+  },
+  "tags": [
+   "Design",
+   "Onboarding"
+  ],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "7d5fcc89-2074-485f-970f-71b0fa0180c2",
+  "slug": "add-all-terraform-hashicorp-utilities",
+  "title": "➕ 🔥 Add all Terraform Hashicorp utilities",
+  "content": "<p>Here are the list of utilities: https://registry.terraform.io/browse/providers?category=utility&amp;tier=official</p>",
+  "status": "open",
+  "votes": 13,
+  "createdAt": "2021-11-25T09:59:16Z",
+  "author": {
+   "name": "Chafik",
+   "staff": true
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "014fc3b7-d893-45c4-9258-16ce7b0ce6de",
+  "slug": "unveiling-ibm-cloud-terraform-provider-integration",
+  "title": "➕☁️ Unveiling IBM Cloud Terraform Provider Integration",
+  "content": "<p>Enrich Your Cloud Management Journey\r<br>Transition from traditional methods to an intuitive, visual interface for managing IBM Cloud infrastructure using Terraform, backed by Brainboard's integration.\r<br>\r<br>Holistic Infrastructure Management\r<br>Delve into managing compute instances, networks, storage volumes and more on IBM Cloud with Terraform configurations, augmenting your control over cloud resources.\r<br>\r<br>Seamless Provisioning and Management\r<br>The integration facilitates easy provisioning and management, ensuring a smooth, visual experience for users familiar with IBM Cloud and Terraform.\r<br>\r<br>Access Advanced IBM Cloud Features\r<br>Unleash the potential of IBM Cloud's advanced features including virtual servers, storage, and databases, enhancing flexibility and improving the overall cloud management experience.</p>",
+  "status": "open",
+  "votes": 13,
+  "createdAt": "2022-04-19T09:22:06Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [
+   "Design",
+   "Integration"
+  ],
+  "mergedTo": null,
+  "comments": [
+   {
+    "id": "96c7da36-d759-4162-8bfa-8df1bb05c79c",
+    "parent": null,
+    "body": "<p>Would be great to have IBM Cloud included</p>",
+    "createdAt": "2023-05-16T11:05:22Z",
+    "author": {
+     "name": "Community member",
+     "staff": false
+    }
+   },
+   {
+    "id": "1ba0dc57-8bde-4de5-ad48-36c287fb9441",
+    "parent": null,
+    "body": "<p>This will be great</p>",
+    "createdAt": "2023-06-30T01:44:44Z",
+    "author": {
+     "name": "Community member",
+     "staff": false
+    }
+   },
+   {
+    "id": "180f061c-f514-4738-8b4f-ad96c7ff134b",
+    "parent": null,
+    "body": "<p>would be very helpful</p>",
+    "createdAt": "2023-11-09T10:28:32Z",
+    "author": {
+     "name": "Community member",
+     "staff": false
+    }
+   }
+  ]
+ },
+ {
+  "id": "18455229-bd13-4f04-8005-3da3893711d0",
+  "slug": "security-oci-and-terraform-security",
+  "title": "Security : OCI and Terraform Security",
+  "content": "<p>Since you generate Terraform code. Can you also provide security scan using TFSec or Checkov. Also OCI generation.\r<br>\r<br>You can keep this as a premium feature.\r<br>\r<br></p>",
+  "status": "open",
+  "votes": 12,
+  "createdAt": "2023-07-26T23:41:33Z",
+  "author": {
+   "name": "Community member",
+   "staff": false
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": [
+   {
+    "id": "c02eae50-b244-45f4-8e72-5d8b1ed3bd77",
+    "parent": null,
+    "body": "<p>It is already available in the CI/CD pipeline.</p>",
+    "createdAt": "2023-07-27T20:14:58Z",
+    "author": {
+     "name": "Chafik",
+     "staff": true
+    }
+   },
+   {
+    "id": "6b3463a8-1aa9-4afe-ab2f-20d184a21fbd",
+    "parent": null,
+    "body": "<p>Thanks Chafik</p>",
+    "createdAt": "2023-07-27T20:19:49Z",
+    "author": {
+     "name": "Community member",
+     "staff": false
+    }
+   }
+  ]
+ },
+ {
+  "id": "b8e7a896-13e3-4097-9bed-070189012337",
+  "slug": "import-from-cp-gcp-public-release",
+  "title": "Import from CP GCP (public release)",
+  "content": "<p>Terraform Reverse from Google Cloud Provider</p>",
+  "status": "open",
+  "votes": 12,
+  "createdAt": "2022-09-21T07:11:41Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "525ddd7d-b162-4490-8f98-ef3c0d3f443a",
+  "slug": "data-sources",
+  "title": "Data Sources",
+  "content": "<p>*As per Terraform definition:* Data sources allow Terraform to use information defined outside of Terraform, defined by another separate Terraform configuration, or modified by functions. \r<br>\r<br>They are heavily used in architecture to reference and/or get information about a resource already deployed. Data resources could be\r<br>\r<br>- a common resource shared between multiple architecture\r<br>- for security reason (read-only access)\r<br>- managed by another team\r<br>\r<br>⚠️ Note that each provider may offer data sources alongside its set of resource types.</p>",
+  "status": "done",
+  "votes": 12,
+  "createdAt": "2021-11-18T14:13:55Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [
+   "Design",
+   "Provider"
+  ],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "f99104cc-5985-43bb-bbec-44a2bccadb08",
+  "slug": "when-code-is-pushed-into-git-repo-autogenerate-diagram",
+  "title": "🔗 When code is pushed into git repo, autogenerate diagram",
+  "content": "<p>The feature you are describing is a tool that would automatically generate a diagram or visual representation of the code that is pushed into a Git repository. This could be done using a process called \"reverse engineering\" where the tool would analyze the code and create a diagram that shows the relationships and dependencies between different parts of the codebase. This feature could be implemented as an integration between the Git repository and a diagramming tool such as Brainboard.\r<br>\r<br>When a developer pushes code changes to the Git repository, the tool would automatically trigger the reverse engineering process and create a new version of the diagram that reflects the updated codebase. This feature would be useful for developers and team leaders to have a better understanding of the codebase and how it is structured, as well as to easily identify potential issues or areas that may need to be refactored.</p>",
+  "status": "done",
+  "votes": 10,
+  "createdAt": "2022-01-20T11:41:23Z",
+  "author": {
+   "name": "Chafik",
+   "staff": true
+  },
+  "tags": [
+   "Code",
+   "Design",
+   "Git",
+   "Import"
+  ],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "576c94d1-8d5f-4651-8601-e194ec3f0a3a",
+  "slug": "tflint",
+  "title": "tflint",
+  "content": "<p>Add tflint as a plugin to use in the pipeline</p>",
+  "status": "done",
+  "votes": 10,
+  "createdAt": "2024-04-05T17:47:31Z",
+  "author": {
+   "name": "Community member",
+   "staff": false
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": [
+   {
+    "id": "cae5f556-700f-41c2-aa16-354cedf72e27",
+    "parent": null,
+    "body": "<p>The tflint is applied on the fly when the code is generated, that's you don't need it.</p>",
+    "createdAt": "2024-04-05T18:58:53Z",
+    "author": {
+     "name": "Chafik",
+     "staff": true
+    }
+   }
+  ]
+ },
+ {
+  "id": "41e3ed0e-fb4d-462d-8a21-e06cd002b031",
+  "slug": "terraform-provider-hetzner-cloud",
+  "title": "➕ ☁️ Terraform Provider: Hetzner cloud",
+  "content": "<p>Terraform Provider: Hetzner Cloud is a plugin for the Terraform infrastructure as code tool that allows users to manage and provision resources on the Hetzner Cloud platform. It allows users to create, modify, and delete resources such as servers, networks, and storage volumes using Terraform's simple, declarative configuration language.\r<br>\r<br>Top 4 features of Hetzner Cloud versus other cloud providers are:\r<br>\r<br>Price: Hetzner Cloud is generally considered to be more cost-effective than other cloud providers.\r<br>\r<br>Location: Hetzner Cloud has data centers located in Europe, making it a good option for users with data sovereignty requirements.\r<br>\r<br>Hardware: Hetzner Cloud offers dedicated servers with a wide range of performance options, allowing users to choose the level of resources they need.\r<br>\r<br>API: Hetzner Cloud has a comprehensive API that allows users to automate many tasks, such as creating and managing servers.</p>",
+  "status": "open",
+  "votes": 10,
+  "createdAt": "2022-01-26T09:57:46Z",
+  "author": {
+   "name": "Community member",
+   "staff": false
+  },
+  "tags": [
+   "Design",
+   "Integration"
+  ],
+  "mergedTo": null,
+  "comments": [
+   {
+    "id": "43d124a0-29af-45a3-97b5-740472c8411f",
+    "parent": null,
+    "body": "<p>Is there any news on this?</p>",
+    "createdAt": "2023-06-07T09:13:03Z",
+    "author": {
+     "name": "Community member",
+     "staff": false
+    }
+   }
+  ]
+ },
+ {
+  "id": "e217eb83-9fab-4383-a721-7384cfa1a0ca",
+  "slug": "pricing-personal-use-1-2-team-members",
+  "title": "Pricing : Personal use (1-2 team members)",
+  "content": "<p>Can there be a pricing for personal use (1-2 team members) with all features. This will be helpful for startups ((1-5 team members) and students.\r<br>\r<br>$10-12/month per year or $99 a year per use.</p>",
+  "status": "done",
+  "votes": 9,
+  "createdAt": "2023-07-26T23:29:49Z",
+  "author": {
+   "name": "Community member",
+   "staff": false
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "e3110120-ad00-4bd5-a695-ab410476e959",
+  "slug": "embed-your-infrastructure-onto-notion",
+  "title": "➕ Embed your Infrastructure onto Notion",
+  "content": "<p>Embedding infrastructure onto Notion allows users to organize and manage their infrastructure in a centralized location, which can help accelerate development. By embedding infrastructure details into Notion, users can have a clear and comprehensive view of their entire infrastructure, including resources, dependencies, and configurations, all in one place.\r<br>\r<br>This helps users quickly understand the relationships between different resources and identify potential issues or dependencies. It also allows users to quickly locate and access the information they need, reducing the time and effort required to manage their infrastructure.\r<br>\r<br>Additionally, embedding infrastructure onto Notion allows users to collaborate more effectively with their teams. Team members can access and update infrastructure details in real-time and efficiently communicate and share information about their infrastructure. This can lead to faster development as team members can quickly identify and resolve issues and make changes to the infrastructure more efficiently.\r<br>\r<br>Moreover, having the infrastructure embedded in Notion allows for easy versioning and tracking changes; this means users can easily roll back to the previous version of their infrastructure. This can be beneficial for troubleshooting, compliance, and security audits.\r<br>\r<br>Overall, embedding infrastructure onto Notion can help users to accelerate development by providing a centralized location for managing and understanding infrastructure, improving collaboration, and streamlining the process of making infrastructure changes.</p>",
+  "status": "open",
+  "votes": 9,
+  "createdAt": "2021-11-28T10:58:00Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [
+   "Export",
+   "Integration"
+  ],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "12ba4288-f2d1-48ac-b5e1-dd438535ff70",
+  "slug": "state-file-in-gcp-storage",
+  "title": "State file in GCP Storage",
+  "content": "<p>Allow users to store their state files in GCP storage buckets. </p>",
+  "status": "done",
+  "votes": 9,
+  "createdAt": "2023-06-14T13:41:33Z",
+  "author": {
+   "name": "Community member",
+   "staff": false
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": [
+   {
+    "id": "bf8c21f1-ea2f-452c-8937-0bcec1acd923",
+    "parent": null,
+    "body": "<p>State file in GCP Storage has been shipped @Cole Reynolds  @Nicolas  </p>",
+    "createdAt": "2023-10-31T10:55:05Z",
+    "author": {
+     "name": "Stephane",
+     "staff": true
+    }
+   }
+  ]
+ },
+ {
+  "id": "5b99b31b-99ff-40a0-b1ff-ccf967f4ece0",
+  "slug": "add-name-tags-automatically-from-design",
+  "title": "Add name tags automatically from design",
+  "content": "Using AWS 5.16.2 to deploy to AWS cloud.\r\n\r\nThe resource names are not added as tags to the terraform code object automatically. This results in objects being created with an alias name of just \"-\" and makes wandering through the AWS console more difficult. Please automatically add the \"resource name\" from the design as a Name = \"<resource_name>\" tag to each nameable object.",
+  "status": "planned",
+  "votes": 9,
+  "createdAt": "2023-10-20T08:00:56Z",
+  "author": {
+   "name": "Community member",
+   "staff": false
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": [
+   {
+    "id": "3d58734c-f945-4233-982d-8a553eda0a41",
+    "parent": null,
+    "body": "<p>To clarify the screenshots attached, \"public-subnet-1\" is the only one with a Name tag specified to show that it really all that is needed to make it show up in AWS.<br></p>",
+    "createdAt": "2023-10-20T08:10:04Z",
+    "author": {
+     "name": "Community member",
+     "staff": false
+    }
+   },
+   {
+    "id": "0920857c-a56b-4051-a94a-0abcc2c40336",
+    "parent": null,
+    "body": "<p>This is an excellent suggestion, Matt.</p>",
+    "createdAt": "2023-10-20T13:47:19Z",
+    "author": {
+     "name": "Chafik",
+     "staff": true
+    }
+   },
+   {
+    "id": "9733a255-5ab6-4ee2-9432-f1b7882b1934",
+    "parent": null,
+    "body": "<p>Yes, agreed</p>",
+    "createdAt": "2024-01-05T04:14:15Z",
+    "author": {
+     "name": "Community member",
+     "staff": false
+    }
+   }
+  ]
+ },
+ {
+  "id": "d6bf457d-c47f-418d-9574-4afdfef3499b",
+  "slug": "share-within-your-organization",
+  "title": "Share within your organization",
+  "content": "<p>You can copy / past the URL to share within your organization</p>",
+  "status": "done",
+  "votes": 8,
+  "createdAt": "2021-11-08T15:01:28Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [
+   "Manage"
+  ],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "3cf59f8e-4cc2-4c2f-9819-1acf35443edb",
+  "slug": "upload-custom-file",
+  "title": "🆙 Upload custom file",
+  "content": "<p>The user is requesting to upload two files to Brainboard. The first file is a shell script the user uses for user-data/cloud-init. The user-data/cloud-init is a script that runs when an EC2 instance launches, and it is used to customize the instance. The second file is a JSON policy file. JSON (JavaScript Object Notation) is a lightweight data-interchange format that is easy for humans to read and write and easy for machines to parse and generate. JSON is often used for configuration files, and in this case, it is used for a policy file.\r<br>\r<br>In summary, the user wants to upload a script and a policy file to Brainboard to use them to customize their cloud instances and define their policies.</p>",
+  "status": "done",
+  "votes": 8,
+  "createdAt": "2022-12-01T20:02:44Z",
+  "author": {
+   "name": "Jeremy",
+   "staff": true
+  },
+  "tags": [
+   "Customization",
+   "Import"
+  ],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "a866744b-24e8-432f-94a4-bf829272cc26",
+  "slug": "helm-chart-post-deployment",
+  "title": "➕📊 🚀 Helm chart post deployment",
+  "content": "<p>Add a post-deployment workflow that run helm chart to install the applications on a provisioned Kubernetes cluster.\r<br>\r<br>Helm is a package manager for Kubernetes that allows you to manage, install and upgrade Kubernetes applications, called charts. Terraform is an infrastructure as code tool that allows you to provision and manage infrastructure across multiple cloud providers.\r<br>\r<br>Here are a few use cases where Helm and Terraform can be used together:\r<br>\r<br>Deploying Kubernetes clusters: Terraform can be used to provision and manage the underlying infrastructure for a Kubernetes cluster, such as creating virtual machines, load balancers, and storage resources. Helm can then be used to deploy and manage the Kubernetes resources, such as pods, services, and ingresses.\r<br>\r<br>Managing multiple environments: Terraform can be used to create and manage different environments, such as development, staging, and production, while Helm can be used to deploy the same chart to each environment with different configurations.\r<br>\r<br>Deploying and scaling microservices: Helm can be used to deploy and manage microservices on a Kubernetes cluster, while Terraform can be used to provision and manage the underlying infrastructure, such as load balancers, storage, and auto-scaling groups.\r<br>\r<br>Automating deployments: Terraform can be integrated with a CI/CD pipeline to automate the provisioning and management of infrastructure, while Helm can be used to automate the deployment and management of Kubernetes resources.\r<br>\r<br>Using modules: Terraform modules can be used to package and share infrastructure configurations, while Helm charts can be used to package and share Kubernetes configurations, allowing teams to work together more efficiently.\r<br>\r<br>It's important to note that Helm and Terraform are complementary technologies and can be used together to manage your infrastructure and applications in a more efficient and automated way. </p>",
+  "status": "done",
+  "votes": 8,
+  "createdAt": "2021-12-01T09:41:25Z",
+  "author": {
+   "name": "Chafik",
+   "staff": true
+  },
+  "tags": [
+   "Deploy",
+   "Integration"
+  ],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "c935b9ba-c5cf-4d20-bd4c-59778fe2f3d9",
+  "slug": "soc2-certified",
+  "title": "🔐 🏆 SOC2 certified",
+  "content": "<p>We're working very hard in having Brainboard, SOC2 compliant. \r<br>\r<br>SOC 2 (System and Organization Controls) is a type of audit and certification that assesses the internal controls of a service organization related to security, availability, processing integrity, confidentiality and privacy of a system. SOC 2 certification is an assurance that a service organization has the necessary controls in place to protect their customer's sensitive data.\r<br>\r<br>SOC 2 certification is issued by an independent auditing firm after an in-depth examination of a service organization's policies, procedures, and controls. The audit process typically includes a review of the service organization's information systems, infrastructure, and security practices, as well as interviews with key personnel.\r<br>\r<br>Being SOC 2 certified means that the service organization has been independently audited and found to have the necessary controls in place to protect sensitive data and meet the requirements set forth in the SOC 2 standard. This can be an important factor for businesses that handle sensitive data, such as financial institutions, healthcare providers, and other organizations that are subject to regulatory compliance requirements.\r<br>\r<br>SOC 2 certification can also be beneficial for organizations that want to demonstrate to their customers and partners that they take data security and privacy seriously, and have the necessary controls in place to protect sensitive data.</p>",
+  "status": "done",
+  "votes": 8,
+  "createdAt": "2022-01-11T14:43:21Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "8b9e8b2b-1baf-4c7d-8ac6-c105ffacfa9f",
+  "slug": "terraform-provider-ovh",
+  "title": "➕ ☁️ Terraform Provider: OVH",
+  "content": "<p>Terraform Provider: OVH is a plugin for the Terraform infrastructure as code tool that allows users to manage and provision resources on the OVHcloud platform. It allows users to create, modify, and delete resources such as virtual machines, load balancers, and storage volumes using Terraform's simple, declarative configuration language.\r<br>\r<br>Top 4 features of OVH versus other cloud providers are:\r<br>\r<br>Cost-effective: OVH offers competitive pricing and cost-effective solutions for a wide range of hosting services.\r<br>\r<br>Global coverage: OVH has data centers located in Europe, North America, and Asia, making it a good option for users with a global user base.\r<br>\r<br>High availability: OVH offers high-availability solutions that guarantee the availability of your infrastructure, with options such as automatic failover, load balancing, and backup solutions.\r<br>\r<br>Customizable: OVH allows users to customize their infrastructure to their specific needs, with options such as dedicated servers, private networks, and storage solutions.</p>",
+  "status": "open",
+  "votes": 8,
+  "createdAt": "2021-11-08T15:04:03Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [
+   "Design",
+   "Integration"
+  ],
+  "mergedTo": null,
+  "comments": [
+   {
+    "id": "a036d655-d9ef-4018-8a1e-c42d19301c20",
+    "parent": null,
+    "body": "<p>Any chance to have OVH working with brainboard ?</p>",
+    "createdAt": "2023-08-25T15:23:35Z",
+    "author": {
+     "name": "Community member",
+     "staff": false
+    }
+   },
+   {
+    "id": "0a32c85f-2179-489a-a6e2-4c1432eb6d11",
+    "parent": null,
+    "body": "<p>Very much needed !!<br></p>",
+    "createdAt": "2024-02-22T15:30:06Z",
+    "author": {
+     "name": "Community member",
+     "staff": false
+    }
+   }
+  ]
+ },
+ {
+  "id": "8bee2278-32e5-4f20-8859-98264228a1d4",
+  "slug": "advanced-cicd-workflows",
+  "title": "Advanced CICD Workflows",
+  "content": "<p>more info coming very soon</p>",
+  "status": "done",
+  "votes": 8,
+  "createdAt": "2022-06-17T14:07:14Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": [
+   {
+    "id": "0fa67967-0082-4e9b-b671-209504681db8",
+    "parent": null,
+    "body": "<p>looks cool<br></p>",
+    "createdAt": "2022-11-19T18:25:37Z",
+    "author": {
+     "name": "Community member",
+     "staff": false
+    }
+   },
+   {
+    "id": "5ed5797e-6b06-4207-9a79-a22e7939fddd",
+    "parent": null,
+    "body": "<p>Hi, I am interested in whatever you are working. Let us see some updates.</p>",
+    "createdAt": "2023-05-04T09:39:48Z",
+    "author": {
+     "name": "Community member",
+     "staff": false
+    }
+   }
+  ]
+ },
+ {
+  "id": "91f52fa9-756f-42d5-b1d4-c48484ab8760",
+  "slug": "support-terraform-private-registry",
+  "title": "Support Terraform private registry",
+  "content": "<p>Allow users to import from their modules from any private registry</p>",
+  "status": "done",
+  "votes": 8,
+  "createdAt": "2022-01-20T11:37:59Z",
+  "author": {
+   "name": "Chafik",
+   "staff": true
+  },
+  "tags": [
+   "Design",
+   "Integration",
+   "Modules"
+  ],
+  "mergedTo": null,
+  "comments": [
+   {
+    "id": "7e72cd66-af26-4447-a47f-75c9ea675d3f",
+    "parent": null,
+    "body": "<p>+1 a lot of our modules reside in a private Terraform library.</p>",
+    "createdAt": "2022-10-29T13:50:27Z",
+    "author": {
+     "name": "Community member",
+     "staff": false
+    }
+   }
+  ]
+ },
+ {
+  "id": "bd35b11f-78a3-4f90-b844-933aa8faff52",
+  "slug": "import-from-your-cloud-provider",
+  "title": "Import from your Cloud provider",
+  "content": "<p>Turning existing Cloud environments into Terraform!</p>",
+  "status": "done",
+  "votes": 8,
+  "createdAt": "2021-11-08T15:07:54Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [
+   "Deploy",
+   "Design",
+   "Manage"
+  ],
+  "mergedTo": null,
+  "comments": [
+   {
+    "id": "26ddea1e-3800-44b7-8b2b-04a2bdc74ce7",
+    "parent": null,
+    "body": "<p>Can you elaborate? is it about importing from an AWS or GCP account for example?</p>",
+    "createdAt": "2021-12-29T19:50:54Z",
+    "author": {
+     "name": "Community member",
+     "staff": false
+    }
+   },
+   {
+    "id": "16328fea-4b61-4ac1-a308-0c406aca219d",
+    "parent": "26ddea1e-3800-44b7-8b2b-04a2bdc74ce7",
+    "body": "<p>@Jerome Guionnet Indeed, users want to have a diagram generated based on the current production, mostly for those who do not use Terraform yet. This feature is planned for the end of January 2022. Let us know if you need more details. Meanwhile, importing .tf files is available since the 25th of December 2021. </p>",
+    "createdAt": "2021-12-30T06:50:14Z",
+    "author": {
+     "name": "Stephane",
+     "staff": true
+    }
+   }
+  ]
+ },
+ {
+  "id": "655da0db-10a4-45f9-857c-612cb0825de9",
+  "slug": "design-code-alpha",
+  "title": "👩‍💻 Design <> Code (alpha)",
+  "content": "",
+  "status": "done",
+  "votes": 7,
+  "createdAt": "2023-07-31T13:41:31Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "443dd5e0-9e3a-46ec-b849-992680679e7c",
+  "slug": "terraform-provider-open-shift",
+  "title": "➕ ☁️ Terraform Provider: Open Shift",
+  "content": "<p>Terraform Provider: OpenShift is a plugin for Terraform that allows users to provision and manage resources on an OpenShift cluster; OpenShift is a platform for container-based application development, deployment, and scaling. Using Terraform's simple, declarative configuration language, this provider enables users to create and manage OpenShift resources, such as projects, deployments, services, and more.\r<br>\r<br>When integrated into a solution like Brainboard, Terraform Provider: OpenShift can be a powerful tool for managing and automating the deployment and scaling of container-based applications on OpenShift. Brainboard can provide a user-friendly interface that simplifies the configuring and managing OpenShift resources, making it easy for users to provision and manage resources on OpenShift.\r<br>\r<br>Brainboard can also provide a visual representation of the infrastructure, making it easy for users to understand the relationships between different resources and identify any potential issues or dependencies. This can be very useful in a scenario where multiple teams work on different parts of the infrastructure, as they can quickly see how their work affects the rest of the infrastructure.\r<br>\r<br>Furthermore, Terraform Provider: OpenShift can also be helpful in Brainboard for automating the scaling of container-based applications on OpenShift. Users can easily configure scaling rules and policies and automatically scale their applications based on the load. This can help improve the application performance and availability and reduce the need for manual intervention.\r<br>\r<br>Overall, Terraform Provider: OpenShift integrated into Brainboard can provide a powerful and user-friendly solution for managing and automating the deployment and scaling of container-based applications on OpenShift. It allows for a seamless workflow and an intuitive visual representation of the infrastructure that can improve the applications' efficiency, security, and reliability.</p>",
+  "status": "open",
+  "votes": 7,
+  "createdAt": "2022-01-26T10:05:50Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [
+   "Design",
+   "Integration"
+  ],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "3cf9a3b0-3546-4ac7-bdb2-ee2df61231ee",
+  "slug": "threat-model-support",
+  "title": "🔐 Threat model support",
+  "content": "<p>Threat modeling identifies, analyzes, and prioritizes potential security threats to an organization's assets, such as data, systems, and networks. It is used to understand the potential impact of different threats and to identify and prioritize countermeasures to mitigate or prevent them.\r<br>\r<br>Brainboard is a threat modeling tool allowing cloud architects to map their cloud infrastructure and identify potential security threats visually. It supports different threat modeling methodologies and provides a collaborative platform for teams to work together on threat modeling.\r<br>\r<br>Bridgecrew's Checkov tool is a security-as-code tool that scans cloud infrastructure code and configuration files for security issues, identifying potential misconfigurations and policy violations.\r<br>\r<br>Integrating Brainboard and Bridgecrew's Checkov tool can provide a powerful solution for identifying security anomalies within cloud architecture design. By using Brainboard to identify and prioritize potential threats, cloud architects can use Checkov to scan their cloud infrastructure code and configuration files to identify potential misconfigurations and policy violations. Together, these tools can help organizations identify and address security issues early in the development process, which can help to reduce the risk of security breaches and data loss.\r<br>\r<br>Overall, the integration of Brainboard and Checkov can help cloud architects identify and address security issues early in the development process, improve security, and reduce the risk of breaches. It offers a comprehensive approach to threat modeling and can help organizations proactively identify and mitigate potential security threats.</p>",
+  "status": "open",
+  "votes": 7,
+  "createdAt": "2022-04-12T12:08:29Z",
+  "author": {
+   "name": "Community member",
+   "staff": false
+  },
+  "tags": [
+   "Deploy",
+   "Integration",
+   "Security"
+  ],
+  "mergedTo": null,
+  "comments": [
+   {
+    "id": "f47b3260-e1f8-4d0e-bcdc-1e5a366510da",
+    "parent": null,
+    "body": "<p>This is a great idea. There is a product called 'Iriusrisk' that does threat modeling for cloud. With Architecture and Terraform, barinboard can do threat model.</p>",
+    "createdAt": "2023-07-26T23:38:32Z",
+    "author": {
+     "name": "Community member",
+     "staff": false
+    }
+   }
+  ]
+ },
+ {
+  "id": "c09ce9b3-b355-49ee-b964-38af713d7718",
+  "slug": "pause-suspend-deployment",
+  "title": "⏸️ ▶️ Pause / Suspend Deployment",
+  "content": "<p>Terraform deployments can be paused or suspended through a continuous integration and continuous deployment (CI/CD) pipeline by using this technique:\r<br>\r<br>Using manual approval steps: By adding a manual approval step in the CI/CD pipeline, the deployment can be paused until someone manually approves the changes. This can be useful for critical changes that require manual review before being deployed.</p>",
+  "status": "done",
+  "votes": 7,
+  "createdAt": "2021-11-08T15:02:36Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [
+   "Deploy"
+  ],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "f68b1851-a3e7-4f01-bf6e-6804a3d915bb",
+  "slug": "sso",
+  "title": "SSO",
+  "content": "",
+  "status": "done",
+  "votes": 7,
+  "createdAt": "2022-01-11T14:43:11Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": [
+   {
+    "id": "c7fa6810-d012-40b0-98dc-939def60c79b",
+    "parent": null,
+    "body": "<p>Great</p>",
+    "createdAt": "2022-05-15T07:10:38Z",
+    "author": {
+     "name": "Community member",
+     "staff": false
+    }
+   }
+  ]
+ },
+ {
+  "id": "6eac012d-9109-467d-9cf2-61b2d28f0788",
+  "slug": "new-ui-ux-for-architecture-creation",
+  "title": "New UI/UX for architecture creation",
+  "content": "<p>The team is working to improve the architecture creation flow:\r<br>- Import from Git / files\r<br>- Import from Cloud providers\r<br>- Create from AI prompt\r<br>- Clone a template\r<br>- Start from scratch\r<br>\r<br>Our goal is to fix the known UX issues and use our latest design system.</p>",
+  "status": "open",
+  "votes": 7,
+  "createdAt": "2024-04-22T17:52:14Z",
+  "author": {
+   "name": "Jeremy",
+   "staff": true
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "948d6843-5569-443c-923c-9bf7b0d2aec9",
+  "slug": "create-dashboards",
+  "title": "Create Dashboards",
+  "content": "<p>Dashboards to track daily/weekly/monthly estimated and actual costs will help attract more customers.\r<br></p>",
+  "status": "open",
+  "votes": 7,
+  "createdAt": "2023-04-26T07:11:47Z",
+  "author": {
+   "name": "Community member",
+   "staff": false
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": [
+   {
+    "id": "c16b809d-79d8-48f0-97a2-a8fb29b5aa7c",
+    "parent": null,
+    "body": "<p>Thanks for the idea, Baswaraju! Creating dashboards to track estimated and actual costs would be a great addition to our product. It would make it easier for our customers to keep track of their expenses and help them make informed decisions. We will definitely consider adding this feature in the future.</p>",
+    "createdAt": "2023-04-28T14:42:14Z",
+    "author": {
+     "name": "Stephane",
+     "staff": true
+    }
+   }
+  ]
+ },
+ {
+  "id": "3b978762-fc6a-4845-a726-b4bafbd87778",
+  "slug": "add-co2-footprint",
+  "title": "💧 Add CO2 footprint",
+  "content": "<p>Having a live CO2 footprint on cloud infrastructure can help reduce cost excess, environmental damages, and protect the brand image in several ways:\r<br>\r<br>Cost savings: By monitoring and measuring the CO2 footprint of your cloud infrastructure, you can identify areas where you are over-provisioning resources and make adjustments to reduce costs.\r<br>\r<br>Environmentally friendly: By monitoring and reducing the CO2 footprint of your cloud infrastructure, you can reduce your environmental impact and lower your business's carbon footprint.\r<br>\r<br>Brand protection: Having a live CO2 footprint on your cloud infrastructure can demonstrate to customers, stakeholders, and regulators that you are taking steps to be environmentally responsible, which can help protect your brand reputation.\r<br>\r<br>Compliance: Having a live CO2 footprint can help organizations ensure compliance with regulations and standards related to environmental impacts, such as the EU's Non-Financial Reporting Directive.\r<br>\r<br>Better decision-making: By having the metrics of CO2 footprint, the organization can make data-driven decisions on optimizing their infrastructure and reducing their environmental impact.\r<br>\r<br>Overall, having a live CO2 footprint on cloud infrastructure can help organizations to better understand and manage the environmental impact of their cloud operations while also helping to reduce costs and protect their brand.</p>",
+  "status": "open",
+  "votes": 7,
+  "createdAt": "2021-12-07T15:13:33Z",
+  "author": {
+   "name": "Chafik",
+   "staff": true
+  },
+  "tags": [
+   "Deploy",
+   "Integration",
+   "Manage"
+  ],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "0730b4bd-50f4-4e88-b8e0-d213f7b6d69a",
+  "slug": "terraform-modules",
+  "title": "Terraform Modules",
+  "content": "<p>We've seen some of you needing to use Modules in your infrastructures. With this feature, you are able to reuse any modules you find online / you create yourselves as a brick of reused codes directly from the Design brick of Brainboard. We made it easy to import, drag &amp; drop and edit your modules directly on your dashboard. Let us know what you think 😇</p>",
+  "status": "done",
+  "votes": 7,
+  "createdAt": "2021-11-08T14:30:13Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [
+   "Deploy",
+   "Design"
+  ],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "3c0a4824-9e13-4c1f-8ab9-7d393dda7b96",
+  "slug": "add-tls-provider",
+  "title": "➕ 🔐 Add TLS provider",
+  "content": "<p>TLS (Transport Layer Security) provider is a software component that provides cryptographic protocols for secure communication over the internet. It is responsible for establishing secure connections between two parties, typically a client and a server, by authenticating the identity of the parties and encrypting the data exchanged between them.\r<br>\r<br>A TLS provider typically implements the TLS protocol, which is an industry standard for secure communication. It provides the necessary functions for a software application to establish a secure connection, including the ability to generate keys, perform digital signing and encryption, and handle certificate validation.\r<br>\r<br>TLS providers are used in a wide range of applications and services, including web browsers, email clients, instant messaging apps, and online banking systems. They ensure that sensitive information, such as login credentials, credit card numbers, and personal information, is protected from unauthorized access or tampering while in transit.\r<br>\r<br>There are a few different implementations of TLS provider such as OpenSSL, SChannel (Windows), Secure Transport (macOS and iOS) and Schannel (Windows). These providers have their own implementation of the protocol and have their own strengths and weaknesses. The choice of provider can depend on the specific requirements of the application or service, such as compatibility with other systems, performance, and security features.\r<br>\r<br>Here is the page of the provider: https://registry.terraform.io/providers/hashicorp/tls/latest</p>",
+  "status": "open",
+  "votes": 7,
+  "createdAt": "2021-11-25T09:56:41Z",
+  "author": {
+   "name": "Chafik",
+   "staff": true
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": [
+   {
+    "id": "334ccd3d-cb9a-428e-becc-26eae3fa3524",
+    "parent": null,
+    "body": "<p>I see this is over a year ago, has this been baked in yet? </p>",
+    "createdAt": "2023-06-28T16:24:44Z",
+    "author": {
+     "name": "Community member",
+     "staff": false
+    }
+   }
+  ]
+ },
+ {
+  "id": "4e95b721-c604-4096-9493-20d35da982c1",
+  "slug": "terraform-provider-cloudstack",
+  "title": "➕ ☁️ Terraform Provider: CloudStack",
+  "content": "<p>Terraform Provider: CloudStack is a plugin for Terraform that allows users to provision and manage resources on a CloudStack-based cloud infrastructure. It allows for creating, modifying, and destroying virtual machines, networks, and other resources on a CloudStack platform using Terraform's simple, declarative configuration language.\r<br>\r<br>The native integration of Terraform Provider: CloudStack into Brainboard is exciting because it allows users to quickly provision and manage resources on CloudStack using Brainboard's intuitive interface. This makes it easy for users to automate and manage their cloud infrastructure without manually configuring each resource. The integration also allows for a seamless workflow between Brainboard and Terraform, making it easier for users to manage their entire cloud infrastructure with one tool.</p>",
+  "status": "open",
+  "votes": 7,
+  "createdAt": "2022-01-18T16:15:26Z",
+  "author": {
+   "name": "Community member",
+   "staff": false
+  },
+  "tags": [
+   "Design",
+   "Integration"
+  ],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "8a73092a-9785-4bd0-a10a-5c737ef3f4aa",
+  "slug": "terraform-provider-huawei-cloud",
+  "title": "➕ ☁️ Terraform Provider: Huawei Cloud",
+  "content": "<p>Terraform Provider: Huawei Cloud is a plugin for Terraform, a tool for building, changing, and versioning infrastructure. It allows users to provision and manage resources on the Huawei Cloud using Terraform's declarative configuration language.\r<br>\r<br>The top 4 features of Huawei Cloud compared to other cloud providers are:\r<br>\r<br>International Coverage: Huawei Cloud provides services in more than 50 countries and regions.\r<br>\r<br>High-Performance Computing: Huawei Cloud offers high-performance computing resources, including GPU, AI, and ARM-based instances, to support various workloads.\r<br>\r<br>Hybrid Cloud: Huawei Cloud offers a hybrid cloud solution that enables customers to connect their on-premises IT environment with the public cloud.\r<br>\r<br>Security: Huawei Cloud has a comprehensive security solution that includes network security, data security, and application security, as well as compliance with international standards such as PCI DSS and ISO 27001.</p>",
+  "status": "open",
+  "votes": 6,
+  "createdAt": "2022-06-17T13:47:42Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [
+   "Design",
+   "Integration"
+  ],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "0b36d19c-f0d1-49f0-9497-13547b70763a",
+  "slug": "terraform-provider-alibaba-cloud",
+  "title": "➕ ☁️ Terraform Provider: Alibaba Cloud",
+  "content": "<p>Terraform Provider for Alibaba Cloud is a plugin for the Terraform infrastructure as code tool that enables users to manage and provision resources on Alibaba Cloud using Terraform. It allows users to create, update, and delete resources such as virtual machines, databases, and load balancers, as well as manage and organize their Alibaba Cloud infrastructure through Terraform's simple and powerful syntax.\r<br>\r<br>Alibaba Cloud may be considered better than other cloud providers for a few reasons:\r<br>\r<br>Cost-effective: Alibaba Cloud is known for its cost-effective pricing, which can be beneficial for organizations that are looking to minimize their cloud expenses.\r<br>\r<br>Local presence in Asia: Alibaba Cloud has a strong presence in Asia, which can be beneficial for organizations that operate in the region. This can help organizations to reduce latency and improve performance when accessing their resources.\r<br>\r<br>Wide range of services: Alibaba Cloud offers a wide range of services, from compute and storage to databases and analytics, which can help organizations to find all the services they need in one place.\r<br>\r<br>Additionally, Terraform Provider for Alibaba Cloud allows users to manage their infrastructure in a consistent and automated way, which can help to improve collaboration, reduce errors and overall increase the velocity of their development.</p>",
+  "status": "open",
+  "votes": 6,
+  "createdAt": "2021-11-08T15:05:07Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [
+   "Design",
+   "Integration"
+  ],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "100071d8-eb75-4c8f-b958-1a1aec6b6934",
+  "slug": "share-architecture-template-with-specific-organisation-s",
+  "title": "Share architecture template with specific organisation(s)",
+  "content": "<p>When you're company is part of a larger group of organisations, it would be nice to be able to share architecture templates with the other organisations in the group (partner organisations). This is not possible today as a template is either Public or Private. What is needed is a way to share a template with selected organisations.</p>",
+  "status": "open",
+  "votes": 6,
+  "createdAt": "2023-12-15T12:30:30Z",
+  "author": {
+   "name": "Community member",
+   "staff": false
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": [
+   {
+    "id": "7932c3c9-16d3-4fdf-802b-5d60b6d626ec",
+    "parent": null,
+    "body": "<p>Very nice suggestion. With the actual version you can (if it helps) export the template architecture to share it with anyone that has Brainboard account by clicking on \"Export architecture in Brainboard format\". Cf. the screenshot attached.\r<br>They can imported then by clicking on New architecture -&amp;gt; import -&amp;gt; Brainboard file.</p>",
+    "createdAt": "2023-12-15T14:20:26Z",
+    "author": {
+     "name": "Chafik",
+     "staff": true
+    }
+   }
+  ]
+ },
+ {
+  "id": "efe99cb3-c618-4a8b-9c49-7358c93c0362",
+  "slug": "mapping-resources-on-the-maps",
+  "title": "🗺️ 📊 Mapping resources on the maps",
+  "content": "<p>If we can map the resources on the maps, it will help ease monitoring by geographies..\r<br> </p>",
+  "status": "open",
+  "votes": 6,
+  "createdAt": "2023-04-26T07:14:28Z",
+  "author": {
+   "name": "Community member",
+   "staff": false
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": [
+   {
+    "id": "985db72d-fe10-40a0-a374-5647bbccd3e9",
+    "parent": null,
+    "body": "<p>Hi Baswaraju, can you provide more information about your idea of mapping resources on maps?</p>",
+    "createdAt": "2023-04-28T14:41:40Z",
+    "author": {
+     "name": "Stephane",
+     "staff": true
+    }
+   }
+  ]
+ },
+ {
+  "id": "87e47ae3-368f-4a65-90b1-fb958891198f",
+  "slug": "ci-cd-approval-request-option-set",
+  "title": "CI/CD Approval Request Option Set",
+  "content": "<p>Where CI/CD approvals are required, rather than a notification being sent to the approver where they have to login to brainboard approve; an approve or deny button should be sent in the email, Teams, Splack with a respective backend link to a one-time signed URL that manages the specific workflow and decision.\r<br>\r<br>The rational is for managers/business operations, and finops and other various roles that make decisions to approve infrastructure may not want to access brainboard repeatedly or ever (more of a devops team tool) to review and approve certain steps of the workflow.\r<br>\r<br>Additionally, as and example, the body of the email should be formatted to include the infracost summary of spend (or a pdf attachment), not necessarily the resources in the Terraform Plan.\r<br>\r<br>This same concept can apply for the security checks for the various workflows also.</p>",
+  "status": "done",
+  "votes": 6,
+  "createdAt": "2024-03-03T23:18:11Z",
+  "author": {
+   "name": "Community member",
+   "staff": false
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": [
+   {
+    "id": "da582056-f01e-4dfd-ba57-46a672aa87db",
+    "parent": null,
+    "body": "<p>Excellent suggestion 👌</p>",
+    "createdAt": "2024-03-04T21:29:46Z",
+    "author": {
+     "name": "Chafik",
+     "staff": true
+    }
+   }
+  ]
+ },
+ {
+  "id": "62b00202-2efe-4f1e-950c-4512a5060038",
+  "slug": "share-architecture-publicly",
+  "title": "🔗 🔖 Share architecture publicly",
+  "content": "<p>Sharing a cloud architecture publicly via a link that can be controlled for privacy can accelerate stakeholders' code and architecture review while the infrastructure is still being worked on.\r<br>\r<br>By sharing the architecture publicly, stakeholders can easily access and review the design without needing to request access or wait for updates. This can improve communication and collaboration among stakeholders, as well as reduce delays in the review process.\r<br>\r<br>Using a link to control privacy allows the link owner to manage who can access the architecture. This means that stakeholders not involved in the review process, such as external contractors or customers, can be excluded from viewing the architecture. In contrast, stakeholders who are involved can be granted access. This can help maintain the architecture's security and confidentiality while still allowing the relevant stakeholders to review it.\r<br>\r<br>Additionally, this approach allows the architecture owner to share the link with different people at different times, depending on the project stage. For example, during the early stages of development, the architecture may only be shared with the core development team. Later, it may be shared with a broader group of stakeholders for review and feedback.\r<br>\r<br>Overall, sharing a cloud architecture publicly via a link that can be controlled for privacy can accelerate stakeholders' code/architecture review while still working on the infrastructure by improving communication and collaboration among stakeholders, reducing delays in the review process, and maintaining the security and confidentiality of the architecture.</p>",
+  "status": "open",
+  "votes": 5,
+  "createdAt": "2021-11-08T15:02:13Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [
+   "Manage"
+  ],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "c17a258f-be85-464a-8dab-45a281c825cd",
+  "slug": "allow-committing-changes-when-only-variables-are-modified",
+  "title": "Allow committing changes when only variables are modified",
+  "content": "<p>While working on an architecture, if the only change made since the most recent commit is to modify variables (via clicking on the \"Variables\" button), then you should still be able to commit such changes. When attempting to create a commit only after having modified variables in this way, the \"Commit message\" prompt shows this error after providing a message and then clicking on the \"Commit\" button: \"There are no changes to commit for this architecture\"</p>",
+  "status": "open",
+  "votes": 5,
+  "createdAt": "2023-08-03T19:32:53Z",
+  "author": {
+   "name": "Community member",
+   "staff": false
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "4837514f-78b9-473d-ad00-4e140a1a4b1c",
+  "slug": "remote-terraform-runner",
+  "title": "🏡 ⚙️ Remote Terraform runner",
+  "content": "<p>Allow users to trigger the deployment of their infra via webhooks.\r<br>https://www.terraform.io/cloud-docs/run/remote-operations \r<br>\r<br>Terraform Runner is a tool that allows you to run Terraform commands and manage your infrastructure as code in a more automated and efficient way. It works by allowing you to define a configuration file that contains the Terraform commands you want to run, and then using that configuration file to execute those commands.\r<br>\r<br>Here is an overview of how Terraform Runner works:\r<br>\r<br>Configuration file: Terraform Runner uses a configuration file, typically in YAML format, to define the Terraform commands that you want to run. This configuration file can contain multiple steps, each step representing a Terraform command, such as \"apply\" or \"destroy\".\r<br>\r<br>Execution: Once the configuration file is created, Terraform Runner can be executed to run the Terraform commands defined in the configuration file. This can be done manually by running the Terraform Runner command and passing the configuration file as an argument, or it can be integrated with a CI/CD pipeline to automate the execution of the Terraform commands.\r<br>\r<br>Parallelization: Terraform Runner allows you to run multiple Terraform commands in parallel, which can greatly increase the speed and efficiency of the Terraform execution.\r<br>\r<br>Output: Terraform Runner provides detailed output for each step of the Terraform execution, including the command that was run, the resources that were affected, and any errors or warnings that were generated.\r<br>\r<br>Error handling: Terraform Runner provides built-in error handling capabilities that can help to identify and troubleshoot issues that may occur during the Terraform execution.\r<br>\r<br>Advanced features: Terraform Runner can also include advanced features such as dynamic variables, conditional statements, and loops which allows to create more complex and dynamic infrastructure.\r<br>\r<br>Integrations: Terraform Runner can be integrated with various tools such as GitHub, GitLab, and Jenkins to automate the execution of Terraform commands in a continuous integration and continuous deployment pipeline.</p>",
+  "status": "done",
+  "votes": 5,
+  "createdAt": "2021-12-01T15:30:42Z",
+  "author": {
+   "name": "Chafik",
+   "staff": true
+  },
+  "tags": [
+   "Deploy",
+   "Integration"
+  ],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "3b145255-ea8f-4241-989b-e47dba581795",
+  "slug": "add-azure-devops",
+  "title": "Add Azure Devops",
+  "content": "<p>User want to use Azure Devops as their git repository</p>",
+  "status": "done",
+  "votes": 5,
+  "createdAt": "2022-01-11T14:41:52Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "def6b42e-6a26-4030-97dd-334dbe59419a",
+  "slug": "import-tfstates",
+  "title": "Import tfstates",
+  "content": "",
+  "status": "done",
+  "votes": 5,
+  "createdAt": "2022-01-11T14:40:57Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "a142e4f9-4a8e-46e2-ac7c-a146986c3ac2",
+  "slug": "pop-out-windows",
+  "title": "Pop out windows",
+  "content": "<p>The ability to pop out the code window from the architecture window.  Popping out of other windows as well would be helpful when working with multiple monitors</p>",
+  "status": "open",
+  "votes": 5,
+  "createdAt": "2025-08-11T19:33:42Z",
+  "author": {
+   "name": "Community member",
+   "staff": false
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "313f8267-e502-4dfb-9c4a-ecb8b8d29f27",
+  "slug": "add-history-of-actions-on-the-design-area",
+  "title": "🕰️ Add history of actions on the design area",
+  "content": "<p>Add a history of actions in the design area and track every action when designing an infrastructure. This feature would allow users to view a timeline of all changes made to the infrastructure and who made them. It would also provide the ability to roll back any previous action made.\r<br>\r<br>When designing an infrastructure, it's essential to understand the changes made, who made them clearly, and when they were made. This feature would allow users to see a detailed history of all actions taken in the design area, including the date and time of the action, who made the change, and what type of change was made.\r<br>\r<br>The rollback feature would allow users to undo any previous action, which would be helpful in situations where an unintended change was made, or an error was introduced. This feature would be handy for teams working on shared infrastructure or those who need to ensure compliance with specific regulations or standards.\r<br>\r<br>In summary, the feature request is to have a tool that can keep track of every action made in the design area, including who made it and when, and also gives a possibility to roll backk any action taken. This feature will help to understand changes made to the infrastructure and allow undoing unintended changes or errors.</p>",
+  "status": "open",
+  "votes": 5,
+  "createdAt": "2021-12-04T20:22:51Z",
+  "author": {
+   "name": "Chafik",
+   "staff": true
+  },
+  "tags": [
+   "Collaboration",
+   "Design",
+   "Manage",
+   "RBAC"
+  ],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "ef6d107a-b388-4c0a-94b3-a5adb42b95d4",
+  "slug": "move-some-deployed-resources-to-a-another-architecture",
+  "title": "Move some deployed resources to a another architecture",
+  "content": "<p>My use case:\r<br>1. I create a first simple architecture \r<br>2. I update it during days/weeks\r<br>3. The architecture is now bigger than what I want and I would like to move some resources to a dedicated architecture\r<br>\r<br>Issue:\r<br>- the architecture has been deployed so I need to manually manage the tfstate\r<br>\r<br>It would be awesome to have the possibility to transform the existing resource into data during the move so the source architecture still got the information.</p>",
+  "status": "open",
+  "votes": 5,
+  "createdAt": "2023-07-24T22:38:43Z",
+  "author": {
+   "name": "Jeremy",
+   "staff": true
+  },
+  "tags": [
+   "Code",
+   "Design"
+  ],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "9ef95a2e-196f-495f-b949-4652c2deafa9",
+  "slug": "add-your-custom-terraform-codes-ressources",
+  "title": "Add your custom Terraform codes / ressources",
+  "content": "",
+  "status": "done",
+  "votes": 4,
+  "createdAt": "2021-11-08T15:13:06Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [
+   "Deploy"
+  ],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "123dc0a1-7fc4-44b0-8771-1ee20d125087",
+  "slug": "terraform-workspaces-support",
+  "title": "Terraform workspaces support",
+  "content": "<p>We need support for Terraform workspaces, so we can scale the code across multiple environments.</p>",
+  "status": "open",
+  "votes": 4,
+  "createdAt": "2025-01-06T13:36:31Z",
+  "author": {
+   "name": "Community member",
+   "staff": false
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "2b128bb2-c53b-42de-8554-0a6f08b6be98",
+  "slug": "brainboard-ai-meet-bob",
+  "title": "🤖 Brainboard AI - Meet Bob",
+  "content": "<p>We're thrilled to offer early access to Bob, our AI-driven cloud kickstarter. Don't miss this opportunity to be among the first to create and test cloud infrastructures (both diagram and code) with ease. Request your access now!</p>",
+  "status": "done",
+  "votes": 4,
+  "createdAt": "2024-01-15T21:07:18Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": [
+   {
+    "id": "d6b6913e-f44b-4c82-8696-a968b18a37bb",
+    "parent": null,
+    "body": "<p>I tried on AI Bob feature. First I thought it should be something like ChatGPT AI Chatbot mean. I ask AI Chatbot. They will provide architecture diagram based on my question. And if it is not correct. I can continue ask AI Chatbot to update/modify on existing diagram. Also it should provide some advise,guideline,support based on user who might not understand the cloud architecture diagram or using on Brainboard design tool.</p><p>Please advise if AI Bob roadmap plan to add more feature in the future to be more on Conversation AI Chatbot for Cloud Architecture diagram/Terraform Code guidance.</p><p>Thanks.</p>",
+    "createdAt": "2024-03-07T03:09:51Z",
+    "author": {
+     "name": "Community member",
+     "staff": false
+    }
+   },
+   {
+    "id": "17df48fd-da39-4c1b-b938-d7702c020ee1",
+    "parent": "d6b6913e-f44b-4c82-8696-a968b18a37bb",
+    "body": "<p>@Janevit Juntrachort  Hello :) Bob will increase in functionalities but for now, it is a cloud architecture kickstarter, meaning helping someone to start with something rather than with nothing, based on a prompt. Thank you for your suggestions, we will include it into our roadmap! </p>",
+    "createdAt": "2024-03-25T10:31:51Z",
+    "author": {
+     "name": "Stephane",
+     "staff": true
+    }
+   }
+  ]
+ },
+ {
+  "id": "1bb4d326-4ae3-43d6-9384-50f2f852dfef",
+  "slug": "public-cloud-architecture-website-to-share-our-public-templates",
+  "title": "Public cloud architecture website to share our public templates",
+  "content": "",
+  "status": "open",
+  "votes": 4,
+  "createdAt": "2024-04-22T17:56:14Z",
+  "author": {
+   "name": "Jeremy",
+   "staff": true
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "3e41e69d-b3b2-45c9-985c-693c176a5cc6",
+  "slug": "recycle-bin-for-architectures",
+  "title": "Recycle Bin for Architectures",
+  "content": "<p>I and another engineer on my team have mistakenly deleted an architecture and needed to reach out to support to restore it for us (which they were thankfully able to do). Instead, when deleting an architecture, it would be helpful to have it go into a \"recycle bin\" instead of being completely removed. It would be helpful to have a way to set a retention period and auto-purge option for the recycle bin. </p>",
+  "status": "open",
+  "votes": 4,
+  "createdAt": "2023-08-02T21:11:35Z",
+  "author": {
+   "name": "Community member",
+   "staff": false
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "de9a8d8d-54d2-43a8-ba01-bb194a46f221",
+  "slug": "constant-improvement-on-migration-ex-import-azure",
+  "title": "👀 Constant improvement on Migration (ex- Import) Azure",
+  "content": "<p>Coming up next week!\r<br>\r<br>All cloud migration will be reviewed by our Cloud Architect experts before you get, use &amp; scale it.</p>",
+  "status": "done",
+  "votes": 4,
+  "createdAt": "2023-01-16T08:16:40Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "b9f6e9ef-f28e-43bd-ae4c-193c44f51016",
+  "slug": "custom-shapes-in-design-area",
+  "title": "🏘️ Custom shapes in design area",
+  "content": "<p>Represent visually groups of resources. The possibility to represent graphically the grouping of cloud resources inside a terraform file. To an extent, be able Brainboard allows for the design of custom resource blocks, including the option to add text labels and hide icons, providing flexibility and customization options for the user.</p>",
+  "status": "done",
+  "votes": 4,
+  "createdAt": "2023-01-19T11:23:13Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "bd7408c7-d352-4d14-97cd-7ac0b3b6f282",
+  "slug": "adding-more-options-to-cicd-plugins",
+  "title": "👀 Adding more options to CICD plugins",
+  "content": "<p>Coming up next week!</p>",
+  "status": "done",
+  "votes": 4,
+  "createdAt": "2023-01-16T08:16:04Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "cbd27831-3405-4a8b-8824-b838803bec48",
+  "slug": "leverage-spot-reserve-instances",
+  "title": "Leverage spot / reserve instances",
+  "content": "<p>In order to optimize the cloud computing costs, the logic should be in place to select the spot/reserve instances \r<br></p>",
+  "status": "open",
+  "votes": 4,
+  "createdAt": "2023-04-26T07:10:28Z",
+  "author": {
+   "name": "Community member",
+   "staff": false
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "13b27e56-e937-4434-94fd-8370572d7b76",
+  "slug": "product-growth-idea-democratize-architecture-blueprint-sharing",
+  "title": "Product growth idea : Democratize Architecture Blueprint sharing",
+  "content": "<p>Follow the Github Free and Premium model for growth. Democratize sharing of architecture templates in github for open source projects. This will allow the architecture templates to be widely used by professionals and students. A lot of these users, will then convert into paid users.\r<br>\r<br>Having used your products, they will also evangelize your product in Enterprise. \r<br>\r<br>Also promote your product with implementation companies in USA and India. \r<br>\r<br>USA (Accenture, Deloitte) India (TCS, Wipro, Cognizant etc.)\r<br>\r<br>Happy to help. You have a great product.</p>",
+  "status": "open",
+  "votes": 4,
+  "createdAt": "2023-07-27T20:23:58Z",
+  "author": {
+   "name": "Community member",
+   "staff": false
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": [
+   {
+    "id": "8a36a69d-8059-4009-a414-9f9eb9a042bc",
+    "parent": null,
+    "body": "<p>Great suggestion 😍</p>",
+    "createdAt": "2023-07-27T20:25:31Z",
+    "author": {
+     "name": "Chafik",
+     "staff": true
+    }
+   }
+  ]
+ },
+ {
+  "id": "cf30f6b4-713c-43ee-a625-1952126da768",
+  "slug": "create-a-readme-file-when-git-integration-enabled",
+  "title": "Create a README file when git integration enabled",
+  "content": "<p>Goal: have some information that this repository is managed within Brainboard\r<br>It would be wonderful to have also an image export of the current architecture</p>",
+  "status": "done",
+  "votes": 3,
+  "createdAt": "2021-11-30T08:28:59Z",
+  "author": {
+   "name": "Jeremy",
+   "staff": true
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "64b446a0-0b1a-4941-8135-6d9950b155b6",
+  "slug": "ux-ui-v03",
+  "title": "UX/UI V03",
+  "content": "<p>A smoother experience for all of our users! </p>",
+  "status": "done",
+  "votes": 3,
+  "createdAt": "2022-03-04T11:47:41Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "7e06abd0-50f9-4102-8f26-7d0839ebf1d7",
+  "slug": "design-to-tf-code-without-logging",
+  "title": "🎨+🧑🏻‍💻 Design to tf code without logging",
+  "content": "<p>Brainboard's site that does not require any registration or login, allowing users to access the site and use its features without needing to create an account. To persist data, the user would need to move to Brainboard's account. This feature would allow users to quickly and easily access Brainboard's tools and features without the need to create an account or log in. Users who want to save their work and access it later would need to create an account. This feature would allow for easy access to Brainboard's tools and features while also providing the option for users to save their work and access it later.</p>",
+  "status": "open",
+  "votes": 3,
+  "createdAt": "2021-11-09T16:40:16Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [
+   "Design",
+   "Free",
+   "Pricing"
+  ],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "be18d692-2894-43ed-993e-f7e358db57fd",
+  "slug": "import-subdirectories-and-modules",
+  "title": "Import Subdirectories and modules.",
+  "content": "<p>I have my terraform setup through common modules, load balancer, ec2, ecs, postgreSql, etc...\r<br>I also have a folder structure for the environments and a common parent.\r<br>I'd like to import these modules using a folder and then pull in those modules. those folder have the same filenames: variables.tf, main.tf</p>",
+  "status": "open",
+  "votes": 3,
+  "createdAt": "2025-02-05T17:20:43Z",
+  "author": {
+   "name": "Community member",
+   "staff": false
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "e23260f2-8206-4b94-91c1-b189641edb7d",
+  "slug": "add-datadog-support",
+  "title": "Add datadog support",
+  "content": "<p>Datadog resource support would be cool</p>",
+  "status": "open",
+  "votes": 3,
+  "createdAt": "2024-04-23T14:26:19Z",
+  "author": {
+   "name": "Community member",
+   "staff": false
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "97898207-8b6e-4745-8a56-700fd31e1d24",
+  "slug": "option-to-display-projects-as-a-list",
+  "title": "Option to display Projects as a List",
+  "content": "<p>It would be helpful to be able to display Projects as a list (and be able to export the list itself) in the app.brainboard.co/projects page.</p>",
+  "status": "planned",
+  "votes": 3,
+  "createdAt": "2025-10-06T19:54:02Z",
+  "author": {
+   "name": "Community member",
+   "staff": false
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "486ecd7a-c094-4d9e-85a3-2c49ffc4c8fa",
+  "slug": "new-ui-left-bar",
+  "title": "🎨 New UI: Left bar",
+  "content": "<p>We completely redesigned the design area’s left bar thanks to our in-house designer. The focus is on improving the UI design, generation system, icon selection, default values, importing databases and testing, further categorizing resources, and automating version updates for the left bar. These improvements aim to enhance the user experience by streamlining the design process, simplifying resource selection, and ensuring the most current versions are available.</p>",
+  "status": "done",
+  "votes": 3,
+  "createdAt": "2023-05-11T21:00:20Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "0091a1cc-11c6-4093-98cf-78d5d9463965",
+  "slug": "estimated-cost",
+  "title": "Estimated cost",
+  "content": "<p>Calculate the estimated cost of infrastructure based on a use case</p>",
+  "status": "done",
+  "votes": 3,
+  "createdAt": "2022-11-18T11:43:43Z",
+  "author": {
+   "name": "Community member",
+   "staff": false
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": [
+   {
+    "id": "4a63536b-8b40-4f67-a26d-6d222bb610ea",
+    "parent": null,
+    "body": "<p>It's possible to estimate the cost with Infracost's integration through the CI/CD Engine -&amp;gt; https://www.brainboard.co/features/cicd-workflow-engine</p>",
+    "createdAt": "2022-12-02T21:04:34Z",
+    "author": {
+     "name": "Stephane",
+     "staff": true
+    }
+   }
+  ]
+ },
+ {
+  "id": "2cefc61a-744e-46d1-a88b-dee180b36a3a",
+  "slug": "global-filter-of-resources-to-import",
+  "title": "Global filter of resources to import",
+  "content": "<p>Before starting the import operation, it would be cool to have an option to filter out resources by type that you are not interested in importing. This way users can reduce the time it takes for an architecture to be imported, and avoid going through the list of resources every time they import a new architecture</p>",
+  "status": "done",
+  "votes": 3,
+  "createdAt": "2024-02-12T11:59:36Z",
+  "author": {
+   "name": "Community member",
+   "staff": false
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": [
+   {
+    "id": "cafe9fc8-a4e7-42af-ad85-fe9e292d8a99",
+    "parent": null,
+    "body": "<p>Excellent suggest. I forward it to the dev team.</p>",
+    "createdAt": "2024-02-12T18:01:51Z",
+    "author": {
+     "name": "Chafik",
+     "staff": true
+    }
+   }
+  ]
+ },
+ {
+  "id": "9b127006-646f-4abc-995a-5edbf615b382",
+  "slug": "terraform-support-for-cloud-or-enterprise",
+  "title": "➕ 🔗 Terraform support for cloud or enterprise",
+  "content": "<p>Terraform Cloud and Terraform Enterprise are robust products crafted by HashiCorp, each tailored for distinct use cases owing to their unique features and capabilities.\r<br>\r<br>Terraform Cloud, a complimentary cloud-centric service, is a fitting choice for small teams and individual users keen on leveraging Terraform to orchestrate their infrastructure. It facilitates seamless collaboration on Terraform configurations, and empowers users to execute Terraform plans and applications, alongside managing Terraform state. With built-in features like remote state management, versioning, and access control, Terraform Cloud extends a solid groundwork for effective and secure operations. While Terraform Cloud provides a basic level of support for users, the Terraform community also offers a wealth of resources and forums for additional support.\r<br>\r<br>On the flip side, Terraform Enterprise is a premium, on-premises solution aimed at larger organizations and teams craving advanced features and capabilities beyond what Terraform Cloud provides. It encompasses features such as role-based access control, policy enforcement, and governance, which are instrumental in superior infrastructure management and compliance adherence. Moreover, Terraform Enterprise boasts a private module registry and enhanced Terraform support, including enterprise-grade support and maintenance options, which are crucial for organizations requiring a dedicated support infrastructure to ensure smooth and optimized operations.\r<br>\r<br>Through the lens of Terraform support, both products exhibit a commitment to delivering a tailored infrastructure management experience, with Terraform Enterprise providing a higher echelon of support to meet the demands of large-scale operations.</p>",
+  "status": "done",
+  "votes": 3,
+  "createdAt": "2022-02-15T18:42:07Z",
+  "author": {
+   "name": "Chafik",
+   "staff": true
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "2328e1d4-1f32-4282-a243-eccb51f360f5",
+  "slug": "tfsec",
+  "title": "Tfsec",
+  "content": "<p>GitHub: https://github.com/aquasecurity/tfsec\r<br>About: https://blog.wescale.fr/tfsec-decouverte/amp/</p>",
+  "status": "done",
+  "votes": 3,
+  "createdAt": "2022-04-15T09:55:51Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "76fbcccc-0965-449e-8c76-a56afe6280ce",
+  "slug": "import-from-cp-azure-public-release",
+  "title": "Import from CP Azure (public release)",
+  "content": "<p>Terraform Reverse for Microsoft Azure</p>",
+  "status": "done",
+  "votes": 3,
+  "createdAt": "2022-09-21T07:10:32Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "97e812eb-4084-4a1f-8485-d5a6c93d5ff3",
+  "slug": "guided-tour",
+  "title": "Guided tour",
+  "content": "<p>Users will be guided through inside Brainboard app. \r<br>In the meantime, users can use this video to Get Started with Brainboard (13-min) \r<br>https://youtu.be/-yrd2IFeROI</p>",
+  "status": "done",
+  "votes": 3,
+  "createdAt": "2022-03-04T11:49:41Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "2638ac89-8bd7-4f3c-b581-43930343aeae",
+  "slug": "export-your-infrastructure-with-figma",
+  "title": "🎨 Export your infrastructure with Figma",
+  "content": "<p>The feature request is to integrate cloud infrastructure into Figma canvas, as part of the export capabilities of Brainboard. This feature would allow users to export diagrams created in Brainboard directly into their cloud infrastructure, and view and manage them within the Figma interface. This integration would enable users to easily design and visualize their cloud infrastructure alongside their other design assets and collaborate with their team more effectively.</p>",
+  "status": "open",
+  "votes": 3,
+  "createdAt": "2021-11-28T10:56:51Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [
+   "Design",
+   "Export"
+  ],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "7b98145a-7532-48dd-999e-e9b64b3327e1",
+  "slug": "reformat-the-output-of-terraform-actions-with-terraform-landscape",
+  "title": "🧑🏻‍💻 Reformat the output of Terraform actions with Terraform landscape",
+  "content": "<p>Terraform Landscape is a command-line utility that can reformat the output of Terraform actions in a more readable, organized format. It can improve the readability of Terraform's output when provisioning, updating, or destroying resources. The reformatted output can be more easily understood and consumed by developers and other team members who may be less familiar with Terraform.\r<br>\r<br>When integrated into Brainboard, Terraform Landscape could automatically format the output of Terraform actions when they are executed as part of a Brainboard workflow. This could make it easier for team members to understand the changes being made to their infrastructure and help ensure that everyone is on the same page when it comes to an understanding the state of the infrastructure.\r<br>\r<br>In summary, Terraform Landscape is a command line utility that reformats the output of Terraform actions in a more readable format. When integrated with Brainboard, it can automatically format the Terraform output, making it easier for the team to understand the changes made to the infrastructure and improve collaboration.\r<br>\r<br>Here is the link to the open source repo of Terraform landscape that helps get a nice visualization of Terraform actions https://github.com/coinbase/terraform-landscape</p>",
+  "status": "open",
+  "votes": 3,
+  "createdAt": "2021-12-07T08:41:49Z",
+  "author": {
+   "name": "Chafik",
+   "staff": true
+  },
+  "tags": [
+   "Code",
+   "Deploy",
+   "IaC"
+  ],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "cbeb3e71-a5d3-4f84-b764-b5c5a8d6ccfe",
+  "slug": "revamped-undo-redo-system",
+  "title": "🔙 Revamped Undo/Redo System",
+  "content": "<p>Our undo/redo functionality is getting a major overhaul. Soon, you'll be able to reverse changes even after a page refresh, with your actions stored securely for several hours.</p>",
+  "status": "done",
+  "votes": 3,
+  "createdAt": "2024-01-15T21:08:25Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "b7b497da-0b2d-4090-bb97-9947970dd2bb",
+  "slug": "upload-your-files",
+  "title": "Upload your files",
+  "content": "<p>Hello guys, I find your service very good but I have just one request. I’m trying the 'Upload your files' feature to import Terraform files, but there is no option to upload a folder of files. I have several modular Terraform projects and the files are inside other folders. I hope I have been clear.</p>",
+  "status": "open",
+  "votes": 3,
+  "createdAt": "2025-12-31T08:31:16Z",
+  "author": {
+   "name": "Community member",
+   "staff": false
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": [
+   {
+    "id": "42797e20-d440-41b0-9130-76d91627fec6",
+    "parent": null,
+    "body": "<p>Thank you very much for your feedback, Valerio!! I'll add it to our team's feature request bucket.</p>",
+    "createdAt": "2026-01-02T18:42:38Z",
+    "author": {
+     "name": "Chafik",
+     "staff": true
+    }
+   }
+  ]
+ },
+ {
+  "id": "5e2e9e87-6c09-4ce3-abde-44d7835c174f",
+  "slug": "access-to-aws-with-session-token",
+  "title": "access to AWS with session token",
+  "content": "<p>allow access to aws account using temporary credentials. access key, security key and session token</p>",
+  "status": "done",
+  "votes": 3,
+  "createdAt": "2023-12-23T17:37:47Z",
+  "author": {
+   "name": "Community member",
+   "staff": false
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": [
+   {
+    "id": "49cea7e4-8ed0-43e2-91e6-e0cc5ea4dc1d",
+    "parent": null,
+    "body": "<p>Hi Mariuz,<br>We do have this feature but it must be enabled by the support team.<br>Please reach out to them and they will be happy to help you.<br>Jeremy</p>",
+    "createdAt": "2023-12-26T13:22:09Z",
+    "author": {
+     "name": "Jeremy",
+     "staff": true
+    }
+   }
+  ]
+ },
+ {
+  "id": "9e48d211-cfb9-436c-be1e-b6ce9086e156",
+  "slug": "add-arch-name-to-destroy-prompt",
+  "title": "Add Arch name to destroy prompt",
+  "content": "<p>It would be nice to have the arch name added to the destroy prompt just so i have another verification before destroying</p>",
+  "status": "open",
+  "votes": 3,
+  "createdAt": "2025-10-09T19:31:51Z",
+  "author": {
+   "name": "Community member",
+   "staff": false
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "22be5219-a188-46c1-a84d-4d836e8a45e6",
+  "slug": "rbac-add-leftbar-permissions",
+  "title": "RBAC: add leftbar permissions",
+  "content": "<p>Use cases:\r<br>- remove usage of modules\r<br>- force usage of modules removing all non-allowed resources</p>",
+  "status": "done",
+  "votes": 2,
+  "createdAt": "2024-04-22T17:54:51Z",
+  "author": {
+   "name": "Jeremy",
+   "staff": true
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "fddca59b-f9d9-4db1-a07a-5b9787866974",
+  "slug": "settings-pages-for-organization-project-environment-architecture",
+  "title": "Settings pages for organization/project/environment/architecture",
+  "content": "<p>Create dedicated settings pages per Brainboard object/scope</p>",
+  "status": "done",
+  "votes": 2,
+  "createdAt": "2024-04-22T17:55:50Z",
+  "author": {
+   "name": "Jeremy",
+   "staff": true
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "191f104e-973d-431a-86c0-58e1e52d817a",
+  "slug": "aiven-tf-provider",
+  "title": "Aiven TF Provider",
+  "content": "<p>It would be awesome to see Aiven as a TF provider, for cloud agnostics configurations.</p>",
+  "status": "open",
+  "votes": 2,
+  "createdAt": "2025-01-03T18:25:09Z",
+  "author": {
+   "name": "Community member",
+   "staff": false
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "491bd2fc-24df-41fd-9671-feee3ff7bd8c",
+  "slug": "brainboard-runner",
+  "title": "🏃‍♂️ Brainboard Runner",
+  "content": "<p>Get ready for the Brainboard Runner, designed for deployment within your own infrastructure, offering unmatched control and integration. \r<br>-- this feature will be available for Enterprise only in Beta</p>",
+  "status": "done",
+  "votes": 2,
+  "createdAt": "2024-01-15T21:10:29Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "d2e81eca-df05-41a2-84be-c346efa19fe7",
+  "slug": "import-git-cloud-provider-improved-ui-flow",
+  "title": "🪄 Import Git & Cloud Provider: Improved UI & Flow",
+  "content": "",
+  "status": "done",
+  "votes": 2,
+  "createdAt": "2023-06-27T05:34:16Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "b13200fa-6775-4ca4-adf9-c1f522d6f438",
+  "slug": "import-images",
+  "title": "➕ 🌄 Import images",
+  "content": "<p>Maybe as an enhancement, product team can add import image option. Why because, mostly vendors/architecture team will provide diagram. We Kubernetes/Cloud team will just import image and provision resources 😊😊 For each &amp; every project, we will gather requirements from respective application team. Based on inputs, architecture team will create a diagram - like end to end flow. Like what we need. Ex: Azure application gateway, azure AKS cluster, azure log analytics, azure app insights (overall diagram in a pdf/jpg format) Based on that diagram, DevOps/Kubernetes/cloud infra teams will start provisioning resources. Now with Brainboard, you can say Just import your images/pdfs &amp; start working. Like on the fly.</p>",
+  "status": "done",
+  "votes": 2,
+  "createdAt": "2022-01-26T10:02:47Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [
+   "Design"
+  ],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "4d8fb710-88f2-40fd-a24d-e7b06dc36e30",
+  "slug": "swap-containers",
+  "title": "📝 Swap containers",
+  "content": "<p>Swap containerized applications onto cheaper resources</p>",
+  "status": "open",
+  "votes": 2,
+  "createdAt": "2023-04-26T07:12:29Z",
+  "author": {
+   "name": "Community member",
+   "staff": false
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "0d9f2ecf-b301-485e-bd96-ede6f9c9e961",
+  "slug": "git-pull",
+  "title": "git pull",
+  "content": "<p>Implementing git pull for existing architectures would be very useful, as it would allow syncing changes from Git after repository updates from any IDE.</p>",
+  "status": "planned",
+  "votes": 2,
+  "createdAt": "2026-01-09T20:49:32Z",
+  "author": {
+   "name": "Community member",
+   "staff": false
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "c14f72a7-c762-4662-8dff-fb44241792ef",
+  "slug": "change-scrolling-and-zoom-ux",
+  "title": "Change scrolling and zoom UX",
+  "content": "",
+  "status": "done",
+  "votes": 2,
+  "createdAt": "2021-11-08T15:12:18Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [
+   "UX/UI"
+  ],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "986a1735-cdb6-487c-b73b-6cd98bc969f2",
+  "slug": "drift-detection",
+  "title": "⛸️ Drift Detection",
+  "content": "<p>We will release the first alpha version.</p>",
+  "status": "done",
+  "votes": 2,
+  "createdAt": "2023-03-20T18:27:38Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "e2584dba-0d48-4b9b-b90e-269101886c75",
+  "slug": "support-multiple-gitlab-tokens-with-a-scope-on-environments-and-projects",
+  "title": "Support multiple Gitlab tokens with a scope on environments and projects",
+  "content": "",
+  "status": "done",
+  "votes": 2,
+  "createdAt": "2022-01-20T11:38:34Z",
+  "author": {
+   "name": "Chafik",
+   "staff": true
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "4651601e-cfaf-4b9f-8d60-9d674db98f7c",
+  "slug": "capture-ctrl-s-for-architecture-design-screen",
+  "title": "Capture CTRL+S for architecture design screen",
+  "content": "<p>While working on the design for an architecture, if you click on CTRL+S, it opens the web browser's \"Save as...\" dialog. Since this is a common/universal shortcut for saving work and there's no need to save the web page when using this shortcut, perhaps pressing CTRL+S could simply open the \"Commit message\" dialog to offer a chance to save any work since the last commit was created.</p>",
+  "status": "open",
+  "votes": 2,
+  "createdAt": "2023-08-03T19:35:51Z",
+  "author": {
+   "name": "Community member",
+   "staff": false
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "5f1033ba-e45a-474f-8a78-a4edf97a52b4",
+  "slug": "drift-detection-to-capture-all-changes-to-resources-sourced-thru-terraform-or-manual-creation",
+  "title": "Drift Detection to capture all changes to resources sourced thru terraform or manual creation",
+  "content": "<p>It is suggested to capture all changes to resources created thru terraform or created from any source. At any given point of time, the schematic diagram should reflect the current state of resources in the enterprise. \r<br></p>",
+  "status": "done",
+  "votes": 2,
+  "createdAt": "2023-04-26T07:08:37Z",
+  "author": {
+   "name": "Community member",
+   "staff": false
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": [
+   {
+    "id": "1c92f4e1-7910-4294-9bad-de5d98aefc4b",
+    "parent": null,
+    "body": "<p>Hello @Baswaraju Vuppala  ! Drift detection is available on Brainboard now :) https://roadmap.brainboard.co/updates/brainboard-feature-changelog-march-2023-2-2 </p>",
+    "createdAt": "2023-05-11T21:07:55Z",
+    "author": {
+     "name": "Stephane",
+     "staff": true
+    }
+   }
+  ]
+ },
+ {
+  "id": "3c876149-7396-486b-bebc-5d490ac5e6ec",
+  "slug": "terraform-provider-update-oci-version",
+  "title": "Terraform Provider: Update OCI version",
+  "content": "<p>Please update the OCI Terraform Provider to version 4.119.0 found here https://registry.terraform.io/providers/oracle/oci/latest instead of the one that is currently referenced here https://roadmap.brainboard.co/updates?filter=%E2%98%81%EF%B8%8F+Cloud+Provider+ that links to Terraform provider v1.5.3 found here https://registry.terraform.io/providers/hashicorp/oraclepaas/latest</p>",
+  "status": "done",
+  "votes": 2,
+  "createdAt": "2023-05-04T01:43:11Z",
+  "author": {
+   "name": "Community member",
+   "staff": false
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "b71dc2b1-36fe-4f0e-aade-6637a08a8e82",
+  "slug": "resource-s-left-bar",
+  "title": "🗃️ Resource's left bar",
+  "content": "<p>We completely redesigned the design area’s left bar thanks to our in-house designer.</p>",
+  "status": "done",
+  "votes": 2,
+  "createdAt": "2023-03-20T18:27:55Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "86a78a88-442f-45f9-9ba7-d549ab4cbd1f",
+  "slug": "import-gcp",
+  "title": "Import GCP",
+  "content": "<p>Importing .tf files from GCP Cloud Provider</p>",
+  "status": "done",
+  "votes": 2,
+  "createdAt": "2022-01-26T10:00:17Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "7bd474fb-3fa2-4d9f-9080-d8a09765cff2",
+  "slug": "brainboard-x-github",
+  "title": "Brainboard X Github",
+  "content": "<p>We already had Gitlab on our pull of integrated tools and it's finally time to release Github. \r<br>\r<br>With this new native integration, you are able to push your code (which is automatically generated by Brainboard once you design your infrastructure) to your trusted repository, Github or Gitlab. \r<br>\r<br>Brainboard continues to integrate your infrastructure with today’s workforce, without jumping your whole team into Gits.</p>",
+  "status": "done",
+  "votes": 2,
+  "createdAt": "2021-11-08T14:30:13Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [
+   "Integration"
+  ],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "74468fb5-8ee7-4e23-aef3-03116b0f127e",
+  "slug": "expression-builder-and-autosuggest-for-variables-and-locals",
+  "title": "🧱 Expression Builder and AutoSuggest for variables and locals",
+  "content": "<p>Currently, creating variables and locals in Terraform requires manually typing out the expressions. It would be useful to have a feature that allows users to easily and quickly build expressions using an expression builder or autocomplete/suggest functionality. This would make the process of creating variables and locals more efficient and user-friendly.\r<br></p>",
+  "status": "open",
+  "votes": 2,
+  "createdAt": "2022-10-20T09:08:54Z",
+  "author": {
+   "name": "Community member",
+   "staff": false
+  },
+  "tags": [
+   "Design",
+   "Variables"
+  ],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "b7648830-3263-4bda-86c7-c8dfa03f1c35",
+  "slug": "shortcuts-to-open-close-design-and-code",
+  "title": "⌨️ Shortcuts to open/close Design and Code",
+  "content": "<p>Shortcuts allow users to quickly access frequently used commands or actions, such as opening and closing design and code, without navigating multiple menus or options. This can save time and increase efficiency for cloud architects when working on their cloud architectures. For example, a shortcut to open and close the design view can allow the architect to quickly switch between designing and reviewing their architecture without manually opening and closing the design interface. Similarly, a shortcut to open and close code view can easily allow the architect to switch between code and design when implementing their architectureently. Overall, having shortcuts for these actions can help cloud architects work faster and more efficiently, allowing them to focus more on the actual architecture design and less on navigating through the interface.</p>",
+  "status": "open",
+  "votes": 2,
+  "createdAt": "2022-09-23T11:22:24Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [
+   "Collaboration",
+   "Design"
+  ],
+  "mergedTo": null,
+  "comments": [
+   {
+    "id": "0d7ce2be-9d4d-4ce6-a489-b1d8cda9d56c",
+    "parent": null,
+    "body": "<p>I agree with this feature request and additionally to be able to navigate between CI/CD view&amp;gt;design with shortcuts. I often find myself clicking through menu buttons and it can be a bit time consuming.</p><p>Also I cannot seem to be able to upvote the request for some reason it goes back to 2.</p>",
+    "createdAt": "2025-02-11T08:22:54Z",
+    "author": {
+     "name": "Community member",
+     "staff": false
+    }
+   }
+  ]
+ },
+ {
+  "id": "c3dc28bf-4d39-47fc-a72d-4dd5ce358957",
+  "slug": "show-projects-from-main-screen-in-timeline-of-editing",
+  "title": "Show Projects From Main Screen In Timeline of Editing",
+  "content": "<p>When you click on the project menu on the main screen, it would be very helpful if it would show you the list in the last modified date, or allow you to filter by newest to oldest modified. This way if you have lots of projects you can easily access the the last one to be modified as it will appear at the top left of the screen. Even though I can see that it shows the projects in date order, I know that I have modified a project more recently, but it is not showing at the start of the list.</p>",
+  "status": "open",
+  "votes": 2,
+  "createdAt": "2025-07-28T20:36:20Z",
+  "author": {
+   "name": "Community member",
+   "staff": false
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "bf4b52fb-b132-4e6b-ac0c-fb7ecff01a54",
+  "slug": "shapes-in-brainboard",
+  "title": "💠 Shapes in Brainboard",
+  "content": "<p>Allow users to create squares, ovals, and circles in your diagram canvas. This enables you to add more details and data to your architecture diagram to make it as High Level Design or Low Level Design. Feel free to request shapes we don’t support.</p>",
+  "status": "done",
+  "votes": 2,
+  "createdAt": "2023-04-28T14:39:53Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "87387f98-2cc1-4523-84cf-0bfa2cd79a10",
+  "slug": "frontend-improvements",
+  "title": "Frontend Improvements",
+  "content": "<p>Our frontend continue to improve as overall performance as we improve small bugs, unifying the design system once &amp; for all! </p>",
+  "status": "done",
+  "votes": 2,
+  "createdAt": "2023-10-31T10:37:08Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "654b1428-0c0d-4522-80a5-7fc42f9d212d",
+  "slug": "git-integration-bitbucket",
+  "title": "Git integration: Bitbucket",
+  "content": "",
+  "status": "done",
+  "votes": 2,
+  "createdAt": "2022-05-23T07:46:49Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "7a09eb27-8cd3-4269-aec1-2f0f392ef6fc",
+  "slug": "support-access",
+  "title": "🦸 🔎 Support Access",
+  "content": "<p>One possible feature that could be implemented to enhance support for bugs and errors is a quick access feature. This feature would allow the Brainboard team (or other experts) to access a user's account for a specific period set by the user to provide support. The user could set a start and end date and time for the access to be granted, and the experts would only have access during that window. Once the end date and time are reached, the access will be automatically revoked, ensuring the user's account remains secure. This feature would allow for more efficient and practical support for bugs and errors, as the experts could directly access the user's account and gather the necessary information to resolve the issue.</p>",
+  "status": "open",
+  "votes": 2,
+  "createdAt": "2022-11-07T15:03:48Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [
+   "Customer Support"
+  ],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "1b0baa0f-3372-40f9-a60a-1c2eae5c7dbf",
+  "slug": "membership-withdrawal",
+  "title": "Membership Withdrawal",
+  "content": "<p>I want to Membership Withdrawal. Please do this.</p>",
+  "status": "open",
+  "votes": 1,
+  "createdAt": "2024-09-02T05:33:31Z",
+  "author": {
+   "name": "Community member",
+   "staff": false
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "0aa36bb1-1438-4952-abdd-86f75499d960",
+  "slug": "code-generation-improved-by-2x",
+  "title": "👀 Code generation improved by 2x",
+  "content": "<p>Coming up next week!</p>",
+  "status": "done",
+  "votes": 1,
+  "createdAt": "2023-01-16T08:15:20Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "e15cadf3-20d6-4de4-bed5-f311f1a7379a",
+  "slug": "self-onboarding-workflows",
+  "title": "👋 Self-Onboarding workflows",
+  "content": "<p>Getting onboarded with Brainboard has just lift up and reimagined: Discover how to use Brainboard with a step-by-step guide, from idea to creating your first resource. The goal is to demonstrate the value proposition of Brainboard and show the main repeatable actions that users will do in each session. </p>",
+  "status": "done",
+  "votes": 1,
+  "createdAt": "2023-05-27T12:05:17Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "ddd3612e-f76f-4e4f-9e71-23d5ee807ef4",
+  "slug": "remote-states-azure",
+  "title": "Remote States: Azure",
+  "content": "",
+  "status": "done",
+  "votes": 1,
+  "createdAt": "2022-01-11T14:42:47Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "e7f6d7c0-6753-4d91-80a7-27ae08909326",
+  "slug": "support-for-subfolders-and-any-number-of-tf-files",
+  "title": "Support for subfolders and any number of tf files",
+  "content": "<p>We need support for subfolders, so we can load yaml configuration files from different subfolders, depending on the environment we are operating in.\r<br>Also, the editor is very limited, it has a dropdown box which allows modifying only certain files.\r<br>We need a proper editor, where we can add/remove files and subfolders.\r<br>Otherwise, your product is almost unusable - sorry..</p>",
+  "status": "open",
+  "votes": 1,
+  "createdAt": "2025-01-06T13:39:02Z",
+  "author": {
+   "name": "Community member",
+   "staff": false
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "b8d0cb6d-9231-4404-a558-81b9118da2a3",
+  "slug": "advanced-rbac",
+  "title": "🚨 Advanced RBAC*",
+  "content": "<p>From Projects > Environments > Architecture > Resource > Workflow. *RBAC (Role-Based Access Control) is a feature that allows for managing access to resources within an architecture. This feature allows different teams or users to be assigned different roles and permissions, enabling them to access and modify specific resources within the architecture.\r<br>\r<br>For example, team A can be designated as the owner of an architecture, and they may want to grant team B access to only specific resources within the architecture. Using RBAC, team A can assign team B a specific role, such as \"Editor,\" that grants them the ability to add and modify specific resources within the architecture, but not all of them.\r<br>\r<br>This feature provides granularity in managing access to resources and allows organizations to have better control over their infrastructure. It also helps improve security by preventing unauthorized access to specific resources and ensures that only authorized teams or users can change the architecture.\r<br>\r<br>This feature also allows for better collaboration between different teams, as they can work on different parts of the infrastructure without interfering with each other's work. This can lead to more efficient and effective infrastructure management, allowing teams to work more collaboratively and productively.</p>",
+  "status": "open",
+  "votes": 1,
+  "createdAt": "2021-12-09T10:25:56Z",
+  "author": {
+   "name": "Chafik",
+   "staff": true
+  },
+  "tags": [
+   "Manage",
+   "RBAC",
+   "Security"
+  ],
+  "mergedTo": "074bff3e-83a7-4625-a878-537b190b73bd",
+  "comments": []
+ },
+ {
+  "id": "8d4df5a2-7dcc-45c0-988d-b7a61ba11c64",
+  "slug": "rbac-allow-user-to-create-new-roles",
+  "title": "RBAC: allow user to create new roles",
+  "content": "",
+  "status": "done",
+  "votes": 1,
+  "createdAt": "2024-03-25T10:40:03Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "1ed4fe9d-cf40-464d-84f4-45b888e64f6f",
+  "slug": "clone-from-template-update-pass-variables",
+  "title": "Clone from template + update/pass variables",
+  "content": "",
+  "status": "done",
+  "votes": 1,
+  "createdAt": "2024-03-25T10:30:18Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "868d0060-3b6b-4ccf-87f6-58af8b6c30ca",
+  "slug": "pop-out-code-editor",
+  "title": "pop out code editor",
+  "content": "<p>The code editor is great, it would be nice if it could pop out to provide more diagram viewing area while coding.</p>",
+  "status": "open",
+  "votes": 1,
+  "createdAt": "2025-05-07T20:31:04Z",
+  "author": {
+   "name": "Community member",
+   "staff": false
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "b00e3070-03b1-488e-bb5b-fb7548853905",
+  "slug": "modules-supported-in-import-terraform",
+  "title": "Modules supported in Import Terraform",
+  "content": "",
+  "status": "done",
+  "votes": 1,
+  "createdAt": "2022-02-02T08:12:02Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "4bd6748f-1440-4e39-8008-bc6df7a536a6",
+  "slug": "edit-colors-on-the-diagram",
+  "title": "Edit colors on the Diagram",
+  "content": "",
+  "status": "done",
+  "votes": 1,
+  "createdAt": "2022-06-14T13:16:10Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "e116eec4-ef53-4769-8df1-d01217e74cd1",
+  "slug": "discover-new-shapes",
+  "title": "Discover New Shapes 🔵🔷🟦",
+  "content": "<p>Enhance your designs with our latest array of shapes, crafted to boost your creative possibilities.</p>",
+  "status": "done",
+  "votes": 1,
+  "createdAt": "2024-01-15T21:12:23Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "555ece01-6d53-4022-83de-5f5750ef37d0",
+  "slug": "use-workflows-within-workflows",
+  "title": "Use workflows within workflows",
+  "content": "<p>Certain workflow steps are often repeated, e.g. cost estimation, security scan. One might use both of these steps during validation, commit-to-gh, and deploy. That means having to set things such as scanning rules for each workflow -- not very DRY, and easy to get out of sync. It would be great if I could call \"validate\" from \"commit\" and \"deploy\". </p>",
+  "status": "open",
+  "votes": 1,
+  "createdAt": "2024-10-22T18:16:26Z",
+  "author": {
+   "name": "Community member",
+   "staff": false
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "0bc4b10c-81a4-4e74-b345-fbfd8e8c5b65",
+  "slug": "ux-ui-add-button-for-blocks",
+  "title": "UX/UI Add \"+\" button for blocks",
+  "content": "<p>Have the ability to add blocks easily</p>",
+  "status": "done",
+  "votes": 1,
+  "createdAt": "2022-03-10T13:23:19Z",
+  "author": {
+   "name": "Community member",
+   "staff": false
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "b3df3deb-6ca4-434b-8da4-b9f39114adb0",
+  "slug": "looking-for-brainy",
+  "title": "Looking for Brainy",
+  "content": "<div>I would like to test Brainy to build new architecture blueprints \\ templates</div>",
+  "status": "open",
+  "votes": 1,
+  "createdAt": "2026-07-28T13:13:28Z",
+  "author": {
+   "name": "Community member",
+   "staff": false
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "3cf0d640-8c73-4a29-a9a3-f216a8c1e957",
+  "slug": "deleting-architecture-and-or-templates",
+  "title": "Deleting Architecture and/or Templates",
+  "content": "<p>It would be nice and comforting if a list of the actual architectures or templates that were selected to delete were shown on the final confirmation popup.</p>",
+  "status": "open",
+  "votes": 1,
+  "createdAt": "2024-11-11T23:32:52Z",
+  "author": {
+   "name": "Community member",
+   "staff": false
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "27662fd4-33fa-4661-b5eb-a066ac2cd582",
+  "slug": "search-architecture-across-all-projects",
+  "title": "Search architecture across all projects",
+  "content": "",
+  "status": "done",
+  "votes": 1,
+  "createdAt": "2022-03-31T13:19:59Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "23158d61-c016-4067-ae4c-089a2832976c",
+  "slug": "architecture-selector",
+  "title": "Architecture selector",
+  "content": "<p>Rework the architecture selector with only one modal instead of three</p>",
+  "status": "done",
+  "votes": 1,
+  "createdAt": "2022-03-31T13:20:46Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "60a85e0e-7e56-47b0-8676-955846f018ef",
+  "slug": "design-and-tf-code-on-the-same-view",
+  "title": "Design and TF Code on the same view",
+  "content": "",
+  "status": "done",
+  "votes": 1,
+  "createdAt": "2022-03-31T13:21:06Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "f0653147-bf6b-41d5-943a-afeb7e0a19b5",
+  "slug": "more-secure-connection-with-aws-azure",
+  "title": "🔑 More secure connection with AWS, Azure",
+  "content": "",
+  "status": "done",
+  "votes": 1,
+  "createdAt": "2023-06-27T05:34:45Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "cb488841-be29-441d-85cc-5d25eabaa9e0",
+  "slug": "variable-files-separate-storage-with-import",
+  "title": "Variable Files separate storage with import",
+  "content": "<p>It would great if the variables needed could be imported/exported from existing files. Also it would be awesome if the variable files could be managed separate from the other files (since we wouldn't want sensitive variables exposed in source code) in a separate backend storage option from the state management. </p>",
+  "status": "open",
+  "votes": 1,
+  "createdAt": "2024-07-29T15:49:24Z",
+  "author": {
+   "name": "Community member",
+   "staff": false
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "64bf632d-5a0b-4690-88fc-06af78d735b2",
+  "slug": "ci-cd-approval-task",
+  "title": "👀 CI/CD approval task",
+  "content": "<p>Coming up next week!</p>",
+  "status": "done",
+  "votes": 1,
+  "createdAt": "2023-01-16T08:15:40Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "ec64ca36-f391-49e6-b5d1-912b6534b17e",
+  "slug": "terraform-compliance",
+  "title": "🏬 Terraform compliance",
+  "content": "<p>Terraform is an open-source tool for building, changing, and versioning infrastructure as code. Being \"Terraform compliant\" typically refers to the ability of a tool or service to integrate with or work seamlessly with Terraform. This could include being able to provision and manage resources using Terraform's infrastructure as code configuration files, or having a Terraform provider that can be used to interact with the tool or service using Terraform's built-in commands.\r<br>\r<br>Being Terraform compliant means that you are able to use Terraform to provision and manage resources in that service or tool. It means that the service or tool has a provider that is compatible with Terraform and can be used to interact with the service or tool using Terraform's commands. This allows you to use the same workflow, same configuration files and same commands to provision and manage resources across different services or tools.</p>",
+  "status": "open",
+  "votes": 1,
+  "createdAt": "2022-01-11T14:43:36Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [
+   "IaC",
+   "Security"
+  ],
+  "mergedTo": "7d5fcc89-2074-485f-970f-71b0fa0180c2",
+  "comments": []
+ },
+ {
+  "id": "4c820fbd-54dd-4630-b02a-d11b986be2ae",
+  "slug": "node-redesign",
+  "title": "Node Redesign 🎁",
+  "content": "<p>Prepare to be amazed by our completely redesigned nodes!</p>",
+  "status": "done",
+  "votes": 1,
+  "createdAt": "2024-01-15T21:11:09Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "003a7e95-c565-4316-87fc-2c3cdd67cd90",
+  "slug": "rename-files-and-move-resources-between-them",
+  "title": "rename files and move resources between them",
+  "content": "<p>I would like to be able to rename the files generated to whatever we want, and to be able to restructure the code between these files aswell.</p>",
+  "status": "open",
+  "votes": 1,
+  "createdAt": "2026-01-22T12:32:26Z",
+  "author": {
+   "name": "Community member",
+   "staff": false
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "6e07f81f-40d0-4726-be1e-82ec226e4b40",
+  "slug": "id-card-suggestions",
+  "title": "Id card suggestions 💻",
+  "content": "<p>The id card has become smarter than ever with suggestions and major UX/UI improvements. \r<br></p>",
+  "status": "done",
+  "votes": 1,
+  "createdAt": "2023-10-31T10:37:51Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "3eaaa792-a43a-49d2-b1b6-37b5a36885ce",
+  "slug": "tf-state-management-within-brainboard",
+  "title": "TF State management within Brainboard",
+  "content": "",
+  "status": "done",
+  "votes": 1,
+  "createdAt": "2024-03-25T10:40:58Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "53284dfe-57ba-46da-be73-d3438707f075",
+  "slug": "improve-settings-management-within-brainboard",
+  "title": "Improve settings management within Brainboard",
+  "content": "",
+  "status": "done",
+  "votes": 1,
+  "createdAt": "2024-03-25T10:40:39Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "3c0e21f6-5b7a-4273-bd4f-bd0f5138669d",
+  "slug": "clone-cicd-workflow-template",
+  "title": "Clone CICD Workflow template",
+  "content": "",
+  "status": "done",
+  "votes": 1,
+  "createdAt": "2024-03-25T10:32:32Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "67056762-6cd1-475e-b624-1b5986f928f4",
+  "slug": "public-api",
+  "title": "Public API",
+  "content": "",
+  "status": "done",
+  "votes": 1,
+  "createdAt": "2024-03-25T10:29:27Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": [
+   {
+    "id": "1a2e04d4-c406-43cd-80d5-1fb83ff4302e",
+    "parent": null,
+    "body": "<p>https://api-docs.brainboard.co/</p>",
+    "createdAt": "2024-03-29T16:54:26Z",
+    "author": {
+     "name": "Stephane",
+     "staff": true
+    }
+   }
+  ]
+ },
+ {
+  "id": "f9e36c58-9f78-46df-bb8d-ba2691b71af7",
+  "slug": "improved-connectors-experience",
+  "title": "▶ Improved Connectors experience",
+  "content": "",
+  "status": "done",
+  "votes": 1,
+  "createdAt": "2023-07-31T13:43:08Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "39be8e7d-99cd-4035-8a84-359876e0089f",
+  "slug": "fixing-the-id-card-search",
+  "title": "🔍 Fixing the ID Card Search",
+  "content": "<p>Our team is diligently working to improve the ID card search functionality, ensuring a smoother user experience.</p>",
+  "status": "done",
+  "votes": 1,
+  "createdAt": "2024-01-15T21:09:11Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "da4f31a9-5676-4f9d-8f96-9d29bb6bfcd3",
+  "slug": "api-create-a-project-with-its-environments-team-assigned-etc",
+  "title": "[API] Create a project with its environments, team assigned, etc",
+  "content": "",
+  "status": "done",
+  "votes": 1,
+  "createdAt": "2024-03-25T10:32:21Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [
+   "api"
+  ],
+  "mergedTo": null,
+  "comments": []
+ },
+ {
+  "id": "be521a88-856f-4812-9ebb-ddff41a64ae7",
+  "slug": "terraform-vault-not-supported-credentials-must-be-shared",
+  "title": "Terraform vault not supported, credentials must be shared",
+  "content": "",
+  "status": "open",
+  "votes": 0,
+  "createdAt": "2022-02-02T08:12:35Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [],
+  "mergedTo": "7d5fcc89-2074-485f-970f-71b0fa0180c2",
+  "comments": []
+ },
+ {
+  "id": "6cad91e6-f9a6-4a2f-866d-cd895328bd81",
+  "slug": "terraform-provider-hashicorp-vault",
+  "title": "Terraform Provider: Hashicorp/vault",
+  "content": "<p>https://registry.terraform.io/providers/hashicorp/vault/latest/docs</p>",
+  "status": "open",
+  "votes": 0,
+  "createdAt": "2022-04-22T08:27:37Z",
+  "author": {
+   "name": "Stephane",
+   "staff": true
+  },
+  "tags": [],
+  "mergedTo": "7d5fcc89-2074-485f-970f-71b0fa0180c2",
+  "comments": []
+ },
+ {
+  "id": "f2def1ff-f392-4f19-a154-ec721a58d528",
+  "slug": "ovhcloud",
+  "title": "OVHcloud",
+  "content": "<p>Could you add integration with OVHcloud Public Cloud offer</p>",
+  "status": "open",
+  "votes": 0,
+  "createdAt": "2022-02-22T17:22:30Z",
+  "author": {
+   "name": "Community member",
+   "staff": false
+  },
+  "tags": [],
+  "mergedTo": "8b9e8b2b-1baf-4c7d-8ac6-c105ffacfa9f",
+  "comments": []
+ },
+ {
+  "id": "8ea81f59-112d-47df-8097-edb389ffcd63",
+  "slug": "import-from-azure-is-empty",
+  "title": "import from azure is empty",
+  "content": "<p>everything in title</p>",
+  "status": "open",
+  "votes": 0,
+  "createdAt": "2022-12-05T23:09:55Z",
+  "author": {
+   "name": "Community member",
+   "staff": false
+  },
+  "tags": [],
+  "mergedTo": "76fbcccc-0965-449e-8c76-a56afe6280ce",
+  "comments": []
+ },
+ {
+  "id": "c8112607-c22b-483a-9157-31a5cff6cdad",
+  "slug": "add-support-for-downloading-diagrams-in-visio-format",
+  "title": "Add support for downloading diagrams in Visio format",
+  "content": "<p>Our organization uses Lucid for building and sharing collaborative diagrams and it supports importing diagrams from various sources and formats, including the popular Visio format. Could we get this added as an option to the \"Diagram download\" view, where PNG, SVG and PDF are currently supported?</p>",
+  "status": "open",
+  "votes": 0,
+  "createdAt": "2023-06-27T16:43:26Z",
+  "author": {
+   "name": "Community member",
+   "staff": false
+  },
+  "tags": [],
+  "mergedTo": "503ae989-e0e1-4ed2-8597-c95c7db41268",
+  "comments": []
+ }
+]

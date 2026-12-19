@@ -2,10 +2,11 @@
 // The mirror files are never modified.
 import fs from 'fs';
 import path from 'path';
+import { execFileSync } from 'child_process';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const DIST = path.join(ROOT, 'dist');
-const SKIP = new Set(['dist', 'scripts', 'node_modules', '.git', '.vercel', 'vercel.json', 'package.json', '.gitignore', 'README.md']);
+const SKIP = new Set(['dist', 'roadmap', 'scripts', 'node_modules', '.git', '.vercel', 'vercel.json', 'package.json', '.gitignore', 'README.md']);
 
 fs.rmSync(DIST, { recursive: true, force: true });
 fs.mkdirSync(DIST, { recursive: true });
@@ -50,5 +51,8 @@ for (const file of walk(DIST).filter((f) => f.endsWith('.html'))) {
 
 // 3. 404 page for Vercel
 if (!fs.existsSync(path.join(DIST, '404.html'))) fs.copyFileSync(path.join(DIST, 'index.html'), path.join(DIST, '404.html'));
+
+// 4. Public roadmap (feature requests + changelog) lives in ./roadmap and is served at /roadmap
+execFileSync(process.execPath, [path.join(ROOT, 'roadmap/scripts/build.mjs'), '--out', path.join(DIST, 'roadmap'), '--base', '/roadmap', '--site', 'https://www.brainboard.co'], { stdio: 'inherit' });
 
 console.log(`dist ready: ${walk(DIST).length} files, ${touched} html files rewritten`);

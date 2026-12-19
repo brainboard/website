@@ -6,14 +6,47 @@
   "rewrites": [
     {
       "source": "/cloud-architectures",
-      "has": [{ "type": "query", "key": "75c07184_page", "value": "(?<p>[0-9]+)" }],
+      "has": [
+        {
+          "type": "query",
+          "key": "75c07184_page",
+          "value": "(?<p>[0-9]+)"
+        }
+      ],
       "destination": "/cloud-architectures-page-:p"
     }
   ],
   "headers": [
     {
       "source": "/cf-fonts/(.*)",
-      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/roadmap/uploads/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/:path(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "roadmap.brainboard.co"
+        }
+      ],
+      "destination": "https://www.brainboard.co/roadmap/:path",
+      "permanent": true
     }
   ]
 }
