@@ -15,11 +15,18 @@ for (const name of fs.readdirSync(ROOT)) {
   fs.cpSync(path.join(ROOT, name), path.join(DIST, name), { recursive: true });
 }
 
-// 1. "cloud-architectures?75c07184_page=N.html" -> "cloud-architectures-page-N.html"
-//    (a "?" in a filename cannot be served by a static host)
-for (const f of fs.readdirSync(DIST)) {
-  const m = f.match(/^(.+)\?75c07184_page=(\d+)\.html$/);
-  if (m) fs.renameSync(path.join(DIST, f), path.join(DIST, `${m[1]}-page-${m[2]}.html`));
+// 1. The cloud-architectures listing pages are kept in ./cloud-architectures (index.html, page-N.html)
+//    but their HTML was mirrored from the site root, so they are served from where they came from:
+//    index.html -> /cloud-architectures.html, page-N.html -> /cloud-architectures-page-N.html
+//    (the mirror named those "cloud-architectures?75c07184_page=N.html"; links to that form are
+//    rewritten below, and vercel.json rewrites the ?75c07184_page=N query to the same page)
+{
+  const dir = path.join(DIST, 'cloud-architectures');
+  fs.renameSync(path.join(dir, 'index.html'), path.join(DIST, 'cloud-architectures.html'));
+  for (const f of fs.readdirSync(dir)) {
+    const m = f.match(/^page-(\d+)\.html$/);
+    if (m) fs.renameSync(path.join(dir, f), path.join(DIST, `cloud-architectures-page-${m[1]}.html`));
+  }
 }
 
 // 2. Rewrite every HTML file
