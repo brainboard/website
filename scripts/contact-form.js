@@ -24,6 +24,7 @@
       const r = await fetch('/api/contact', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(Object.fromEntries(new FormData(form))) });
       show(r.ok);
     } catch { show(false); }
+    if (window.turnstile && form.querySelector('.cf-turnstile')) { try { window.turnstile.reset(); } catch {} }
     if (submit) { submit.disabled = false; submit.value = label; }
   }, true);
 })();

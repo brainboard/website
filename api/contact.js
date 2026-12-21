@@ -10,6 +10,11 @@ import nodemailer from 'nodemailer';
 //                   Default: "Brainboard Website <SMTP_USER>"
 //     SMTP_HOST / SMTP_PORT / SMTP_SECURE  optional overrides (default smtp.gmail.com / 465 / true)
 //
+//  CAPTCHA (Cloudflare Turnstile, free): set TURNSTILE_SECRET here and TURNSTILE_SITE_KEY (build-time,
+//  public) so the widget is added to the form. TURNSTILE_HOSTNAMES (optional, comma-separated) lists the
+//  frontend hostnames siteverify may report; default www.brainboard.co,brainboard.co (add preview hosts if needed).
+//  Without TURNSTILE_SECRET no captcha is enforced.
+//
 //  B) Resend (used otherwise)
 //     RESEND_API_KEY  API key from https://resend.com (sending domain must be verified there)
 //     CONTACT_FROM    verified sender, e.g. "Brainboard Website <no-reply@brainboard.co>"
@@ -33,7 +38,35 @@ export default async function handler(req, res) {
 
   const b = req.body && typeof req.body === 'object' ? req.body : {};
   // Honeypot: real visitors never fill this hidden field. Pretend success for bots.
-  if (clean(b.website, 200)) return reply(200, { ok: true }, '/contact-us?sent=1');
+  if (clean(b.hp_url, 200)) {
+    console.warn('contact form: honeypot field filled, message dropped');
+    return reply(200, { ok: true }, '/contact-us?sent=1');
+  }
+
+  // CAPTCHA (Cloudflare Turnstile): enforced whenever TURNSTILE_SECRET is set. Canonical siteverify:
+  // success === true, expected action, and an approved frontend hostname; fails closed on any error.
+  if (process.env.TURNSTILE_SECRET) {
+    const token = clean(b['cf-turnstile-response'], 2048);
+    const hostnames = new Set((process.env.TURNSTILE_HOSTNAMES || 'www.brainboard.co,brainboard.co').split(',').map((h) => h.trim()).filter(Boolean));
+    let human = false;
+    if (token) {
+      try {
+        const v = await fetch('https://challenges.cloudflare.com/turnstile/v0/siteverify', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+          signal: AbortSignal.timeout(10000),
+          body: new URLSearchParams({ secret: process.env.TURNSTILE_SECRET, response: token, remoteip: (req.headers['x-forwarded-for'] || '').split(',')[0].trim() }),
+        });
+        if (!v.ok) throw new Error(`siteverify ${v.status}`);
+        const out = await v.json();
+        human = out.success === true && out.action === 'contact' && hostnames.has(out.hostname);
+        if (!human) console.warn('contact form: captcha rejected', JSON.stringify({ errors: out['error-codes'], action: out.action, hostname: out.hostname }));
+      } catch (e) {
+        console.error('contact form: captcha verification failed', e.message);
+      }
+    }
+    if (!human) return reply(400, { ok: false, error: 'Please complete the captcha and try again.' }, '/contact-us?error=1');
+  }
 
   const firstName = oneLine(clean(b['First-Name'], 256));
   const lastName = oneLine(clean(b['Last-Name'], 256));
@@ -73,20 +106,24 @@ export default async function handler(req, res) {
         secure: process.env.SMTP_SECURE ? process.env.SMTP_SECURE === 'true' : port === 465,
         auth: { user: process.env.SMTP_USER, pass: process.env.SMTP_PASS.replace(/\s+/g, '') },
       });
-      await transport.sendMail({
+      const info = await transport.sendMail({
         from: process.env.CONTACT_FROM || `Brainboard Website <${process.env.SMTP_USER}>`,
         to: TO,
         replyTo: email,
         subject: SUBJECT,
         text,
       });
+      console.log('contact form: smtp accepted', JSON.stringify({ id: info.messageId, accepted: info.accepted, rejected: info.rejected, response: info.response }));
+      if (!info.accepted || !info.accepted.length) throw new Error(`SMTP rejected recipient: ${JSON.stringify(info.rejected)}`);
     } else {
       const r = await fetch('https://api.resend.com/emails', {
         method: 'POST',
         headers: { Authorization: `Bearer ${process.env.RESEND_API_KEY}`, 'Content-Type': 'application/json' },
         body: JSON.stringify({ from: process.env.CONTACT_FROM, to: [TO], reply_to: email, subject: SUBJECT, text }),
       });
-      if (!r.ok) throw new Error(`Resend ${r.status}: ${(await r.text()).slice(0, 300)}`);
+      const out = await r.text();
+      if (!r.ok) throw new Error(`Resend ${r.status}: ${out.slice(0, 300)}`);
+      console.log('contact form: resend accepted', out.slice(0, 200));
     }
   } catch (e) {
     console.error('contact form: send failed', e.message);

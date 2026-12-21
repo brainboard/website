@@ -58,7 +58,16 @@ if (!fs.existsSync(path.join(DIST, '404.html'))) fs.copyFileSync(path.join(DIST,
   let h = fs.readFileSync(file, 'utf8');
   h = h.replace(/(<form id="wf-form-Message-Form"[^>]*?) method="get"/, '$1 method="post" action="/api/contact"');
   // honeypot field for bots (hidden from people and assistive tech)
-  h = h.replace('<input type="submit" data-wait="Please wait..."', '<input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;opacity:0;height:0;width:0"/><input type="submit" data-wait="Please wait..."');
+  h = h.replace('<input type="submit" data-wait="Please wait..."', '<input type="text" name="hp_url" id="hp_url" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;opacity:0;height:0;width:0"/><input type="submit" data-wait="Please wait..."');
+  // CAPTCHA: Cloudflare Turnstile widget right above the send button (needs TURNSTILE_SITE_KEY at build time)
+  const siteKey = process.env.TURNSTILE_SITE_KEY || '0x4AAAAAAG54hTc52EnqXVR-'; // public by design
+  if (siteKey) {
+    h = h.replace('<input type="text" name="hp_url"', `<div class="cf-turnstile" data-sitekey="${siteKey}" data-action="contact" data-theme="auto" style="margin:0 0 16px"></div><input type="text" name="hp_url"`);
+    h = h.replace('</body>', '<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script></body>');
+  } else {
+    console.warn('TURNSTILE_SITE_KEY not set: contact form built without captcha');
+  }
+  h = h.replace('We have received your message and reply as soon as possible.', "We have received your message. We'll get back to you as soon as possible.");
   h = h.replace('</body>', '<script src="/contact-form.js" defer></script></body>');
   fs.writeFileSync(file, h);
   fs.copyFileSync(path.join(ROOT, 'scripts/contact-form.js'), path.join(DIST, 'contact-form.js'));
