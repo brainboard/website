@@ -3,6 +3,7 @@
 import fs from 'fs';
 import path from 'path';
 import { execFileSync } from 'child_process';
+import { injectBanner } from './banner.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const DIST = path.join(ROOT, 'dist');
@@ -90,6 +91,13 @@ for (const file of walk(DIST).filter((f) => f.endsWith('.html'))) {
   const h = fs.readFileSync(file, 'utf8');
   if (h.includes('/_vercel/insights/script.js') || !h.includes('</head>')) continue;
   fs.writeFileSync(file, h.replace('</head>', VA + '</head>'));
+}
+
+// 7. Announcement banner above the nav on every page (copy, URL and on/off switch: scripts/banner.config.mjs)
+for (const file of walk(DIST).filter((f) => f.endsWith('.html'))) {
+  const h = fs.readFileSync(file, 'utf8');
+  const out = injectBanner(h);
+  if (out !== h) fs.writeFileSync(file, out);
 }
 
 console.log(`dist ready: ${walk(DIST).length} files, ${touched} html files rewritten`);
