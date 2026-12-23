@@ -31,7 +31,7 @@ const css = `
 :root{--bb-model-top:1.5625rem}
 @media (min-width:1440px){:root{--bb-model-top:3.125rem}}
 @media (min-width:1920px){:root{--bb-model-top:9.375rem}}
-.bb-banner{position:sticky;top:0;z-index:9990;box-sizing:border-box;display:flex;align-items:center;justify-content:center;width:100%;height:var(--bb-banner-h);padding:0 64px;background:#714eff;color:#fff;font:500 14px/20px Inter,Arial,sans-serif;letter-spacing:normal;text-align:center}
+.bb-banner{position:sticky;top:0;z-index:9990;box-sizing:border-box;display:flex;align-items:center;justify-content:center;width:100%;height:var(--bb-banner-h);padding:0 64px;background:#5037b5;color:#fff;font:500 14px/20px Inter,Arial,sans-serif;letter-spacing:normal;text-align:center}
 .bb-banner-off .bb-banner{display:none}
 .bb-banner p.bb-banner-text{margin:0;color:inherit;font:inherit;letter-spacing:inherit;text-wrap:balance}
 .bb-banner-text strong{font-weight:700}
