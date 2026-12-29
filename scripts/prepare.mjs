@@ -3,6 +3,7 @@
 import fs from 'fs';
 import path from 'path';
 import { execFileSync } from 'child_process';
+import { normalizeLinks, writeSitemapAndRobots } from './seo.mjs';
 import { injectBanner } from './banner.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
@@ -81,6 +82,16 @@ if (!fs.existsSync(path.join(DIST, '404.html'))) fs.copyFileSync(path.join(DIST,
   fs.copyFileSync(path.join(ROOT, 'scripts/contact-form.js'), path.join(DIST, 'contact-form.js'));
 }
 
+// 4b. SEO: internal links go straight to the clean URLs, canonicals are absolute (mirror pages only; the roadmap
+//     is built after this step and does its own). See scripts/seo.mjs.
+const mirrorPages = walk(DIST).filter((f) => f.endsWith('.html')).map((f) => path.relative(DIST, f));
+for (const rel of mirrorPages) {
+  const file = path.join(DIST, rel);
+  const h = fs.readFileSync(file, 'utf8');
+  const out = normalizeLinks(h, rel, (p) => fs.existsSync(path.join(DIST, p)));
+  if (out !== h) fs.writeFileSync(file, out);
+}
+
 // 5. Public roadmap (feature requests + changelog) lives in ./roadmap and is served at /roadmap
 execFileSync(process.execPath, [path.join(ROOT, 'roadmap/scripts/build.mjs'), '--out', path.join(DIST, 'roadmap'), '--base', '/roadmap', '--site', 'https://www.brainboard.co'], { stdio: 'inherit' });
 
@@ -99,5 +110,10 @@ for (const file of walk(DIST).filter((f) => f.endsWith('.html'))) {
   const out = injectBanner(h);
   if (out !== h) fs.writeFileSync(file, out);
 }
+
+// 8. sitemap.xml + robots.txt (the mirror shipped a robots.txt pointing at a sitemap that never existed).
+//    cloud-architectures-page-1 is the same listing as /cloud-architectures, so it is not listed.
+const listed = mirrorPages.filter((rel) => rel !== 'cloud-architectures-page-1.html');
+console.log(`sitemap: ${writeSitemapAndRobots(DIST, listed)} urls`);
 
 console.log(`dist ready: ${walk(DIST).length} files, ${touched} html files rewritten`);

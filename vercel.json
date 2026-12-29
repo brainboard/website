@@ -3,19 +3,6 @@
   "outputDirectory": "dist",
   "cleanUrls": true,
   "trailingSlash": false,
-  "rewrites": [
-    {
-      "source": "/cloud-architectures",
-      "has": [
-        {
-          "type": "query",
-          "key": "75c07184_page",
-          "value": "(?<p>[0-9]+)"
-        }
-      ],
-      "destination": "/cloud-architectures-page-:p"
-    }
-  ],
   "headers": [
     {
       "source": "/cf-fonts/(.*)",
@@ -37,6 +24,18 @@
     }
   ],
   "redirects": [
+    {
+      "source": "/cloud-architectures",
+      "has": [
+        {
+          "type": "query",
+          "key": "75c07184_page",
+          "value": "(?<p>[0-9]+)"
+        }
+      ],
+      "destination": "/cloud-architectures-page-:p",
+      "permanent": true
+    },
     {
       "source": "/:path(.*)",
       "has": [
