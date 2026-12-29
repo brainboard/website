@@ -121,3 +121,50 @@ nav{margin-top:1.5rem;display:flex;gap:1.25rem;justify-content:center;flex-wrap:
 <nav><a href="/pricing">Pricing</a><a href="/blog">Blog</a><a href="/cloud-architectures">Cloud architectures</a><a href="/contact-us">Contact us</a></nav>
 </main></body></html>
 `;
+
+// 5. Titles and descriptions.
+//    28 cloud-architecture pages shipped an empty <title> and empty description/og/twitter tags (the CMS fields were
+//    blank). Fill them from the page itself, using the same pattern as their siblings: "<h1> | Brainboard".
+//    Nothing is invented: the description is the page's own intro paragraph.
+const strip = (s) => s.replace(/<[^>]+>/g, ' ').replace(/&nbsp;|&#160;/g, ' ').replace(/\s+/g, ' ').trim();
+const attrEscape = (s) => s.replace(/&(?!amp;|lt;|gt;|quot;|#\d+;)/g, '&amp;').replace(/"/g, '&quot;');
+const clip = (s, max) => {
+  if (s.length <= max) return s;
+  const cut = s.slice(0, max);
+  const sentence = cut.match(/^(.{60,}[.!?])\s/s);
+  return sentence ? sentence[1] : cut.replace(/\s+\S*$/, '') + '…';
+};
+export function fillMissingMeta(h, rel) {
+  const h1 = h.match(/<h1[^>]*>([\s\S]*?)<\/h1>/);
+  if (!h1) return h;
+  const heading = strip(h1[1]);
+  let title = (h.match(/<title>([\s\S]*?)<\/title>/) || [, ''])[1].trim();
+  if (!title && heading) {
+    title = `${attrEscape(heading)} | Brainboard`.replace(/&amp;amp;/g, '&amp;');
+    h = h.replace(/<title>\s*<\/title>/, `<title>${title}</title>`);
+  }
+  const hasDesc = /<meta[^>]*name="description"[^>]*content="[^"]+"/.test(h) || /<meta[^>]*content="[^"]+"[^>]*name="description"/.test(h);
+  let desc = '';
+  if (!hasDesc) {
+    const after = h.slice(h.indexOf(h1[0]) + h1[0].length);
+    const p = after.match(/<(?:p|div)[^>]*>([^<]{80,}?)<\/(?:p|div)>/);
+    if (p) desc = attrEscape(clip(strip(p[1]), 155));
+  }
+  if (title) {
+    h = h.replace(/(<meta content=")("\s+(?:name="twitter:title"|property="og:title")\s*\/?>)/g, `$1${title}$2`);
+  }
+  if (desc) {
+    h = h.replace(/(<meta content=")("\s+(?:name="description"|name="twitter:description"|property="og:description")\s*\/?>)/g, `$1${desc}$2`);
+  }
+  return h;
+}
+
+// Paginated listing: page 2..4 share the first page's title, so say which page it is.
+export function titlePagination(h, rel) {
+  const m = rel.match(/^cloud-architectures-page-(\d+)\.html$/);
+  if (!m || m[1] === '1') return h;
+  return h.replace(/<title>([\s\S]*?)<\/title>/, (all, t) => `<title>${t.trim()} - Page ${m[1]}</title>`);
+}
+
+// schema.org author blocks carried a personal email address; it has no search value, so drop it.
+export const dropPersonalEmail = (h) => h.replace(/,\s*"email":\s*"[^"]*"/g, '');

@@ -3,7 +3,7 @@
 import fs from 'fs';
 import path from 'path';
 import { execFileSync } from 'child_process';
-import { normalizeLinks, writeSitemapAndRobots, decodeEmails, NOT_FOUND_HTML } from './seo.mjs';
+import { normalizeLinks, writeSitemapAndRobots, decodeEmails, fillMissingMeta, titlePagination, dropPersonalEmail, NOT_FOUND_HTML } from './seo.mjs';
 import { injectBanner } from './banner.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
@@ -88,7 +88,7 @@ const mirrorPages = walk(DIST).filter((f) => f.endsWith('.html')).map((f) => pat
 for (const rel of mirrorPages) {
   const file = path.join(DIST, rel);
   const h = fs.readFileSync(file, 'utf8');
-  const out = decodeEmails(normalizeLinks(h, rel, (p) => fs.existsSync(path.join(DIST, p))));
+  const out = dropPersonalEmail(titlePagination(fillMissingMeta(decodeEmails(normalizeLinks(h, rel, (p) => fs.existsSync(path.join(DIST, p)))), rel), rel));
   if (out !== h) fs.writeFileSync(file, out);
 }
 
