@@ -46,6 +46,71 @@
       ],
       "destination": "https://www.brainboard.co/roadmap/:path",
       "permanent": true
+    },
+    {
+      "source": "/resources/pricing",
+      "destination": "/pricing",
+      "permanent": true
+    },
+    {
+      "source": "/resources/brainboard-pricing",
+      "destination": "/pricing",
+      "permanent": true
+    },
+    {
+      "source": "/solution/pricing",
+      "destination": "/pricing",
+      "permanent": true
+    },
+    {
+      "source": "/solutions/retail",
+      "destination": "/industries/retail",
+      "permanent": true
+    },
+    {
+      "source": "/solutions/healthcare",
+      "destination": "/industries/healthcare",
+      "permanent": true
+    },
+    {
+      "source": "/solutions/government",
+      "destination": "/industries/government",
+      "permanent": true
+    },
+    {
+      "source": "/legal/terms-of-use",
+      "destination": "/legal/terms-of-service",
+      "permanent": true
+    },
+    {
+      "source": "/privacy-policy",
+      "destination": "/legal/privacy-policy",
+      "permanent": true
+    },
+    {
+      "source": "/resources/contact-sales",
+      "destination": "/contact-us",
+      "permanent": true
+    },
+    {
+      "source": "/other-pages/changelog",
+      "destination": "/roadmap/updates",
+      "permanent": true
+    },
+    {
+      "source": "/cloud-architecture-template/:slug*",
+      "destination": "/cloud-architectures",
+      "permanent": true
+    },
+    {
+      "source": "/sitemap-index.xml",
+      "destination": "/sitemap.xml",
+      "permanent": true
+    },
+    {
+      "source": "/sitemap_index.xml",
+      "destination": "/sitemap.xml",
+      "permanent": true
     }
   ]
 }

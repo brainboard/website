@@ -3,7 +3,7 @@
 import fs from 'fs';
 import path from 'path';
 import { execFileSync } from 'child_process';
-import { normalizeLinks, writeSitemapAndRobots } from './seo.mjs';
+import { normalizeLinks, writeSitemapAndRobots, decodeEmails, NOT_FOUND_HTML } from './seo.mjs';
 import { injectBanner } from './banner.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
@@ -58,8 +58,8 @@ for (const file of walk(DIST).filter((f) => f.endsWith('.html'))) {
   }
 }
 
-// 3. 404 page for Vercel
-if (!fs.existsSync(path.join(DIST, '404.html'))) fs.copyFileSync(path.join(DIST, 'index.html'), path.join(DIST, '404.html'));
+// 3. 404 page for Vercel (own page with root-relative links only; see NOT_FOUND_HTML in seo.mjs)
+fs.writeFileSync(path.join(DIST, '404.html'), NOT_FOUND_HTML);
 
 // 4. Contact form: post to /api/contact (serverless, emails contact@brainboard.co) instead of Webflow
 {
@@ -84,13 +84,16 @@ if (!fs.existsSync(path.join(DIST, '404.html'))) fs.copyFileSync(path.join(DIST,
 
 // 4b. SEO: internal links go straight to the clean URLs, canonicals are absolute (mirror pages only; the roadmap
 //     is built after this step and does its own). See scripts/seo.mjs.
-const mirrorPages = walk(DIST).filter((f) => f.endsWith('.html')).map((f) => path.relative(DIST, f));
+const mirrorPages = walk(DIST).filter((f) => f.endsWith('.html')).map((f) => path.relative(DIST, f)).filter((rel) => rel !== '404.html');
 for (const rel of mirrorPages) {
   const file = path.join(DIST, rel);
   const h = fs.readFileSync(file, 'utf8');
-  const out = normalizeLinks(h, rel, (p) => fs.existsSync(path.join(DIST, p)));
+  const out = decodeEmails(normalizeLinks(h, rel, (p) => fs.existsSync(path.join(DIST, p))));
   if (out !== h) fs.writeFileSync(file, out);
 }
+
+// Cloudflare's rocket-loader and email-decode scripts are no longer referenced by any page.
+fs.rmSync(path.join(DIST, 'cdn-cgi'), { recursive: true, force: true });
 
 // 5. Public roadmap (feature requests + changelog) lives in ./roadmap and is served at /roadmap
 execFileSync(process.execPath, [path.join(ROOT, 'roadmap/scripts/build.mjs'), '--out', path.join(DIST, 'roadmap'), '--base', '/roadmap', '--site', 'https://www.brainboard.co'], { stdio: 'inherit' });
@@ -100,13 +103,14 @@ execFileSync(process.execPath, [path.join(ROOT, 'roadmap/scripts/build.mjs'), '-
 const VA = '<script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script><script defer src="/_vercel/insights/script.js"></script>';
 for (const file of walk(DIST).filter((f) => f.endsWith('.html'))) {
   const h = fs.readFileSync(file, 'utf8');
-  if (h.includes('/_vercel/insights/script.js') || !h.includes('</head>')) continue;
+  if (file.endsWith('404.html') || h.includes('/_vercel/insights/script.js') || !h.includes('</head>')) continue;
   fs.writeFileSync(file, h.replace('</head>', VA + '</head>'));
 }
 
 // 7. Announcement banner above the nav on every page (copy, URL and on/off switch: scripts/banner.config.mjs)
 for (const file of walk(DIST).filter((f) => f.endsWith('.html'))) {
   const h = fs.readFileSync(file, 'utf8');
+  if (file.endsWith('404.html')) continue;
   const out = injectBanner(h);
   if (out !== h) fs.writeFileSync(file, out);
 }
