@@ -168,3 +168,25 @@ export function titlePagination(h, rel) {
 
 // schema.org author blocks carried a personal email address; it has no search value, so drop it.
 export const dropPersonalEmail = (h) => h.replace(/,\s*"email":\s*"[^"]*"/g, '');
+
+// features/synchronized-architectures had its JSON-LD cut off at `"mainEntity": {`, and the site-wide head code
+// (Plausible loader, ...) was written into the same <script>, so the JSON is invalid and the Plausible
+// loader tag never ran on that page. Close the JSON properly and put the swallowed loader tag back after it.
+export const fixJsonLd = (h) =>
+  h.replace(/(<script type="application\/ld\+json">)([\s\S]*?)(<\/script>)/g, (all, a, body, z) => {
+    try {
+      JSON.parse(body);
+      return all;
+    } catch {
+      const m = body.match(/,\s*"mainEntity":\s*\{\s*"(<!--[\s\S]*)$/);
+      if (!m) return all;
+      const json = body.slice(0, m.index) + '\n}\n';
+      const loader = (m[1].match(/<script async src="([^"]+)"/) || [])[1];
+      try {
+        JSON.parse(json);
+      } catch {
+        return all;
+      }
+      return a + json + z + (loader ? `<script async src="${loader}"></script>` : '');
+    }
+  });
